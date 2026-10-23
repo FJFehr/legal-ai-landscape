@@ -1,0 +1,101 @@
+id: sharedo
+name: ShareDo
+legal_name: null
+aliases: []
+website: https://sharedo.com
+status: acquired
+parent_company: Clio
+ai_native: false
+founded_year: 2011
+founded_source_ids:
+- sharedo-oaklins
+headquarters:
+  city: Manchester
+  country: United Kingdom
+founders: []
+what_they_do: Case and matter management software for mid-sized and large law firms, used by many of the
+  largest UK firms. Now sold as Clio Operate.
+what_sets_them_apart: null
+what_sets_them_apart_source_ids: []
+description: null
+classification:
+  primary_category: practice_management
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: []
+  source_ids: []
+product:
+  product_names: []
+  capabilities:
+  - workflow_automation
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: &id001
+  - sharedo-oaklins
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2025-03
+    round_type: acquisition
+    amount_usd: null
+    lead_investors:
+    - Clio
+    source_ids: *id001
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Deal announced by Oaklins, ShareDo's adviser; price undisclosed. Rebranded Clio Operate (website
+    title).
+sources: []

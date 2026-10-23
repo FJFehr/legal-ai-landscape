@@ -1,0 +1,115 @@
+id: eve
+name: Eve
+legal_name: null
+aliases: [Eve Legal]
+website: https://www.eve.legal
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2020
+headquarters:
+  city: San Francisco
+  country: United States
+founders:
+  - Jay Madheswaran
+  - Matt Noe
+  - David Zeng
+
+what_they_do: >-
+  AI platform built only for plaintiff-side law firms, such as personal-injury
+  and employment practices.
+what_sets_them_apart: >-
+  Sells only to plaintiff firms, not defence firms; reports more than 450 firm
+  customers.
+what_sets_them_apart_source_ids: [eve-series-b-lawnext]
+description: null
+
+classification:
+  primary_category: litigation
+  secondary_categories: []
+  customer_segments:
+    - law_firms
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [litigation, employment]
+  source_ids: [eve-series-b-lawnext]
+
+product:
+  product_names: []
+  capabilities: []
+  integrations: []
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [eve-series-b-lawnext]
+
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2025-09-30
+    round_type: series_b
+    amount_usd: 103000000
+    lead_investors: [Spark Capital]
+    source_ids: [eve-series-b-lawnext, eve-series-b-lit]
+  latest_valuation:
+    amount_usd: 1000000000
+    date: 2025-09-30
+    valuation_type: unknown
+    basis: independently_reported
+    source_ids: [eve-series-b-lit]
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Valuation is a lower bound ("over $1bn"). Founded "around 2020". Total
+    funding reported as $164M including a $14M seed (2023) not yet recorded.
+    Customer figures company-reported.
+
+sources: []

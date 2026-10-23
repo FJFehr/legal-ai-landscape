@@ -1,0 +1,116 @@
+id: gc-ai
+name: GC AI
+legal_name: null
+aliases: [General Counsel AI]
+website: https://gc.ai
+status: active
+parent_company: null
+ai_native: true
+founded_year: null
+headquarters:
+  city: San Francisco
+  country: United States
+founders: []
+
+what_they_do: >-
+  AI assistant for in-house lawyers: it answers legal questions and reviews
+  and drafts contracts and other documents.
+what_sets_them_apart: >-
+  Built only for in-house legal teams at companies of all sizes; reports more
+  than 1,000 companies as customers.
+what_sets_them_apart_source_ids: [gc-ai-series-b]
+description: null
+
+classification:
+  primary_category: general_legal_ai
+  secondary_categories:
+    - contract_ai
+  customer_segments:
+    - in_house_legal
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [general]
+  source_ids: [gc-ai-series-b]
+
+product:
+  product_names: []
+  capabilities:
+    - question_answering
+    - contract_review
+    - drafting
+  integrations: []
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [gc-ai-series-b]
+
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2025-11
+    round_type: series_b
+    amount_usd: 60000000
+    lead_investors: [Scale Venture Partners, Northzone]
+    source_ids: [gc-ai-series-b]
+  latest_valuation:
+    amount_usd: 555000000
+    date: 2025-11
+    valuation_type: unknown
+    basis: company_reported
+    source_ids: [gc-ai-series-b]
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Total funding reported as about $72-73M. Customer count is self-reported
+    (a September 2026 report cites about 2,100). Founders not yet sourced.
+    Series A (2025, led by Sound Ventures) not recorded; amount unconfirmed.
+
+sources: []

@@ -1,0 +1,123 @@
+id: nuix
+name: Nuix
+website: https://www.nuix.com
+headquarters:
+  city: Sydney
+  country: Australia
+what_they_do: Investigative analytics software for processing very large volumes of unstructured
+  data, used for eDiscovery, regulatory investigations, data privacy and law enforcement;
+  its Nuix Neo platform adds modular AI.
+what_sets_them_apart: Sells AI as opt-in modules on a governed platform that lets customers
+  bring their own language model while keeping audit controls, and added graph visualisation
+  by acquiring Linkurious.
+what_sets_them_apart_source_ids:
+- nuix-fy26
+classification:
+  primary_category: litigation
+  secondary_categories:
+  - compliance_ip
+  customer_segments:
+  - government
+  - law_firms
+  - professional_services
+  - in_house_legal
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Public company, so no funding rounds. Figures in AUD. The governed generative-AI
+    framework and a Neo AI Agent were announced in October 2026 (secondary coverage). Founding
+    year not yet sourced.
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: false
+founded_year: null
+founded_source_ids: []
+founders: []
+description: 'Listed on the ASX (NXL). FY26 (to June 2026): total annualised contract value
+  AUD 260.0M, with Neo ACV up 179% to AUD 78.5M across 135 customers (30% of ACV); revenue
+  up 18.8%. FY27 ACV guidance AUD 285-300M.'
+market:
+  jurisdictions: []
+  geographic_markets:
+  - Australia
+  - United States
+  - United Kingdom
+  - Europe
+  practice_areas:
+  - litigation
+  - regulatory_compliance
+  - privacy
+  source_ids:
+  - nuix-fy26
+product:
+  product_names:
+  - name: Nuix Neo
+    does: Legal discovery, investigations and data privacy with modular AI
+  capabilities:
+  - document_review
+  - enterprise_search
+  - knowledge_graph
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - nuix-fy26
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: false
+  model_partners: []
+  source_ids:
+  - nuix-fy26
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

@@ -1,0 +1,120 @@
+id: neota-logic
+name: Neota Logic
+legal_name: Neota Logic Inc
+aliases: []
+website: https://www.neotalogic.com
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2010
+headquarters:
+  city: New York
+  country: United States
+founders: []
+
+what_they_do: >-
+  No-code platform for legal teams and law firms to build rule-based workflows
+  that route requests, apply legal rules and decision logic, call AI models,
+  escalate to humans and log every action.
+what_sets_them_apart: >-
+  Pitches itself as a governance layer for legal AI: deterministic rules
+  decide what happens, AI models (OpenAI, Anthropic, Gemini) are called inside
+  governed workflows, and every decision is kept on record.
+what_sets_them_apart_source_ids: [neota-home]
+description: null
+
+classification:
+  primary_category: practice_management
+  secondary_categories: []
+  customer_segments:
+    - law_firms
+    - in_house_legal
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [general]
+  source_ids: [neota-home, neota-codex]
+
+product:
+  product_names:
+    - name: Logic Engine
+      does: No-code rules and decision logic
+  capabilities:
+    - rules_as_code
+    - workflow_automation
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [neota-home]
+
+approach:
+  grounding: [rules_as_code]
+  verification: [deterministic_rules, human_review]
+  reasoning_trace: exportable_audit_log
+  owns_legal_content: null
+  own_models: null
+  model_partners: [OpenAI, Anthropic, Google]
+  source_ids: [neota-home]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Founding year and HQ from Stanford CodeX TechIndex (tier 3); ownership and
+    funding not yet sourced. Audit trail claim ("logging every action") is
+    from marketing copy. Customer logos include Clifford Chance, Kirkland &
+    Ellis and Skadden.
+
+sources: []

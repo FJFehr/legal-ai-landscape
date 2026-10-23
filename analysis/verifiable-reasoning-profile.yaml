@@ -1,0 +1,33 @@
+# Reference profile of verifiable, auditable legal reasoning. Not a company and not
+# part of the database: it lives here so analysis/overlap.js can score every record
+# in data/companies/ against it. Labels come from data/vocabulary.yaml.
+#
+# What defines it is the *form* of the reasoning, not its domain. UK tax law is the
+# example starting domain ("beachhead").
+
+id: verifiable-reasoning
+name: Verifiable legal reasoning (reference profile)
+
+what_they_do: >-
+  Verifiable, auditable legal reasoning. Law and jurisprudence are held as a
+  versioned knowledge graph; LLMs reason over it, and a claim enters an answer
+  only when an authority in the graph supports it, is still good law for the
+  relevant period, and the step can be checked. Every answer comes with an
+  exportable reasoning trace. Example first domain: UK tax law.
+
+classification:
+  customer_segments: [professional_services, in_house_tax, in_house_legal, government]
+
+# Example starting domain. overlap.js reports this as "beachhead fit", but it does not
+# drive the score.
+beachhead:
+  practice_areas: [tax]
+  jurisdictions: [United Kingdom]
+
+approach:
+  grounding: [knowledge_graph, citator, curated_corpus]
+  verification: [citation_check, support_check, evidence_gating, human_review]
+  reasoning_trace: exportable_audit_log
+  owns_legal_content: false   # Built on public primary law; the graph, not commentary
+  own_models: false
+  model_partners: []

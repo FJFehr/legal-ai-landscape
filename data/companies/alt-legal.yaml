@@ -1,0 +1,121 @@
+id: alt-legal
+name: Alt Legal
+website: https://www.altlegal.com
+headquarters:
+  city: New York
+  country: United States
+what_they_do: 'Cloud trademark docketing and management: automates the trademark lifecycle
+  from filing to renewal, with AI tools to filter the docket, draft goods-and-services descriptions
+  and watch for conflicting marks, plus a paralegal support service.'
+what_sets_them_apart: Specialised in trademark docketing for over 1,300 organisations, adding
+  AI assistants for routine trademark work rather than legal advice.
+what_sets_them_apart_source_ids:
+- altlegal-growth
+classification:
+  primary_category: compliance_ip
+  secondary_categories:
+  - practice_management
+  customer_segments:
+  - law_firms
+  - in_house_legal
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Growth investment amount undisclosed; The LegalTech Fund participated. Nehal Madhani
+    is named CEO in the release and founder on the company blog; other co-founders (Gabe Kneisley,
+    Charles Amoako) appear only in databases. Offices in New York and London.
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: false
+founded_year: null
+founded_source_ids: []
+founders:
+- Nehal Madhani
+description: null
+market:
+  jurisdictions: []
+  geographic_markets:
+  - United States
+  - United Kingdom
+  practice_areas:
+  - ip
+  source_ids:
+  - altlegal-growth
+product:
+  product_names:
+  - name: Alt Legal
+    does: Automated trademark docketing and deadlines
+  - name: Goods & Services Composer
+    does: Drafts USPTO-compliant descriptions
+  - name: §2(d) Trademark Watch
+    does: Alerts on conflicting marks before publication
+  - name: Alt Legal Assist
+    does: Paralegal and docketing support service
+  capabilities:
+  - workflow_automation
+  - drafting
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - altlegal-growth
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2025-12-11'
+    round_type: growth
+    amount_usd: null
+    lead_investors:
+    - SSM Partners
+    source_ids:
+    - altlegal-growth
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

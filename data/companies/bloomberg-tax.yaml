@@ -1,0 +1,122 @@
+id: bloomberg-tax
+name: Bloomberg Tax
+website: https://pro.bloombergtax.com
+headquarters:
+  city: Arlington
+  country: United States
+what_they_do: US tax research platform with expert analysis. Bloomberg Tax Answers adds short
+  generative answers to searches, and AI Assistant summarises analysis, answers questions
+  about a document and builds cross-jurisdiction comparison charts.
+what_sets_them_apart: Answers cite and link the primary law and agency documents they draw
+  on (Internal Revenue Code, federal and state guidance, state statutes) alongside Bloomberg's
+  own analysis, and come at no extra charge for subscribers.
+what_sets_them_apart_source_ids:
+- bloomberg-tax-ai-2025
+classification:
+  primary_category: compliance_ip
+  secondary_categories:
+  - legal_research
+  customer_segments:
+  - professional_services
+  - in_house_tax
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Part of Bloomberg; the parent entity (Bloomberg Industry Group) is not named in the
+    cited release, so parent_company is left blank. HQ is the Arlington, Va. dateline. US-focused;
+    no UK tax coverage found. No independent test of citation accuracy found.
+legal_name: null
+aliases:
+- Bloomberg Tax & Accounting
+status: active
+parent_company: null
+ai_native: false
+founded_year: null
+founded_source_ids: []
+founders: []
+description: AI Assistant was first trialled with select customers in Bloomberg Tax's Innovation
+  Studio in October 2024 and launched generally in March 2025.
+market:
+  jurisdictions:
+  - United States
+  geographic_markets:
+  - United States
+  practice_areas:
+  - tax
+  source_ids:
+  - bloomberg-tax-ai-2025
+product:
+  product_names:
+  - name: Bloomberg Tax Answers
+    does: Generative short answers with cited sources
+  - name: AI Assistant
+    does: Summaries, document Q&A and cross-jurisdiction charts
+  capabilities:
+  - tax_research
+  - question_answering
+  - document_review
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - bloomberg-tax-ai-2025
+  - bloomberg-tax-ai-approach
+approach:
+  grounding:
+  - curated_corpus
+  - retrieval_citations
+  verification: []
+  reasoning_trace: cited_answer
+  owns_legal_content: true
+  own_models: null
+  model_partners: []
+  source_ids:
+  - bloomberg-tax-ai-2025
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

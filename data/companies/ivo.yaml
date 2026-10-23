@@ -1,0 +1,118 @@
+id: ivo
+name: Ivo
+legal_name: null
+aliases: []
+website: https://www.ivo.ai
+status: active
+parent_company: null
+ai_native: true
+founded_year: null
+headquarters:
+  city: San Francisco
+  country: United States
+founders: []
+
+what_they_do: >-
+  AI contract review for in-house legal teams at large companies. It reviews
+  and marks up contracts, and its Search Agent answers questions across a
+  company's contract repository.
+what_sets_them_apart: >-
+  Founded in New Zealand and now based in San Francisco; sells mainly to large
+  enterprises, with reported customers including Uber, Shopify, Canva,
+  Atlassian, Reddit and IBM.
+what_sets_them_apart_source_ids: [ivo-series-b-lit]
+description: null
+
+classification:
+  primary_category: contract_ai
+  secondary_categories: []
+  customer_segments:
+    - in_house_legal
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [commercial]
+  source_ids: [ivo-series-b-lit]
+
+product:
+  product_names:
+    - name: Ivo Search Agent
+      does: Answers questions across a company's contracts
+  capabilities:
+    - contract_review
+    - question_answering
+  integrations: []
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [ivo-series-a-gnw, ivo-series-b-lit]
+
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2026-01-20
+    round_type: series_b
+    amount_usd: 55000000
+    lead_investors: [Blackbird]
+    source_ids: [ivo-series-b-lit]
+  latest_valuation:
+    amount_usd: 355000000
+    date: 2026-01-20
+    valuation_type: unknown
+    basis: independently_reported
+    source_ids: [ivo-series-b-lit]
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Valuation reported as about $355M (a source told Reuters) and as $530M
+    post-money elsewhere. Series A lead reported as Blackbird or Costanoa.
+    Founders and founding year not yet sourced.
+
+sources: []

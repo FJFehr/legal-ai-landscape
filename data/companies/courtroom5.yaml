@@ -1,0 +1,121 @@
+id: courtroom5
+name: Courtroom5
+website: https://courtroom5.com
+headquarters:
+  city: Durham
+  country: United States
+what_they_do: 'AI tools for people representing themselves in US civil court: explains legal
+  documents in plain language, analyses case facts, researches the law, builds arguments and
+  generates court filings.'
+what_sets_them_apart: Built for self-represented litigants rather than lawyers, and since
+  August 2026 available free inside Google's Gemini Enterprise for Legal with no account needed.
+what_sets_them_apart_source_ids:
+- courtroom5-gemini
+classification:
+  primary_category: legal_services
+  secondary_categories:
+  - litigation
+  customer_segments:
+  - consumers
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Funding about $420K per IQdoc (below its survey threshold). Most details come from
+    the company's own news pages. Founding year not yet sourced. Pricing of about $75 per
+    month per case comes from a third-party blog (unconfirmed).
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: false
+founded_year: null
+founded_source_ids: []
+founders:
+- Sonja Ebron
+- Debra Slone
+description: Founded by two people who each went through civil litigation without a lawyer.
+  Says it has helped more than 12,000 self-represented litigants in every US state. Early
+  backing from Google for Startups; IQdoc notes it as the only company selling self-operated
+  software to people without lawyers.
+market:
+  jurisdictions:
+  - United States
+  geographic_markets: []
+  practice_areas:
+  - litigation
+  source_ids:
+  - courtroom5-gemini
+product:
+  product_names:
+  - name: Courtroom5
+    does: Self-representation toolkit for civil court
+  - name: Sylvia
+    does: AI assistant for litigants (on Google Cloud)
+  capabilities:
+  - legal_research
+  - drafting
+  - question_answering
+  integrations:
+  - Gemini Enterprise for Legal
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - courtroom5-gemini
+  - courtroom5-tbj
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 420000
+  total_funding_as_of: 2026-08
+  total_funding_basis: third_party_estimate
+  total_funding_source_ids:
+  - iqdoc-state-2026
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

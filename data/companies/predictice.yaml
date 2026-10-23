@@ -1,0 +1,123 @@
+id: predictice
+name: Predictice
+website: https://www.predictice.com
+headquarters:
+  city: Paris
+  country: France
+what_they_do: French legal research and analytics database for legal professionals, analysing
+  court decisions; it added generative AI summaries of decisions in 2023.
+what_sets_them_apart: Was Doctrine's main French rival; Doctrine bought it in September 2025
+  and is folding it into its own platform, and Doctrine itself is now owned by RELX (LexisNexis).
+what_sets_them_apart_source_ids:
+- predictice-maddyness
+- predictice-usine
+classification:
+  primary_category: legal_research
+  secondary_categories:
+  - litigation
+  customer_segments:
+  - law_firms
+  - in_house_legal
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Raised EUR 5M in 2019. Acquisition price undisclosed; La Lettre reported about EUR
+    20M (unconfirmed). Doctrine's fourth acquisition after Legaltile, Jobexit and Dejure.
+    The 2023 generative-summary feature comes from a vendor directory.
+legal_name: null
+aliases: []
+status: acquired
+parent_company: Doctrine
+ai_native: false
+founded_year: 2016
+founded_source_ids:
+- predictice-maddyness
+founders:
+- Thomas Baduel
+- Alexandre Chéronnet
+- Louis Larret-Chahine
+description: After the deal the combined company had 230 employees, and Doctrine claimed about
+  25,000 clients across France, Italy, Germany and Luxembourg. Predictice customers move to
+  Doctrine contracts.
+market:
+  jurisdictions:
+  - France
+  geographic_markets: []
+  practice_areas:
+  - general
+  - litigation
+  source_ids:
+  - predictice-maddyness
+product:
+  product_names:
+  - name: Predictice
+    does: French case-law research and analytics
+  capabilities:
+  - legal_research
+  - case_law_search
+  - litigation_analytics
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - predictice-maddyness
+  - predictice-doctrine-faq
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2025-09-17'
+    round_type: acquisition
+    amount_usd: null
+    lead_investors:
+    - Doctrine
+    source_ids:
+    - predictice-maddyness
+    - predictice-usine
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

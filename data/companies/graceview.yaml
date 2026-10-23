@@ -1,0 +1,109 @@
+id: graceview
+name: Graceview
+legal_name: null
+aliases: []
+website: https://graceview.ai
+status: acquired
+parent_company: Legora
+ai_native: null
+founded_year: 2023
+founded_source_ids:
+- graceview-capitalbrief
+headquarters:
+  city: Melbourne
+  country: Australia
+founders:
+- Simon Quirk
+- Jules Ioannidis
+- Dan Hunter
+what_they_do: 'Regulatory horizon scanning: monitors tens of thousands of official regulatory sources
+  across more than 100 jurisdictions and maps each to a regulatory area and jurisdiction with its own
+  taxonomy, sending structured alerts.'
+what_sets_them_apart: null
+what_sets_them_apart_source_ids: []
+description: null
+classification:
+  primary_category: compliance_ip
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+  - in_house_legal
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas:
+  - regulatory_compliance
+  source_ids:
+  - graceview-legora-press
+product:
+  product_names: []
+  capabilities:
+  - regulatory_mapping
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: &id001
+  - graceview-legora-press
+  - graceview-capitalbrief
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2026-05-06'
+    round_type: acquisition
+    amount_usd: null
+    lead_investors:
+    - Legora
+    source_ids: *id001
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Founded in 2023 as Gracenote and renamed in mid-2024 (Capital Brief). Offices in London and Singapore.
+    Raised a $1.5M seed in August 2024. Price undisclosed.
+sources: []

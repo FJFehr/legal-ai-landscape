@@ -1,0 +1,124 @@
+id: litera
+name: Litera
+legal_name: null
+aliases: []
+website: https://www.litera.com
+status: active
+parent_company: null
+ai_native: false
+founded_year: null
+headquarters:
+  city: Chicago
+  country: United States
+founders: []
+
+what_they_do: >-
+  Software for law firms' drafting, document comparison, due diligence (Kira)
+  and knowledge management. Its AI agent, Lito, is included in Litera Draft
+  and Kira at no extra cost.
+what_sets_them_apart: >-
+  Lito combines LLMs with rules-based document engines Litera has built over
+  three decades; Litera reports more than 15,000 customer firms, including 99%
+  of the AmLaw 100.
+what_sets_them_apart_source_ids: [litera-lito-lawnext, litera-presskit]
+description: null
+
+classification:
+  primary_category: practice_management
+  secondary_categories:
+    - contract_ai
+  customer_segments:
+    - law_firms
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [general]
+  source_ids: [litera-presskit]
+
+product:
+  product_names:
+    - name: Lito
+      does: AI legal agent built on Litera's rules-based engines and LLMs
+    - name: Kira
+      does: AI due diligence and contract analysis
+    - Litera Draft
+  capabilities:
+    - drafting
+    - due_diligence
+    - document_review
+    - knowledge_management
+  integrations: [Midpage]
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [litera-lito-lawnext, litera-presskit]
+
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Privately held; Hg invested in 2021, current ownership not confirmed.
+    Lito's rules-based engines are document engines (drafting, comparison),
+    not encoded law, so approach is left empty. Founding year not yet sourced.
+
+sources: []

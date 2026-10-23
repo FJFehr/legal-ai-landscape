@@ -1,0 +1,124 @@
+id: newcode
+name: Newcode
+website: https://www.newcode.ai
+headquarters:
+  city: Oslo
+  country: Norway
+what_they_do: 'A configurable AI layer for law firms: its own agentic retrieval system pulls
+  information together across a firm''s documents and systems, and firms build workflows on
+  it or reach it through MCP connectors from frontier models.'
+what_sets_them_apart: 'Lets firms ''own their AI stack'': a retrieval and workflow layer over
+  the firm''s own data, reachable from any frontier model via MCP, rather than a closed assistant.'
+what_sets_them_apart_source_ids:
+- newcode-lit
+classification:
+  primary_category: general_legal_ai
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+  - government
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: '$20M raised in 2026: a $6.5M seed (March) plus an undisclosed Series A (Aug) that
+    Global Legal Post reports as $13.5M. Series A investors also include The LegalTech Fund,
+    Antiportfolio Ventures and Rel Labs (Relativity). Founded 2021 per secondary sources;
+    Oslo HQ per press (''Norway-founded'' in the cited article). Whether answers cite sources
+    isn''t documented.'
+legal_name: null
+aliases:
+- Newcode.ai
+status: active
+parent_company: null
+ai_native: true
+founded_year: null
+founded_source_ids: []
+founders:
+- Maged Helmy
+description: More than 60 law firms and government agencies across Europe and the US, including
+  Am Law 200 firms and The Bar of Ireland; ARR more than tripled in a year. Founder Maged
+  Helmy holds a PhD in AI from the University of Oslo.
+market:
+  jurisdictions: []
+  geographic_markets:
+  - Europe
+  - United States
+  practice_areas:
+  - general
+  source_ids:
+  - newcode-lit
+product:
+  product_names:
+  - name: Newcode
+    does: Agentic retrieval and workflow layer over a firm's data
+  capabilities:
+  - knowledge_management
+  - enterprise_search
+  - workflow_automation
+  - question_answering
+  integrations:
+  - MCP connectors
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - newcode-lit
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 20000000
+  total_funding_as_of: '2026-08-24'
+  total_funding_basis: independently_reported
+  total_funding_source_ids:
+  - newcode-lit
+  latest_round:
+    date: '2026-08-24'
+    round_type: series_a
+    amount_usd: null
+    lead_investors:
+    - OnDean Forward
+    source_ids:
+    - newcode-lit
+    - newcode-glp
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

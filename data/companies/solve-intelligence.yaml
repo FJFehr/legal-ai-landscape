@@ -1,0 +1,122 @@
+id: solve-intelligence
+name: Solve Intelligence
+legal_name: null
+aliases: []
+website: https://www.solveintelligence.com
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2023
+headquarters:
+  city: London
+  country: United Kingdom
+founders:
+  - Chris Parsonson
+  - Angus Parsonson
+  - Sanj Ahilan
+
+what_they_do: >-
+  AI platform for patent work: invention harvesting, drafting patent
+  applications and responding to patent office actions. Its Charts product
+  builds infringement, invalidity and freedom-to-operate claim charts.
+what_sets_them_apart: >-
+  Patent-specific; Thomson Reuters is an investor. Says Charts shows full
+  citations and the AI's reasoning.
+what_sets_them_apart_source_ids: [solve-series-b]
+description: null
+
+classification:
+  primary_category: compliance_ip
+  secondary_categories: []
+  customer_segments:
+    - law_firms
+    - in_house_legal
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [ip]
+  source_ids: [solve-series-b]
+
+product:
+  product_names:
+    - name: Charts
+      does: Builds and analyses patent claim charts
+  capabilities:
+    - drafting
+    - document_review
+  integrations: [Microsoft Word]
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [solve-series-b]
+
+approach:
+  grounding: [retrieval_citations]
+  verification: []
+  reasoning_trace: full_trace
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: [solve-series-b]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: 55000000
+  total_funding_as_of: 2025-12-09
+  total_funding_basis: company_reported
+  total_funding_source_ids: [solve-series-b]
+  latest_round:
+    date: 2025-12-09
+    round_type: series_b
+    amount_usd: 40000000
+    lead_investors: [Visionaries, 20VC]
+    source_ids: [solve-series-b]
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Total funding $55M after the Series B. reasoning_trace full_trace rests on
+    the company's claim of "exposed AI reasoning" for Charts only. HQ from its
+    Y Combinator listing; it also has offices in New York and Munich. Customer
+    count stated as 400+ and 700+ in different releases.
+
+sources: []

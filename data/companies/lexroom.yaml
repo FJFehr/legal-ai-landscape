@@ -1,0 +1,117 @@
+id: lexroom
+name: Lexroom
+legal_name: null
+aliases: []
+website: https://www.lexroom.ai
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2023
+headquarters:
+  city: Milan
+  country: Italy
+founders:
+  - Paolo Fois
+  - Martina Domenicali
+  - Andrea Lonza
+
+what_they_do: >-
+  Generative AI platform for legal research, drafting and advisory work, built
+  for Italian lawyers and expanding to Germany and Spain.
+what_sets_them_apart: null
+what_sets_them_apart_source_ids: []
+description: null
+
+classification:
+  primary_category: general_legal_ai
+  secondary_categories:
+    - legal_research
+  customer_segments:
+    - law_firms
+
+market:
+  jurisdictions: [Italy]
+  geographic_markets: [Italy, Germany, Spain]
+  practice_areas: [general]
+  source_ids: [lexroom-series-a-techeu]
+
+product:
+  product_names: []
+  capabilities:
+    - legal_research
+    - drafting
+    - question_answering
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [lexroom-series-a-techeu]
+
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2025-09-29
+    round_type: series_a
+    amount_usd: 19000000
+    lead_investors: [Base10 Partners]
+    source_ids: [lexroom-series-a-techeu]
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Series A was EUR 16M, partly secondary, and subject to Italian Golden
+    Power approval. A EUR 2M seed led by Entourage came about six months
+    earlier, not yet recorded.
+
+sources: []

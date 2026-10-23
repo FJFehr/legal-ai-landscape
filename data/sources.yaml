@@ -1,0 +1,2077 @@
+# Every source, keyed by id. Company files and funding_rounds.csv refer to these ids.
+# For where to look and which source_type/basis to use, see source_catalog.yaml.
+# Id convention: <company>-<what>, e.g. harvey-2026-round.
+# source_type: company_website | announcement | filing | official_guidance | news | database
+# Optional: title, published_date, accessed_date, notes.
+
+# --- Harvey ---
+harvey-home:
+  url: https://www.harvey.ai
+  accessed_date: 2026-10-22
+  publisher: Harvey
+  source_type: company_website
+harvey-2026-round:
+  title: Harvey raises $550M at a $15.5B valuation
+  url: https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence
+  accessed_date: 2026-10-22
+  publisher: Harvey
+  source_type: announcement
+  published_date: 2026-09-09
+harvey-bloomberg-2026-09:
+  title: Legal AI startup Harvey hits $15.6 billion value with $550 million round
+  url: https://www.bloomberg.com/news/articles/2026-09-09/legal-ai-startup-harvey-hits-15-6-billion-value-with-550-million-round
+  accessed_date: 2026-10-22
+  publisher: Bloomberg
+  source_type: news
+  published_date: 2026-09-09
+harvey-cnbc-2026-03:
+  title: Legal AI startup Harvey valued at $11 billion in funding round
+  url: https://www.cnbc.com/2026/03/25/legal-ai-startup-harvey-raises-200-million-at-11-billion-valuation.html
+  accessed_date: 2026-10-22
+  publisher: CNBC
+  source_type: news
+  published_date: 2026-03-25
+harvey-sacra:
+  title: Harvey revenue, valuation & funding
+  url: https://sacra.com/c/harvey/
+  accessed_date: 2026-10-22
+  publisher: Sacra
+  source_type: database
+harvey-dealroom:
+  url: https://app.dealroom.co/companies/harvey_1
+  accessed_date: 2026-10-22
+  publisher: Dealroom
+  source_type: database
+
+# --- Legora ---
+legora-home:
+  url: https://legora.com
+  accessed_date: 2026-10-22
+  publisher: Legora
+  source_type: company_website
+legora-2026-series-e:
+  title: Legora raises $550 million Series E at $8.8 billion valuation
+  url: https://legora.com/newsroom/legora-raises-550-million-series-e-at-8.8-billion-valuation-to-accelerate-growth
+  accessed_date: 2026-10-22
+  publisher: Legora
+  source_type: announcement
+  published_date: 2026-10-21
+legora-techcrunch-series-e:
+  title: Legal AI startup Legora raises $550M Series E at $8.8B valuation
+  url: https://techcrunch.com/2026/10/21/legal-ai-startup-legora-raises-550m-series-e-at-8-8b-valuation/
+  accessed_date: 2026-10-22
+  publisher: TechCrunch
+  source_type: news
+  published_date: 2026-10-21
+legora-techcrunch-series-d:
+  title: Legora reaches $5.55 billion valuation as AI legal tech boom endures
+  url: https://techcrunch.com/2026/03/10/legora-reaches-5-55-billion-valuation-as-ai-legaltech-boom-endures/
+  accessed_date: 2026-10-22
+  publisher: TechCrunch
+  source_type: news
+  published_date: 2026-03-10
+legora-series-d:
+  title: Legora raises $550 million Series D to fuel US growth
+  url: https://legora.com/blog/series-d
+  accessed_date: 2026-10-22
+  publisher: Legora
+  source_type: announcement
+legora-series-c:
+  title: Legora raises $150 million Series C
+  url: https://legora.com/blog/series-c
+  accessed_date: 2026-10-22
+  publisher: Legora
+  source_type: announcement
+  published_date: 2025-10-30
+legora-series-b:
+  title: Our $80 million Series B led by ICONIQ and General Catalyst
+  url: https://legora.com/blog/series-b
+  accessed_date: 2026-10-22
+  publisher: Legora
+  source_type: announcement
+  published_date: 2025-05-21
+legora-wowtale-2026:
+  title: Legal AI Legora raises $550M Series E at $8.8B valuation
+  url: https://en.wowtale.net/2026/10/22/235668/
+  accessed_date: 2026-10-22
+  publisher: WOWTALE
+  source_type: news
+  published_date: 2026-10-22
+legora-techtimes:
+  title: Legal AI platform Legora raises $550M at $8.8B
+  url: https://www.techtimes.com/articles/329371/20261022/legal-ai-platform-legora-raises-550m-88b-clocks-fastest-ever-software-centaur-milestone.htm
+  accessed_date: 2026-10-22
+  publisher: Tech Times
+  source_type: news
+  published_date: 2026-10-22
+legora-svic:
+  title: "Legora: funding, valuation & leadership"
+  url: https://siliconvalleyinvestclub.com/companies/legora/
+  accessed_date: 2026-10-22
+  publisher: Silicon Valley Invest Club
+  source_type: database
+
+# --- DeepJudge ---
+deepjudge-series-a:
+  title: DeepJudge closes $41.2M Series A round
+  url: https://www.startupticker.ch/en/news/deepjudge-closes-41-2m-series-a-round
+  accessed_date: 2026-10-22
+  publisher: Startupticker
+  source_type: news
+  published_date: 2025-11
+deepjudge-forbes-2025:
+  title: Startup DeepJudge raises $41 million to build AI search for law firms
+  url: https://www.forbes.com/sites/aliciapark/2025/11/04/meet-the-ex-google-researchers-building-ai-search-for-law-firms/
+  accessed_date: 2026-10-22
+  publisher: Forbes
+  source_type: news
+  published_date: 2025-11-04
+deepjudge-seed:
+  title: DeepJudge raises $10.7m seed funding and launches gen AI Knowledge Assistant
+  url: https://legaltechnology.com/deepjudge-raises-10-7m-seed-funding-and-launches-gen-ai-knowledge-assistant/
+  accessed_date: 2026-10-22
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2024-06
+
+# --- Doctrine ---
+doctrine-relx-agreement:
+  title: RELX Group enters into agreement to acquire French legaltech company Doctrine
+  url: https://www.lexisnexis.com/community/amp-pressroom/relx-group-enters-into-agreement-to-acquire-french-legaltech-company-doctrine
+  accessed_date: 2026-10-22
+  publisher: LexisNexis
+  source_type: announcement
+  published_date: 2026-04-28
+doctrine-relx-completion:
+  title: RELX acquires Doctrine to accelerate its growth in legal AI
+  url: https://en.paperjam.lu/article/relx-acquires-doctrine-to-accelerate-its-growth-in-legal-ai
+  accessed_date: 2026-10-22
+  publisher: Paperjam
+  source_type: news
+  published_date: 2026-09-03
+doctrine-summit-2023:
+  title: Doctrine receives growth investment from Summit Partners
+  url: https://www.summitpartners.com/news/doctrine-receives-growth-investment-from-summit-partners-to-build-leader-in-ai-powered-legal-intelligence
+  accessed_date: 2026-10-22
+  publisher: Summit Partners
+  source_type: announcement
+  published_date: 2023-04
+doctrine-techcrunch-2018:
+  title: Doctrine raises $11.6 million for its legal search engine
+  url: https://techcrunch.com/?p=1665641
+  accessed_date: 2026-10-22
+  publisher: TechCrunch
+  source_type: news
+  published_date: 2018-06
+doctrine-clay:
+  title: How much did Doctrine raise? Funding & key investors
+  url: https://www.clay.com/dossier/doctrine-funding
+  accessed_date: 2026-10-22
+  publisher: Clay
+  source_type: database
+
+# --- Midpage ---
+midpage-seed-lawnext:
+  title: Legal research startup Midpage raises $4M, launches Proposition Search
+  url: https://www.lawnext.com/2025/06/legal-research-startup-midpage-raises-4m-launches-proposition-search-feature-channeling-the-spirit-of-casetext.html
+  accessed_date: 2026-10-22
+  publisher: LawNext
+  source_type: news
+  published_date: 2025-06
+midpage-seed-artificiallawyer:
+  title: Midpage bags $4m seed + launches 'Proposition Search'
+  url: https://www.artificiallawyer.com/2025/06/02/midpage-bags-4m-seed-launches-proposition-search/
+  accessed_date: 2026-10-22
+  publisher: Artificial Lawyer
+  source_type: news
+  published_date: 2025-06-02
+midpage-statutes-2026:
+  title: Midpage adds federal and state statutes, regulations and agency guidance
+  url: https://www.lawnext.com/2026/07/legal-research-startup-midpage-crosses-another-threshold-of-coverage-adding-federal-and-state-statutes-regulations-and-agency-guidance.html
+  accessed_date: 2026-10-22
+  publisher: LawNext
+  source_type: news
+  published_date: 2026-07
+midpage-litera-2026:
+  title: Litera partners with Midpage to embed legal research in Lito
+  url: https://www.lawnext.com/2026/03/litera-partners-with-midpage-to-embed-legal-research-in-legal-agent-lito-as-benchmark-study-highlights-power-of-combined-llm-with-rules-based-engines.html
+  accessed_date: 2026-10-22
+  publisher: LawNext
+  source_type: news
+  published_date: 2026-03
+
+# --- Blue J ---
+bluej-about:
+  title: The Blue J story
+  url: https://www.bluej.com/about-us
+  accessed_date: 2026-10-22
+  publisher: Blue J
+  source_type: company_website
+bluej-series-d:
+  title: Blue J secures $122m Series D funding for AI tax platform
+  url: https://www.internationalaccountingbulletin.com/news/blue-j-secures-122m-funding/
+  accessed_date: 2026-10-22
+  publisher: International Accounting Bulletin
+  source_type: news
+  published_date: 2025-08-05
+bluej-ibfd:
+  title: Blue J and IBFD unveil AI platform for instant cross-border tax research
+  url: https://www.ibfd.org/news/blue-j-and-ibfd-unveil-ai-platform-instant-cross-border-tax-research
+  accessed_date: 2026-10-22
+  publisher: IBFD
+  source_type: announcement
+  published_date: 2025-09-03
+
+# --- Thomson Reuters ---
+tr-cocounsel-tax-2026:
+  title: Thomson Reuters launches AI for tax and audit that knows the answer, and why it's right
+  url: https://www.thomsonreuters.com/en/press-releases/2026/october/thomson-reuters-launches-ai-for-tax-and-audit-that-knows-the-answer-and-why-it-is-right
+  accessed_date: 2026-10-22
+  publisher: Thomson Reuters
+  source_type: announcement
+  published_date: 2026-10-22
+tr-thomson-1-lawnext:
+  title: Thomson Reuters launches Thomson, its own proprietary LLM trained on Westlaw and Practical Law content
+  url: https://lawnext.com/2026/08/thomson-reuters-launches-thomson-its-own-proprietary-llm-trained-on-westlaw-and-practical-law-content.html
+  accessed_date: 2026-10-22
+  publisher: LawNext
+  source_type: news
+  published_date: 2026-08
+
+# --- LexisNexis ---
+lexisnexis-tolley-ai:
+  title: Tolley announces the development of Tolley+ AI
+  url: https://www.lexisnexis.com/community/pressroom/b/news/posts/tolley-announces-the-development-of-tolley-ai-as-industry-report-reveals-that-two-thirds-of-uk-tax-professionals-have-already-embraced-ai
+  accessed_date: 2026-10-22
+  publisher: LexisNexis
+  source_type: announcement
+  published_date: 2024-06-27
+
+# --- Croner-i ---
+croneri-intelligence:
+  title: Croner Intelligence
+  url: https://intelligence.croneri.co.uk/
+  accessed_date: 2026-10-22
+  publisher: Croner-i
+  source_type: company_website
+croneri-kpmg-alliance:
+  title: Croner-i and KPMG UK announce alliance on tax content
+  url: https://kpmg.com/uk/en/media/press-releases/2025/04/croner-i-and-kpmg-uk-announce-alliance-on-tax.html
+  accessed_date: 2026-10-22
+  publisher: KPMG UK
+  source_type: announcement
+  published_date: 2025-04
+
+# --- GAIN Tax ---
+gaintax-home:
+  title: AI tax and business law research for the UK
+  url: https://gaintax.co.uk/
+  accessed_date: 2026-10-22
+  publisher: GAIN Tax
+  source_type: company_website
+gaintax-codex:
+  title: Globe AI Neural Tax
+  url: https://techindex.law.stanford.edu/companies/globe-ai-neural-tax
+  accessed_date: 2026-10-22
+  publisher: Stanford CodeX
+  source_type: database
+
+# --- Norm Ai ---
+normai-home:
+  url: https://www.norm.ai/
+  accessed_date: 2026-10-22
+  publisher: Norm Ai
+  source_type: company_website
+normai-series-c:
+  title: Norm Ai raises $120m to expand AI-native legal platform
+  url: https://fintech.global/2026/07/08/norm-ai-raises-120m-to-expand-ai-native-legal-platform/
+  accessed_date: 2026-10-22
+  publisher: FinTech Global
+  source_type: news
+  published_date: 2026-07-08
+normai-series-a:
+  title: US regtech start-up Norm Ai raises $27m Series A funding
+  url: https://www.fintechfutures.com/fintech-start-ups/us-regtech-start-up-norm-ai-raises-27m-series-a-funding
+  accessed_date: 2026-10-22
+  publisher: FinTech Futures
+  source_type: news
+
+# --- UnlikelyAI ---
+unlikelyai-home:
+  url: https://www.unlikely.ai/
+  accessed_date: 2026-10-22
+  publisher: UnlikelyAI
+  source_type: company_website
+unlikelyai-seed:
+  title: Unlikely AI raises $20m in oversubscribed seed round
+  url: https://cambridgenetwork.co.uk/news/unlikely-ai-raises-20m-oversubscribed-seed-round
+  accessed_date: 2026-10-22
+  publisher: Cambridge Network
+  source_type: news
+  published_date: 2022-09-12
+
+# --- Imandra ---
+imandra-universe:
+  title: Imandra Inc. unveils Imandra Universe
+  url: https://www.imandra.ai/articles/imandra-universe-launch
+  accessed_date: 2026-10-22
+  publisher: Imandra
+  source_type: announcement
+  published_date: 2025-06-04
+imandrax-site:
+  title: ImandraX
+  url: https://imandrax.dev/
+  accessed_date: 2026-10-22
+  publisher: Imandra
+  source_type: company_website
+
+# --- PolicyEngine ---
+policyengine-uk-pypi:
+  title: policyengine-uk
+  url: https://pypi.org/project/policyengine-uk/
+  accessed_date: 2026-10-22
+  publisher: PyPI
+  source_type: database
+policyengine-dgh:
+  title: "Digitizing Policy + Rules as Code: PolicyEngine"
+  url: https://digitalgovernmenthub.org/publications/policyengine/
+  accessed_date: 2026-10-22
+  publisher: Digital Government Hub
+  source_type: news
+
+# --- vLex ---
+vlex-clio-completion:
+  title: Clio completes US$1 billion acquisition of vLex
+  url: https://www.canadianlawyermag.com/resources/legal-technology/clio-completes-us1-billion-acquisition-of-vlex-closes-us500-million-funding-round-at-us5-billion-valuation/393346
+  accessed_date: 2026-10-22
+  publisher: Canadian Lawyer
+  source_type: news
+  published_date: 2025-11
+
+# --- Harvey (tax) ---
+harvey-pwc-tax:
+  title: Harvey co-builds custom model for tax with PwC
+  url: https://www.harvey.ai/blog/harvey-co-builds-custom-model-for-tax-with-pwc
+  accessed_date: 2026-10-22
+  publisher: Harvey
+  source_type: announcement
+  published_date: 2024-09-05
+
+# --- Horizontal AI ---
+anthropic-claude-legal-tc:
+  title: The AI legal services industry is heating up, and Anthropic is getting in on the action
+  url: https://techcrunch.com/2026/05/12/the-ai-legal-services-industry-is-heating-up-anthropic-is-getting-in-on-the-action/
+  accessed_date: 2026-10-22
+  publisher: TechCrunch
+  source_type: news
+  published_date: 2026-05-12
+anthropic-kpmg:
+  title: KPMG integrates Claude across its workforce
+  url: https://www.anthropic.com/news/anthropic-kpmg
+  accessed_date: 2026-10-22
+  publisher: Anthropic
+  source_type: announcement
+  published_date: 2026-05-19
+google-gemini-legal:
+  title: Google Cloud launches Gemini Enterprise for Legal
+  url: https://www.googlecloudpresscorner.com/2026-08-25-Google-Cloud-Launches-Gemini-Enterprise-for-Legal
+  accessed_date: 2026-10-22
+  publisher: Google Cloud
+  source_type: announcement
+  published_date: 2026-08-25
+microsoft-copilot-legal:
+  title: Microsoft launches Copilot for Legal
+  url: https://artificiallawyer.com/2026/10/15/microsoft-launches-copilot-for-legal-brace-for-impact
+  accessed_date: 2026-10-22
+  publisher: Artificial Lawyer
+  source_type: news
+  published_date: 2026-10-15
+openai-pwc-harvey:
+  title: PwC partners with OpenAI and Harvey to build domain-specific foundation models
+  url: https://www.pwc.com/gx/en/news-room/press-releases/2023/pwc-partners-with-openai-and-harvey.html
+  accessed_date: 2026-10-22
+  publisher: PwC
+  source_type: announcement
+  published_date: 2023-10
+pwc-uk-tax-assistant:
+  title: PwC UK launches a UK tax AI assistant tool with strategic alliance partners, Harvey and OpenAI
+  url: https://www.pwc.co.uk/press-room/press-releases/corporate-news/pwc-uk-launch-uk-tax-ai-assistant-tool.html
+  accessed_date: 2026-10-22
+  publisher: PwC UK
+  source_type: announcement
+  notes: Page returned 403 on access; details as reported in search coverage.
+metis-home:
+  url: https://metisreasoning.ai/
+  accessed_date: 2026-10-22
+  publisher: Metis Reasoning
+  source_type: company_website
+metis-tnw:
+  title: Ex-DeepMind researcher Thore Graepel launches London AI lab Metis Reasoning
+  url: https://thenextweb.com/news/metis-reasoning-thore-graepel-alphago-london-ai-lab
+  accessed_date: 2026-10-22
+  publisher: The Next Web
+  source_type: news
+  published_date: 2026-10-20
+metis-whitepaper:
+  title: The Age of Reasoning
+  url: https://metisreasoning.ai/whitepaper/the-age-of-reasoning-2026-10.pdf
+  accessed_date: 2026-10-22
+  publisher: Metis Reasoning
+  source_type: announcement
+  published_date: 2026-10
+
+# --- Luminance ---
+luminance-home:
+  url: https://www.luminance.com
+  accessed_date: 2026-10-23
+  publisher: Luminance
+  source_type: company_website
+luminance-contact:
+  title: Contact
+  url: https://www.luminance.com/company/contact
+  accessed_date: 2026-10-23
+  publisher: Luminance
+  source_type: company_website
+luminance-companies-house:
+  title: LUMINANCE TECHNOLOGIES LTD (09857705)
+  url: https://find-and-update.company-information.service.gov.uk/company/09857705
+  accessed_date: 2026-10-23
+  publisher: Companies House
+  source_type: filing
+luminance-series-b-lit:
+  title: "Breaking news: Luminance raises $40m Series B"
+  url: https://legaltechnology.com/2024/04/02/breaking-news-luminance-raises-40m-series-b/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2024-04-02
+luminance-series-c-forestay:
+  title: Forestay participates in $75 million Series C for Luminance
+  url: https://bflexion.com/news/forestay-participates-75-million-series-c-luminance-pioneer-legal-grade%E2%84%A2-ai
+  accessed_date: 2026-10-23
+  publisher: Forestay Capital / Bflexion
+  source_type: announcement
+  published_date: 2025-02
+  notes: Investor announcement; undated on the page.
+luminance-series-c-legalio:
+  title: Luminance secures $75 million for AI expansion in legal tech
+  url: https://www.legal.io/blog/5576402/Luminance-Secures-75-Million-for-AI-Expansion-in-Legal-Tech
+  accessed_date: 2026-10-23
+  publisher: Legal.io
+  source_type: news
+  published_date: 2025-02-17
+luminance-techeu-2026:
+  title: Legaltech Luminance unveils its biggest platform upgrade in a decade
+  url: https://tech.eu/2026/01/27/legaltech-luminance-unveils-its-biggest-platform-upgrade-in-a-decade/
+  accessed_date: 2026-10-23
+  publisher: Tech.eu
+  source_type: news
+  published_date: 2026-01-27
+luminance-lexisnexis-2026:
+  title: LexisNexis and Luminance announce strategic alliance
+  url: https://www.lexisnexis.com/community/pressroom/b/news/posts/lexisnexis-and-luminance-announce-strategic-alliance-to-extend-authoritative-legal-ai-content-and-technology-into-enterprise-contract-workflows
+  accessed_date: 2026-10-23
+  publisher: LexisNexis
+  source_type: announcement
+  published_date: 2026-04-21
+luminance-cityam-2026:
+  title: Luminance bets on in-house AI over 'rented intelligence'
+  url: https://www.resultsense.com/news/2026-06-25-luminance-build-vs-rent-ai/
+  accessed_date: 2026-10-23
+  publisher: Resultsense (republishing City AM)
+  source_type: news
+  published_date: 2026-06-25
+  notes: Original at https://www.cityam.com/luminances-boss-why-building-our-own-ai-beats-rented-intelligence/
+
+# --- Ironclad ---
+ironclad-home:
+  url: https://ironcladapp.com
+  accessed_date: 2026-10-23
+  publisher: Ironclad
+  source_type: company_website
+ironclad-arr-2026:
+  title: Ironclad surpasses $200 million in annual recurring revenue
+  url: https://www.prnewswire.com/news-releases/ironclad-surpasses-200-million-in-annual-recurring-revenue-entering-a-new-phase-of-ai-growth-302686054.html
+  accessed_date: 2026-10-23
+  publisher: Ironclad (PR Newswire)
+  source_type: announcement
+  published_date: 2026-02-12
+ironclad-lit-2026:
+  title: Ironclad hits $200m ARR mark - we interview CEO Dan Springer
+  url: https://legaltechnology.com/ironclad-hits-200m-arr-mark-we-interview-ceo-dan-springer/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2026-02-27
+ironclad-jurist-2024:
+  title: Ironclad launches Jurist, an AI legal assistant
+  url: https://ironcladapp.com/blog/ai-legal-assistant-jurist
+  accessed_date: 2026-10-23
+  publisher: Ironclad
+  source_type: announcement
+  published_date: 2024-11-14
+ironclad-ltm-2022:
+  title: Ironclad raises $150M at $3.2B valuation
+  url: https://www.legaltechmonitor.com/2022/01/ironclad-raises-150m-at-3-2b-valuation/
+  accessed_date: 2026-10-23
+  publisher: Legal Tech Monitor
+  source_type: news
+  published_date: 2022-01-18
+ironclad-sacra:
+  title: Ironclad revenue, valuation & funding
+  url: https://sacra.com/c/ironclad/
+  accessed_date: 2026-10-23
+  publisher: Sacra
+  source_type: database
+
+# --- Icertis ---
+icertis-series-e-2019:
+  title: Icertis raises $115 million Series E
+  url: https://www.icertis.com/company/news/icertis-series-e/
+  accessed_date: 2026-10-23
+  publisher: Icertis
+  source_type: announcement
+  published_date: 2019-07-17
+icertis-series-d-2018:
+  title: Icertis collects $50m Series D round led by Meritech
+  url: https://fintech.global/2018/02/08/icertis-collects-50m-series-d-round-led-by-meritech/
+  accessed_date: 2026-10-23
+  publisher: FinTech Global
+  source_type: news
+  published_date: 2018-02-08
+icertis-series-f-2021:
+  title: Icertis closes $80 million Series F at a valuation of over $2.8B
+  url: https://www.icertis.com/company/news/icertis-series-f/
+  accessed_date: 2026-10-23
+  publisher: Icertis
+  source_type: announcement
+  published_date: 2021-03-11
+icertis-techcrunch-debt-2022:
+  title: Contract lifecycle management vendor Icertis secures $150M in debt to stave off rivals
+  url: https://techcrunch.com/2022/10/31/contract-lifecycle-management-vendor-icertis-secures-150m-in-debt-to-stave-off-rivals
+  accessed_date: 2026-10-23
+  publisher: TechCrunch
+  source_type: news
+  published_date: 2022-10-31
+icertis-geekwire-2025:
+  title: Contract management software company Icertis lands $50M
+  url: https://www.geekwire.com/2025/contract-management-software-company-icertis-lands-50m/
+  accessed_date: 2026-10-23
+  publisher: GeekWire
+  source_type: news
+  published_date: 2025-03
+  notes: Page blocks automated fetching; contents confirmed via search excerpts and Sacra.
+icertis-sacra:
+  title: Icertis revenue, valuation & funding
+  url: https://sacra.com/c/icertis/
+  accessed_date: 2026-10-23
+  publisher: Sacra
+  source_type: database
+icertis-dioptra-2025:
+  title: Icertis acquires Dioptra to deliver AI-first contracting experience for legal
+  url: https://www.icertis.com/company/news/icertis-acquires-dioptra-to-deliver-ai-first-contracting-experience-for-legal/
+  accessed_date: 2026-10-23
+  publisher: Icertis
+  source_type: announcement
+  published_date: 2025-11-19
+icertis-bloomberg-2026-02:
+  title: SoftBank-backed Icertis said to work with Goldman on potential $5 billion sale
+  url: https://www.bloomberg.com/news/articles/2026-02-11/softbank-backed-icertis-said-to-work-with-goldman-on-potential-5-billion-sale
+  accessed_date: 2026-10-23
+  publisher: Bloomberg
+  source_type: news
+  published_date: 2026-02-11
+icertis-vera-2026:
+  title: Icertis reimagines enterprise contracting experience powered by Vera
+  url: https://www.icertis.com/company/news/icertis-reimagines-enterprise-contracting-experience-powered-by-vera/
+  accessed_date: 2026-10-23
+  publisher: Icertis
+  source_type: announcement
+  published_date: 2026-06-02
+icertis-ceo-2026:
+  title: Icertis announces CEO transition
+  url: https://www.icertis.com/company/news/icertis-announces-ceo-transition/
+  accessed_date: 2026-10-23
+  publisher: Icertis
+  source_type: announcement
+  published_date: 2026-07-17
+
+# --- Spellbook ---
+spellbook-home:
+  url: https://spellbook.com
+  accessed_date: 2026-10-23
+  publisher: Spellbook
+  source_type: company_website
+spellbook-series-a-betakit:
+  title: Spellbook secures $27-million CAD Series A to scale "AI copilot for lawyers"
+  url: https://betakit.com/spellbook-secures-20-million-to-scale-ai-copilot-for-lawyers/
+  accessed_date: 2026-10-23
+  publisher: BetaKit
+  source_type: news
+  published_date: 2024-01-24
+spellbook-series-b-betakit:
+  title: Spellbook raises $50-million USD Series B led by Khosla Ventures
+  url: https://betakit.com/spellbook-raises-50-million-usd-series-b-led-by-khosla-ventures/
+  accessed_date: 2026-10-23
+  publisher: BetaKit
+  source_type: news
+  published_date: 2025-10-09
+spellbook-debt-betakit:
+  title: Spellbook looks to scoop up legal AI competitors with $40-million USD in debt financing
+  url: https://betakit.com/on-track-to-hit-100-million-usd-arr-spellbook-partners-with-canadian-bar-association/
+  accessed_date: 2026-10-23
+  publisher: BetaKit
+  source_type: news
+  published_date: 2026-03-04
+spellbook-debt-artificiallawyer:
+  title: Spellbook gets $40m debt for legal AI M&A
+  url: https://www.artificiallawyer.com/2026/03/04/spellbook-gets-40m-debt-for-legal-ai-ma/
+  accessed_date: 2026-10-23
+  publisher: Artificial Lawyer
+  source_type: news
+  published_date: 2026-03-04
+
+# --- LegalOn ---
+legalon-corporate:
+  title: LegalOn Technologies, Inc. (corporate site)
+  url: https://en.legalontech.jp/
+  accessed_date: 2026-10-23
+  publisher: LegalOn Technologies
+  source_type: company_website
+legalon-series-e:
+  title: LegalOn raises $50M Series E led by Goldman Sachs Growth Equity
+  url: https://www.legalontech.com/post/legalon-closes-50-million-series-e
+  accessed_date: 2026-10-23
+  publisher: LegalOn Technologies
+  source_type: announcement
+  published_date: 2025-07-24
+legalon-series-d-bridge:
+  title: LegalForce raises about JPY 13.7 billion in Series D
+  url: https://thebridge.jp/2022/06/legalforce-series-d-round-funding
+  accessed_date: 2026-10-23
+  publisher: BRIDGE
+  source_type: news
+  published_date: 2022-06-24
+legalon-lawnext-2022:
+  title: Major Japanese contract review company expands to U.S., names Daniel Lewis as CEO
+  url: https://www.lawnext.com/2022/12/major-japanese-contract-review-company-expands-to-u-s-names-former-ravel-law-founder-and-lexisnexis-exec-daniel-lewis-as-ceo.html
+  accessed_date: 2026-10-23
+  publisher: LawSites
+  source_type: news
+  published_date: 2022-12-01
+legalon-fides:
+  title: LegalOn acquires Fides to streamline governance for in-house legal teams
+  url: https://www.legalontech.com/press-releases/legalon-acquires-fides-to-streamline-governance-for-in-house-legal-teams
+  accessed_date: 2026-10-23
+  publisher: LegalOn Technologies
+  source_type: announcement
+  published_date: 2025-10-21
+legalon-9000-customers:
+  title: LegalOn surpasses 9,000 customers in its fastest growth to date
+  url: https://www.legalontech.com/press-releases/legalon-surpasses-9000-customers
+  accessed_date: 2026-10-23
+  publisher: LegalOn Technologies
+  source_type: announcement
+  published_date: 2026-08-19
+
+# --- Market context (cited by analysis/) ---
+hmrc-genai-guidance:
+  title: Guidelines for using generative artificial intelligence if you're a software developer
+  url: https://www.gov.uk/guidance/guidelines-for-using-generative-artificial-intelligence-if-youre-a-software-developer
+  accessed_date: 2026-10-22
+  publisher: HM Revenue & Customs
+  source_type: official_guidance
+  published_date: 2026-01-28
+
+# --- Verification-centred companies (added 2026-10-23) ---
+pramaana-home:
+  title: Pramaana Labs - AI That Proves Its Work
+  url: https://pramaanalabs.ai/
+  accessed_date: 2026-10-23
+  publisher: Pramaana Labs
+  source_type: company_website
+pramaana-tnw:
+  title: Pramaana Labs raised $27M to wrap AI in mathematical proof
+  url: https://thenextweb.com/news/pramaana-labs-27m-seed-formal-verification-ai
+  accessed_date: 2026-10-23
+  publisher: The Next Web
+  source_type: news
+  published_date: 2026-06-18
+pramaana-techtimes:
+  title: "AI formal verification startup Pramaana raises $27M: proof replaces probability"
+  url: https://www.techtimes.com/articles/318589/20260617/ai-formal-verification-startup-pramaana-raises-27m-proof-replaces-probability.htm
+  accessed_date: 2026-10-23
+  publisher: Tech Times
+  source_type: news
+  published_date: 2026-06-17
+pramaana-tamradar:
+  title: Pramaana Labs raises $27M seed for AI verification layer
+  url: https://www.tamradar.com/funding-rounds/pramaana-labs-seed-27m
+  accessed_date: 2026-10-23
+  publisher: TAMradar
+  source_type: database
+harmonic-series-c:
+  title: Harmonic builds momentum towards mathematical superintelligence with $120 million Series C
+  url: https://secure.businesswire.com/news/home/20251125727962/en/Harmonic-Builds-Momentum-Towards-Mathematical-Superintelligence-with-%24120-Million-Series-C
+  accessed_date: 2026-10-23
+  publisher: Harmonic (Business Wire)
+  source_type: announcement
+  published_date: 2025-11-25
+axiom-seedtable:
+  title: Axiom Math Series A, March 2026
+  url: https://seedtable.com/companies/axiom-math/funding-rounds/series-a-2026-03
+  accessed_date: 2026-10-23
+  publisher: Seedtable
+  source_type: database
+ec-cnbc:
+  title: Scientist behind IBM Watson raised $60 million for Elemental Cognition
+  url: https://www.cnbc.com/2023/08/17/scientist-behind-ibm-watson-raised-60-million-for-elemental-cognition.html
+  accessed_date: 2026-10-23
+  publisher: CNBC
+  source_type: news
+  published_date: 2023-08-17
+ec-accuracy:
+  title: Elemental Cognition sets new standard for generative AI, achieves 100% accuracy in complex reasoning scenarios
+  url: https://www.newswire.com/news/elemental-cognition-sets-new-standard-for-generative-ai-achieves-100-22248725
+  accessed_date: 2026-10-23
+  publisher: Elemental Cognition
+  source_type: announcement
+  published_date: 2024-02-20
+catala-home:
+  title: Catala — Law to Code
+  url: https://catala-lang.org/
+  accessed_date: 2026-10-23
+  publisher: Catala project (Inria)
+  source_type: company_website
+catala-cnaf-lmi:
+  title: La Cnaf contribue au projet open source Catala de l'Inria
+  url: https://www.lemondeinformatique.fr/actualites/lire-la-cnaf-contribue-au-projet-open-source-catala-de-l-inria-100453.html
+  accessed_date: 2026-10-23
+  publisher: Le Monde Informatique
+  source_type: news
+  published_date: 2026-06-16
+openfisca-home:
+  title: OpenFisca
+  url: https://openfisca.org/en/
+  accessed_date: 2026-10-23
+  publisher: OpenFisca
+  source_type: company_website
+legalese-verification:
+  title: From vibes to verification
+  url: https://legalese.com/posts/2026-04-01-from-vibes-to-verification
+  accessed_date: 2026-10-23
+  publisher: Legalese
+  source_type: announcement
+  published_date: 2026-04-01
+legalese-e27:
+  title: The startup that wants to automate legal services secures US$418K
+  url: https://e27.co/the-startup-that-wants-to-automate-legal-services-secures-us418k-20170110/
+  accessed_date: 2026-10-23
+  publisher: e27
+  source_type: news
+  published_date: 2017-01-10
+neota-home:
+  url: https://www.neotalogic.com/
+  accessed_date: 2026-10-23
+  publisher: Neota Logic
+  source_type: company_website
+neota-codex:
+  title: Neota
+  url: https://techindex.law.stanford.edu/companies/neota
+  accessed_date: 2026-10-23
+  publisher: Stanford CodeX
+  source_type: database
+clearbrief-citecheck-lawnext:
+  title: Clearbrief launches Cite Check Report to give law firm partners an audit trail against AI hallucinations
+  url: https://www.lawnext.com/2025/12/clearbrief-launches-cite-check-report-to-give-law-firm-partners-an-audit-trail-against-ai-hallucinations.html
+  accessed_date: 2026-10-23
+  publisher: LawNext
+  source_type: news
+  published_date: 2025-12-16
+briefcatch-realitycheck-atl:
+  title: New tool catches AI hallucinations in legal briefs
+  url: https://abovethelaw.com/2026/03/new-tool-catches-ai-hallucinations-in-legal-briefs/
+  accessed_date: 2026-10-23
+  publisher: Above the Law
+  source_type: news
+  published_date: 2026-03-17
+brentworks-home:
+  url: https://brentworks.ai/
+  accessed_date: 2026-10-23
+  publisher: BrentWorks
+  source_type: company_website
+brentworks-citesentinel:
+  title: BrentWorks launches CiteSentinel to verify legal citations
+  url: https://letsdatascience.com/news/brentworks-launches-citesentinel-to-verify-legal-citations-3ce05e5e
+  accessed_date: 2026-10-23
+  publisher: Let's Data Science
+  source_type: news
+  published_date: 2026-05
+citeproof-home:
+  url: https://getciteproof.com/
+  accessed_date: 2026-10-23
+  publisher: CiteProof
+  source_type: company_website
+citeproof-register:
+  title: New online tool will check lawyers' sloppy AI-written briefs
+  url: https://www.theregister.com/ai-and-ml/2026/10/16/new-online-tool-will-check-lawyers-sloppy-ai-written-briefs-since-they-cant-seem-to-be-bothered/5303589
+  accessed_date: 2026-10-23
+  publisher: The Register
+  source_type: news
+  published_date: 2026-10-16
+
+# --- IQdoc State of Legal AI (market report) and companies added from it ---
+iqdoc-state-2026:
+  title: "The State of Legal AI, August 2026"
+  url: https://www.iqdoc.app/research/state-of-legal-ai
+  accessed_date: 2026-10-23
+  publisher: IQdoc
+  source_type: database
+  published_date: 2026-08-25
+  notes: >-
+    Survey of 95 funded AI-native legal companies (excludes incumbents). Funding
+    figures carry high/med/low confidence flags; evidence scores measure public
+    disclosure, not product quality. IQdoc sells its own accuracy-audited product.
+paxton-series-a:
+  title: GenAI legal assistant Paxton raises $22m Series A
+  url: https://legaltechnology.com/genai-legal-assistant-paxton-raises-22m-series-a/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2025-01
+wexler-legora-press:
+  title: Legora is acquiring Wexler
+  url: https://legora.com/newsroom/legora-is-acquiring-wexler
+  accessed_date: 2026-10-23
+  publisher: Legora
+  source_type: announcement
+  published_date: 2026-07-29
+wexler-legora-lit:
+  title: Legora is acquiring Wexler, its fifth acquisition in 2026
+  url: https://legaltechnology.com/legora-is-acquiring-wexler-its-fifth-acquisition-in-2026/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2026-07
+qura-legora-press:
+  title: Legora acquires Qura to build the world's leading AI-native legal research platform
+  url: https://legora.com/newsroom/legora-acquires-qura-to-build-the-world%E2%80%99s-leading-ai-native-legal-research-platform
+  accessed_date: 2026-10-23
+  publisher: Legora
+  source_type: announcement
+  published_date: 2026-04-23
+qura-legora-al:
+  title: Legora buys Swedish legal research startup Qura
+  url: https://www.artificiallawyer.com/2026/04/23/legora-buys-swedish-legal-research-startup-qura/
+  accessed_date: 2026-10-23
+  publisher: Artificial Lawyer
+  source_type: news
+  published_date: 2026-04-23
+semeris-2025:
+  title: Semeris raises $4.3m to expand AI-powered legal document analysis in finance
+  url: https://fintech.global/2025/02/03/semeris-raises-4-3m-to-expand-ai-powered-legal-document-analysis-in-finance/
+  accessed_date: 2026-10-23
+  publisher: FinTech Global
+  source_type: news
+  published_date: 2025-02-03
+twin1-seed-al:
+  title: Ex-Eigen team raises $20m seed for Twin1
+  url: https://www.artificiallawyer.com/2026/08/20/ex-eigen-team-raises-20m-seed-for-twin1/
+  accessed_date: 2026-10-23
+  publisher: Artificial Lawyer
+  source_type: news
+  published_date: 2026-08-20
+bench-iq-seed:
+  title: Bench IQ raises $5.3 million seed round to arm litigators with AI-driven intel on judges
+  url: https://www.businesswire.com/news/home/20250827577224/en/Bench-IQ-Raises-5.3-Million-Seed-Round-to-Arm-Litigators-with-AI-Driven-Intel-on-Judges
+  accessed_date: 2026-10-23
+  publisher: Bench IQ (Business Wire)
+  source_type: announcement
+  published_date: 2025-08-27
+jus-mundi-series-b:
+  title: Jus Mundi bags $22m, launches 'Jus AI' arbitration assistant
+  url: https://www.artificiallawyer.com/2024/09/12/jus-mundi-bags-22m-launches-jus-ai-arbitration-assistant/
+  accessed_date: 2026-10-23
+  publisher: Artificial Lawyer
+  source_type: news
+  published_date: 2024-09-12
+
+# --- Founding years (backfill, October 2026) ---
+axiom-bi-2025:
+  title: How a 24-year-old Stanford Ph.D. dropout lured some of Meta's brightest minds to join her AI math startup
+  url: https://www.businessinsider.com/axiom-math-stanford-dropout-meta-ai-researchers-startup-2025-12
+  accessed_date: 2026-10-23
+  publisher: Business Insider
+  source_type: news
+  published_date: 2025-12
+  notes: Read via search excerpt.
+briefcatch-about:
+  title: About BriefCatch
+  url: https://briefcatch.com/about/
+  accessed_date: 2026-10-23
+  publisher: BriefCatch
+  source_type: company_website
+clearbrief-lit-2024:
+  title: Legal AI startup Clearbrief raises $4m financing
+  url: https://legaltechnology.com/legal-ai-startup-clearbrief-raises-4m-financing/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2024-06-26
+google-our-story:
+  title: Our story
+  url: https://about.google/our-story/
+  accessed_date: 2026-10-23
+  publisher: Google
+  source_type: company_website
+harmonic-siliconangle-2025:
+  title: Harmonic raises $100M at nearly $900M valuation to scale AI model for formal mathematical reasoning
+  url: https://siliconangle.com/2025/07/10/harmonic-raises-100m-nearly-900m-valuation-scale-ai-model-formal-mathematical-reasoning/
+  accessed_date: 2026-10-23
+  publisher: SiliconANGLE
+  source_type: news
+  published_date: 2025-07-10
+lexisnexis-fundinguniverse:
+  title: LEXIS-NEXIS Group history
+  url: https://www.fundinguniverse.com/company-histories/lexis-nexis-group-history/
+  accessed_date: 2026-10-23
+  publisher: FundingUniverse
+  source_type: database
+  notes: Company history compiled from the International Directory of Company Histories; read via search excerpt.
+microsoft-facts:
+  title: Facts about Microsoft
+  url: https://news.microsoft.com/facts-about-microsoft/
+  accessed_date: 2026-10-23
+  publisher: Microsoft
+  source_type: company_website
+openfisca-oecd-opsi:
+  title: About OpenFisca (whitepaper attachment)
+  url: https://oecd-opsi.org/wp-content/uploads/2022/09/Whitepaper-Attachment-02-About-OpenFisca.pdf
+  accessed_date: 2026-10-23
+  publisher: OECD Observatory of Public Sector Innovation
+  source_type: official_guidance
+  notes: 2011 start confirmed via search excerpts from several sources.
+policyengine-2021-review:
+  title: PolicyEngine's 2021 year in review
+  url: https://maxghenis.substack.com/p/policyengines-2021-year-in-review-cfb4893ecf2e
+  accessed_date: 2026-10-23
+  publisher: Max Ghenis (PolicyEngine co-founder)
+  source_type: announcement
+  published_date: 2021-12-29
+tr-completion-2008:
+  title: Thomson completes acquisition of Reuters; Thomson Reuters shares begin trading today
+  url: https://www.sec.gov/Archives/edgar/data/0001075124/000095012308004261/y54856aexv99w1.htm
+  accessed_date: 2026-10-23
+  publisher: Thomson Reuters (SEC Form 6-K exhibit)
+  source_type: filing
+  published_date: 2008-04-17
+unlikelyai-companies-house:
+  title: UNLIKELY ARTIFICIAL INTELLIGENCE LIMITED (11445207)
+  url: https://find-and-update.company-information.service.gov.uk/company/11445207
+  accessed_date: 2026-10-23
+  publisher: Companies House
+  source_type: filing
+vlex-about:
+  title: Our company
+  url: https://us.vlex.com/about-us
+  accessed_date: 2026-10-23
+  publisher: vLex
+  source_type: company_website
+  notes: Page blocks automated fetching; founding year and city confirmed via search excerpts.
+jus-mundi-acton:
+  title: "Jus Mundi (portfolio profile)"
+  url: https://www.actoncapital.com/portfolio/jus-mundi
+  accessed_date: 2026-10-23
+  publisher: Acton Capital
+  source_type: company_website
+  notes: Investor profile; gives founding year 2019 in Paris. One 2021 article says 2018.
+bench-iq-lthub:
+  title: Bench IQ vendor profile
+  url: https://legaltechnologyhub.com/vendors/bench-iq
+  accessed_date: 2026-10-23
+  publisher: Legal Technology Hub
+  source_type: database
+  notes: Lists founding year 2023. Founders named in Legal Tech Monitor's August 2025 seed coverage.
+wexler-startup-corner:
+  title: "Startup Corner: Wexler, your AI copilot for legal disputes"
+  url: https://legaltechnology.com/startup-corner-wexler-your-ai-copilot-for-legal-disputes/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  notes: Founders' interview; founded January 2023 through Entrepreneur First. PitchBook lists 2022.
+
+# --- Priority shortlist batch (added 2026-10-23) ---
+clio-series-g-prn:
+  title: Clio completes landmark $1B vLex acquisition and announces $500M Series G funding round at $5B valuation
+  url: https://www.prnewswire.com/news-releases/clio-completes-landmark-1b-vlex-acquisition-and-announces-500m-series-g-funding-round-at-5b-valuation-302609582.html
+  accessed_date: 2026-10-23
+  publisher: Clio
+  source_type: announcement
+  published_date: 2025-11-10
+clio-series-g-lit:
+  title: Clio completes $1bn acquisition of vLex + raises $500m Series G at $5bn valuation
+  url: https://legaltechnology.com/2025/11/10/clio-completes-1bn-acquisition-of-vlex-raises-500m-series-g-at-5bn-valuation/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2025-11-10
+ivo-series-a-gnw:
+  title: Ivo raises $16M Series A to deliver reliable AI contract review at scale, as it launches Ivo Search Agent
+  url: https://www.globenewswire.com/news-release/2025/02/05/3021329/0/en/Ivo-raises-16M-Series-A-to-deliver-reliable-AI-contract-review-at-scale-as-it-launches-Ivo-Search-Agent.html
+  accessed_date: 2026-10-23
+  publisher: Ivo
+  source_type: announcement
+  published_date: 2025-02-05
+ivo-series-b-lit:
+  title: Contract review platform Ivo raises $55m Series B
+  url: https://legaltechnology.com/contract-review-platform-ivo-raises-55m-series-b/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2026-01
+spotdraft-series-b-blog:
+  title: SpotDraft raises $54M to scale the future of AI CLM
+  url: https://www.spotdraft.com/blog/spotdraft-secures-54-million-to-lead-ai-contract-lifecycle-management
+  accessed_date: 2026-10-23
+  publisher: SpotDraft
+  source_type: announcement
+  published_date: 2025-02-13
+spotdraft-series-a-bw:
+  title: SpotDraft raises $26 million in Series A funding for AI-powered legal software
+  url: https://www.businesswire.com/news/home/20230302005452/en/SpotDraft-Raises-%2426-Million-in-Series-A-Funding-for-AI-Powered-Legal-Software
+  accessed_date: 2026-10-23
+  publisher: SpotDraft (Business Wire)
+  source_type: announcement
+  published_date: 2023-03-02
+spotdraft-qualcomm:
+  title: SpotDraft secures $8M from Qualcomm Ventures, pioneering on-device AI for enterprise legal
+  url: https://www.businesswire.com/news/home/20260126696119/en/SpotDraft-Secures-$8M-from-Qualcomm-Ventures-Pioneering-On-Device-AI-for-Enterprise-Legal
+  accessed_date: 2026-10-23
+  publisher: SpotDraft (Business Wire)
+  source_type: announcement
+  published_date: 2026-01-26
+wordsmith-series-a-lit:
+  title: Wordsmith AI raises $25M Series A and hits $100m valuation in record time
+  url: https://legaltechnology.com/2025/06/03/wordsmith-ai-raises-25m-series-a-and-hits-100m-valuation-in-record-time/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2025-06-03
+noxtua-series-b-techeu:
+  title: Xayn secures €80M to build Europe's privacy-first legal AI, backed by C.H.Beck
+  url: https://tech.eu/2025/04/25/xayn-secures-80m-to-build-europe-s-privacy-first-legal-ai-backed-by-c-h-beck/
+  accessed_date: 2026-10-23
+  publisher: Tech.eu
+  source_type: news
+  published_date: 2025-04-25
+gc-ai-series-b:
+  title: GC AI raises a $60M Series B at a $555M valuation
+  url: https://gc.ai/blog/gc-ai-raises-60m-series-b
+  accessed_date: 2026-10-23
+  publisher: GC AI
+  source_type: announcement
+  published_date: 2025-11
+everlaw-series-d:
+  title: Everlaw secures $202 million Series D round of funding
+  url: https://everlaw.com/blog/everlaw/everlaw-secures-202-million-series-d-round-of-funding
+  accessed_date: 2026-10-23
+  publisher: Everlaw
+  source_type: announcement
+  published_date: 2021-11
+relativity-air-lawnext:
+  title: RelativityOne gets a new name to reflect its increasing capabilities around AI and data
+  url: https://www.lawnext.com/2026/09/relativityone-gets-a-new-name-to-reflect-its-increasing-capabilities-around-ai-and-data.html
+  accessed_date: 2026-10-23
+  publisher: LawNext
+  source_type: news
+  published_date: 2026-09
+evenup-series-d-lit:
+  title: EvenUp raises $135m Series D, valuing the personal injury startup at $1bn
+  url: https://legaltechnology.com/evenup-raises-135m-series-d-valuing-the-personal-injury-startup-at-1bn/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2024-10
+evenup-series-e-bl:
+  title: AI legal tech EvenUp raises $150 million at $2 billion valuation
+  url: https://news.bloomberglaw.com/legal-ops-and-tech/ai-legal-tech-evenup-raises-150-million-at-2-billion-valuation
+  accessed_date: 2026-10-23
+  publisher: Bloomberg Law
+  source_type: news
+  published_date: 2025-10-07
+eve-series-b-lawnext:
+  title: Eve, AI-driven platform for plaintiff-side law firms, raises $103 million in Series B round
+  url: https://www.lawnext.com/2025/09/eve-ai-driven-platform-for-plaintiff-side-law-firms-raises-103-million-in-series-b-round.html
+  accessed_date: 2026-10-23
+  publisher: LawNext
+  source_type: news
+  published_date: 2025-09-30
+eve-series-b-lit:
+  title: Plaintiff legal AI startup Eve raises $103m Series B at a $1bn valuation
+  url: https://legaltechnology.com/plaintiff-legal-ai-startup-eve-raises-103m-series-b-at-a-1bn-valuation/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2025-09-30
+filevine-sacra:
+  title: Filevine revenue, valuation & funding
+  url: https://sacra.com/c/filevine
+  accessed_date: 2026-10-23
+  publisher: Sacra
+  source_type: database
+litera-lito-lawnext:
+  title: Litera introduces Lito, the next evolution of agentic AI in legal
+  url: https://www.lawnext.com/2025/07/litera-introduces-lito-the-next-evolution-of-agentic-ai-in-legal-fully-built-on-your-firms-trusted-experience.html
+  accessed_date: 2026-10-23
+  publisher: LawNext
+  source_type: news
+  published_date: 2025-07
+litera-presskit:
+  title: Litera press kit
+  url: https://www.litera.com/sites/default/files/file/2026-04/Litera%20Press%20Kit.pdf
+  accessed_date: 2026-10-23
+  publisher: Litera
+  source_type: company_website
+  published_date: 2026-04
+brightflag-wk:
+  title: Wolters Kluwer to acquire global legal software provider Brightflag
+  url: https://www.wolterskluwer.com/de-de/news/wolters-kluwer-to-acquire-global-legal-software-provider-brightflag
+  accessed_date: 2026-10-23
+  publisher: Wolters Kluwer
+  source_type: announcement
+  published_date: 2025-05-29
+brightflag-lit:
+  title: Wolters Kluwer to acquire ELM provider Brightflag for €425m
+  url: https://legaltechnology.com/wolters-kluwer-to-acquire-elm-provider-brightflag-for-e425m/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2025-05
+darrow-series-b-calcalist:
+  title: Darrow raises $35 million Series B to detect legal violations with AI platform
+  url: https://www.calcalistech.com/ctechnews/article/rkeopxvkt
+  accessed_date: 2026-10-23
+  publisher: Calcalist
+  source_type: news
+  published_date: 2023-09
+lawhive-series-b-fortune:
+  title: Lawhive raises $60 million Series B
+  url: https://fortune.com/2026/02/05/lawhive-ai-law-firm-startup-series-b-venture-funding/
+  accessed_date: 2026-10-23
+  publisher: Fortune
+  source_type: news
+  published_date: 2026-02-05
+eudia-series-a-verdict:
+  title: Eudia raises up to $105m in Series A round
+  url: https://www.verdict.co.uk/eudia-raises-upto-105m-in-series-a-round/
+  accessed_date: 2026-10-23
+  publisher: Verdict
+  source_type: news
+  published_date: 2025-02-13
+solve-series-b:
+  title: Solve Intelligence raises $40M Series B to build AI for patents and launches Charts
+  url: https://www.solveintelligence.com/blog/post/solve-intelligence-raises-40m-series-b-to-build-ai-for-patents-and-launches-charts
+  accessed_date: 2026-10-23
+  publisher: Solve Intelligence
+  source_type: announcement
+  published_date: 2025-12-09
+robin-series-b:
+  title: Robin AI has raised $26M Series B to fuel global expansion
+  url: https://robinai.com/newsroom/robin-ai-raises-26-million-series-b
+  accessed_date: 2026-10-23
+  publisher: Robin AI
+  source_type: announcement
+  published_date: 2024-01-03
+robin-microsoft-lit:
+  title: Microsoft hires raft of Robin AI engineers to bolster its Word team
+  url: https://legaltechnology.com/microsoft-hires-raft-of-robin-ai-engineers-to-bolster-its-word-team/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2026-01-12
+lexroom-series-a-techeu:
+  title: Italy's Lexroom secures $19M Series A to redefine legal workflows with AI
+  url: https://tech.eu/2025/09/29/italys-lexroom-secures-19m-series-a-to-redefine-legal-workflows-with-ai/
+  accessed_date: 2026-10-23
+  publisher: Tech.eu
+  source_type: news
+  published_date: 2025-09-29
+
+# --- Batch from IQdoc Appendix A: decision automation, research, analytics, compliance ---
+bryter-series-b:
+  title: Announcing a $66 million Series B funding round
+  url: https://bryter.com/press-releases/announcing-a-66-million-series-b-funding-round/
+  accessed_date: 2026-10-23
+  publisher: BRYTER
+  source_type: announcement
+  published_date: 2021-04-07
+josef-2022:
+  title: Legal task automation startup Josef raises $5.2 million
+  url: https://www.startupdaily.net/topic/funding/legal-task-automation-startup-josef-raises-5-2-million/
+  accessed_date: 2026-10-23
+  publisher: Startup Daily
+  source_type: news
+  published_date: 2022-11
+josef-2021:
+  title: No-code legal automation startup Josef raises $2.5M
+  url: https://www.lawnext.com/2021/05/no-code-legal-automation-startup-josef-raises-2-5m.html
+  accessed_date: 2026-10-23
+  publisher: LawNext
+  source_type: news
+  published_date: 2021-05
+checkbox-series-a:
+  title: These two Sydney mates just raised US$23 million for their AI legal startup
+  url: https://www.forbes.com.au/news/innovation/these-two-sydney-mates-just-raised-us23-million-for-their-ai-legal-startup/
+  accessed_date: 2026-10-23
+  publisher: Forbes Australia
+  source_type: news
+  published_date: 2026-01-28
+checkbox-prea:
+  title: No-code app builder Checkbox bags $4.5m
+  url: https://www.artificiallawyer.com/2022/01/25/no-code-app-builder-checkbox-bags-4-5m/
+  accessed_date: 2026-10-23
+  publisher: Artificial Lawyer
+  source_type: news
+  published_date: 2022-01-25
+alexi-series-a:
+  title: Legaltech startup Alexi looks to ramp up hires with $15 million CAD in new funding
+  url: https://betakit.com/legaltech-startup-alexi-looks-to-ramp-up-hires-with-15-million-cad-in-new-funding/
+  accessed_date: 2026-10-23
+  publisher: BetaKit
+  source_type: news
+  published_date: 2024-06-12
+alexi-debt:
+  title: Alexi secures CAD $4.5 million debt facility to accelerate expansion and innovation
+  url: https://www.businesswire.com/news/home/20250211664883/en/Alexi-Secures-CAD-%244.5-Million-Debt-Facility-to-Accelerate-Expansion-and-Innovation
+  accessed_date: 2026-10-23
+  publisher: Alexi (Business Wire)
+  source_type: announcement
+  published_date: 2025-02-11
+pandektes-series-a:
+  title: Copenhagen's Pandektes raises €13.5 million to build the data infrastructure for AI-powered legal research
+  url: https://www.eu-startups.com/2026/10/copenhagens-pandektes-raises-e13-5-million-to-build-the-data-infrastructure-for-ai-powered-legal-research/
+  accessed_date: 2026-10-23
+  publisher: EU-Startups
+  source_type: news
+  published_date: 2026-10
+pandektes-seed:
+  title: Denmark's Pandektes bags €2.9m for GenAI legal search
+  url: https://www.artificiallawyer.com/2025/02/04/denmarks-pandektes-bags-e2-9m-for-genai-legal-search/
+  accessed_date: 2026-10-23
+  publisher: Artificial Lawyer
+  source_type: news
+  published_date: 2025-02-04
+strongsuit-rebrand:
+  title: Callidus Legal AI rebrands to StrongSuit, launches next-generation legal research platform
+  url: https://www.prnewswire.com/news-releases/callidus-legal-ai-rebrands-to-strongsuit-launches-next-generation-legal-research-platform-302612868.html
+  accessed_date: 2026-10-23
+  publisher: StrongSuit (PR Newswire)
+  source_type: announcement
+  published_date: 2025-11-12
+strongsuit-2:
+  title: StrongSuit 2.0 redefines legal research and litigation workflows
+  url: https://www.openpr.com/news/4299486/strongsuit-2-0-redefines-legal-research-and-litigation
+  accessed_date: 2026-10-23
+  publisher: StrongSuit (openPR)
+  source_type: announcement
+  published_date: 2025-12-03
+theo-startup-corner:
+  title: "Start-up Corner: Theo Ai, for litigation outcome prediction"
+  url: https://legaltechnology.com/2025/08/26/start-up-corner-theo-ai-for-litigation-outcome-prediction/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2025-08-26
+theo-seed:
+  title: Theo Ai secures $4.2MM seed round to advance AI-powered settlement prediction for Big Law
+  url: https://www.prnewswire.com/news-releases/theo-ai-secures-4-2mm-seed-round-to-advance-ai-powered-settlement-prediction-for-big-law-302458280.html
+  accessed_date: 2026-10-23
+  publisher: Theo Ai (PR Newswire)
+  source_type: announcement
+  published_date: 2025-05
+theo-seed-al:
+  title: Theo Ai bags $4.2m seed for case prediction
+  url: https://www.artificiallawyer.com/2025/05/19/theo-ai-bags-4-2m-seed-for-case-prediction/
+  accessed_date: 2026-10-23
+  publisher: Artificial Lawyer
+  source_type: news
+  published_date: 2025-05-19
+haast-series-a:
+  title: AI marketing compliance startup Haast pockets $17 million Series A
+  url: https://www.startupdaily.net/topic/funding/ai-marketing-compliance-startup-haast-pockets-17-million-series-a/
+  accessed_date: 2026-10-23
+  publisher: Startup Daily
+  source_type: news
+  published_date: 2026-04
+haast-citybiz:
+  title: Haast raises $12M to scale AI-powered enterprise compliance platform
+  url: https://www.citybiz.co/article/830913/haast-raises-12m-to-scale-ai-powered-enterprise-compliance-platform/
+  accessed_date: 2026-10-23
+  publisher: citybiz
+  source_type: news
+  published_date: 2026-04
+trellis-series-b:
+  title: Trellis announces $15 million investment, with plans to launch generative AI offerings
+  url: https://www.law.com/legaltechnews/2023/08/31/trellis-announces-15-million-investment-with-plans-to-launch-generative-ai-offerings/
+  accessed_date: 2026-10-23
+  publisher: Legaltech News
+  source_type: news
+  published_date: 2023-08-31
+trellis-2021:
+  title: Legal analytics platform Trellis raises $14.1M to grow API offerings
+  url: https://venturebeat.com/business/legal-analytics-platform-trellis-raises-14-1m-to-grow-api-offerings/
+  accessed_date: 2026-10-23
+  publisher: VentureBeat
+  source_type: news
+  published_date: 2021-10-27
+trellis-2020:
+  title: Building a search tool for state court data and analytics, Trellis adds Alon Shwartz as co-founder
+  url: https://techcrunch.com/2020/02/05/building-a-search-tool-for-state-court-data-and-analytics-trellis-adds-alon-shwartz-as-co-founder/
+  accessed_date: 2026-10-23
+  publisher: TechCrunch
+  source_type: news
+  published_date: 2020-02-05
+mary-2026:
+  title: Mary Technology raises A$7M to bring 'fact management' platform to U.S. market
+  url: https://www.lawnext.com/2026/03/mary-technology-raises-a7m-to-bring-fact-management-platform-to-u-s-market.html
+  accessed_date: 2026-10-23
+  publisher: LawNext
+  source_type: news
+  published_date: 2026-03
+mary-preseed:
+  title: Mary Technology bags $920K pre-seed funding for chronologies
+  url: https://www.artificiallawyer.com/2024/09/19/mary-technology-bags-920k-pre-seed-funding-for-chronologies/
+  accessed_date: 2026-10-23
+  publisher: Artificial Lawyer
+  source_type: news
+  published_date: 2024-09-19
+
+# --- IQdoc method posts (cited by the Market evidence tab, added 2026-10-23) ---
+iqdoc-evidence-score:
+  title: We scored 95 legal AI companies on what a buyer can actually verify
+  url: https://www.iqdoc.app/blog/nobody-can-check-any-of-it
+  accessed_date: 2026-10-23
+  publisher: IQdoc
+  source_type: news
+  published_date: 2026-09-02
+  notes: Method and full results of the evidence score used in "The State of Legal AI". IQdoc sells its own legal AI product.
+iqdoc-benchmarks:
+  title: Legal AI benchmarks, and who is marking the exam
+  url: https://www.iqdoc.app/blog/who-is-marking-the-exam
+  accessed_date: 2026-10-23
+  publisher: IQdoc
+  source_type: news
+  published_date: 2026-09-01
+  notes: Review of legal AI benchmarks and who runs them. IQdoc sells its own legal AI product and says so in the post.
+
+# --- Acquisitions (October 2026) ---
+walter-legora-press:
+  title: Legora acquires Walter AI to expand its agentic platform for legal teams
+  url: https://legora.com/newsroom/legora-acquires-walter-ai-to-expand-its-agentic-platform-for-legal-teams
+  accessed_date: 2026-10-23
+  publisher: Legora
+  source_type: announcement
+  published_date: 2026-03-11
+walter-fasken:
+  title: Walter Software acquired by Legora
+  url: https://www.fasken.com/fr/experience/2026/03/walter-software-acquired-by-legora
+  accessed_date: 2026-10-23
+  publisher: Fasken
+  source_type: announcement
+  published_date: 2026-03
+  notes: Deal notice from Walter's legal adviser; read via search excerpt.
+graceview-legora-press:
+  title: Legora acquires Graceview to bring real-time regulatory intelligence to legal, compliance and risk teams
+  url: https://legora.com/newsroom/legora-acquires-graceview-to-bring-real-time-regulatory-intelligence-to-legal-compliance-and-risk-teams
+  accessed_date: 2026-10-23
+  publisher: Legora
+  source_type: announcement
+  published_date: 2026-05-06
+graceview-capitalbrief:
+  title: Legora snaps up Melbourne regtech Graceview
+  url: https://www.capitalbrief.com/briefing/legora-snaps-up-melbourne-regtech-graceview-adbac542-e72f-46a9-97d1-64a0e293bfc0/
+  accessed_date: 2026-10-23
+  publisher: Capital Brief
+  source_type: news
+  published_date: 2026-05
+  notes: Read via search excerpt.
+cadastral-nonbillable:
+  title: Legora buys real estate AI startup in fourth deal of the year
+  url: https://www.nonbillable.co.uk/news/legora-buys-real-estate-ai-startup-cadastral-acquisition
+  accessed_date: 2026-10-23
+  publisher: Non-Billable
+  source_type: news
+  published_date: 2026-06-02
+casetext-orrick:
+  title: Thomson Reuters acquires legal AI firm Casetext for $650 million
+  url: https://www.orrick.com/en/News/2023/06/Thomson-Reuters-Acquires-Legal-AI-firm-Casetext-for-650-million
+  accessed_date: 2026-10-23
+  publisher: Orrick (Casetext's counsel)
+  source_type: announcement
+  published_date: 2023-06-27
+noetica-tr-6k:
+  title: Thomson Reuters reports first-quarter 2026 results (mentions the Noetica acquisition)
+  url: https://www.sec.gov/Archives/edgar/data/0001075124/000119312526205012/d116991dex991.htm
+  accessed_date: 2026-10-23
+  publisher: Thomson Reuters (SEC Form 6-K exhibit)
+  source_type: filing
+  published_date: 2026-05-05
+noetica-tr-blog:
+  title: Thomson Reuters acquires Noetica to deliver market-aware intelligence for transactional professionals
+  url: https://legal.thomsonreuters.com/blog/thomson-reuters-acquires-noetica-to-deliver-market-aware-intelligence-for-transactional-professionals/
+  accessed_date: 2026-10-23
+  publisher: Thomson Reuters
+  source_type: announcement
+learned-hand-lit:
+  title: Clio buys Learned Hand as judiciary strategy takes shape
+  url: https://legaltechnology.com/clio-buys-learned-hand-as-judiciary-strategy-takes-shape/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2026-09-30
+  notes: Read via search excerpt.
+learned-hand-aba:
+  title: Clio acquires Learned Hand, an AI company for courts and judges
+  url: https://www.abajournal.com/news/article/clio-acquires-learned-hand-an-ai-company-for-courts-and-judges
+  accessed_date: 2026-10-23
+  publisher: ABA Journal
+  source_type: news
+  published_date: 2026-10-01
+lexion-docusign:
+  title: Docusign announces agreement to acquire Lexion
+  url: https://www.docusign.com/company/news-center/docusign-announces-agreement-to-acquire-lexion
+  accessed_date: 2026-10-23
+  publisher: Docusign
+  source_type: announcement
+  published_date: 2024-05-06
+lexion-geekwire:
+  title: Docusign to acquire Lexion for $165M in exit for Seattle-based AI contract management company
+  url: https://www.geekwire.com/2024/docusign-to-acquire-lexion-for-165m-in-exit-for-seattle-based-ai-contract-management-company/
+  accessed_date: 2026-10-23
+  publisher: GeekWire
+  source_type: news
+  published_date: 2024-05-06
+  notes: Read via search excerpt.
+sharedo-oaklins:
+  title: Clio acquires ShareDo
+  url: https://www.oaklins.com/in/en/deals/110828/
+  accessed_date: 2026-10-23
+  publisher: Oaklins (ShareDo's adviser)
+  source_type: announcement
+  published_date: 2025-03
+benchmark-harvey:
+  title: Y Combinator-backed Benchmark joins Harvey
+  url: https://www.harvey.ai/blog/y-combinator-backed-benchmark-joins-harvey
+  accessed_date: 2026-10-23
+  publisher: Harvey
+  source_type: announcement
+  published_date: 2026-07-16
+benchmark-lit:
+  title: Harvey strengthens asset management offering with Benchmark acquisition
+  url: https://legaltechnology.com/harvey-strengthens-asset-management-offering-with-benchmark-acquisition/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2026-07
+  notes: Read via search excerpt.
+guardrails-harvey:
+  title: Guardrails AI joins Harvey
+  url: https://www.harvey.ai/blog/guardrails-ai-joins-harvey
+  accessed_date: 2026-10-23
+  publisher: Harvey
+  source_type: announcement
+  published_date: 2026-09-09
+hexus-harvey-yahoo:
+  title: Legal AI giant Harvey acquires Hexus as competition heats up in legal tech
+  url: https://finance.yahoo.com/news/legal-ai-giant-harvey-acquires-052722699.html
+  accessed_date: 2026-10-23
+  publisher: TechCrunch (via Yahoo Finance)
+  source_type: news
+  published_date: 2026-01-23
+pincites-filevine:
+  title: Filevine announces LOIS for Word as it acquires Pincites
+  url: https://www.filevine.com/news/filevine-announces-lois-for-word-as-it-acquires-pincites/
+  accessed_date: 2026-10-23
+  publisher: Filevine
+  source_type: announcement
+  published_date: 2026-01-14
+evisort-lit:
+  title: Workday acquires Evisort to surface insights for customers across HR and finance
+  url: https://legaltechnology.com/workday-acquires-evisort-to-surface-insights-for-customers-across-hr-and-finance/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2024-09-17
+evisort-marketscreener:
+  title: Workday completed the acquisition of Evisort for approximately $310 million
+  url: https://www.marketscreener.com/quote/stock/WORKDAY-INC-37866670/news/Workday-Inc-completed-the-acquisition-of-Evisort-Inc-for-approximately-310-million-48331527/
+  accessed_date: 2026-10-23
+  publisher: MarketScreener
+  source_type: database
+  notes: Read via search excerpt.
+clio-vlex-agreement:
+  title: Clio signs definitive agreement to acquire vLex for US$1 billion
+  url: https://www.clio.com/about/press/clio-signs-definitive-agreement-to-acquire-vlex/
+  accessed_date: 2026-10-23
+  publisher: Clio
+  source_type: announcement
+  published_date: 2025-06-30
+  notes: Page blocks automated fetching; contents confirmed via LawNext and search excerpts.
+clio-vlex-newton-lawnext:
+  title: A conversation with CEO Jack Newton on Clio's acquisition of vLex
+  url: https://www.lawnext.com/2025/06/a-conversation-with-ceo-jack-newton-on-clios-acquisition-of-vlex.html
+  accessed_date: 2026-10-23
+  publisher: LawSites
+  source_type: news
+  published_date: 2025-06
+rowan-clarivate:
+  title: Clarivate acquires Rowan TELS to enhance support for patent practitioners
+  url: https://clarivate.com/news/clarivate-acquires-rowan-tels-to-enhance-support-for-patent-practitioners/
+  accessed_date: 2026-10-23
+  publisher: Clarivate
+  source_type: announcement
+  published_date: 2024-07-22
+  notes: Rowan TELS Corp. makes Rowan Patents.
+complianceai-archer:
+  title: Archer acquires Compliance.ai to drive AI-powered regulatory compliance and risk management
+  url: https://www.archerirm.com/press-releases/archer-acquires-compliance-ai-to-drive-ai-powered-regulatory-compliance-and-risk-management
+  accessed_date: 2026-10-23
+  publisher: Archer
+  source_type: announcement
+  published_date: 2024-02-20
+robin-scissero-al:
+  title: The Scissero-Robin AI deal + Mathias Strasser interview
+  url: https://www.artificiallawyer.com/2025/12/10/the-scissero-robin-ai-deal-mathias-strasser-interview/
+  accessed_date: 2026-10-23
+  publisher: Artificial Lawyer
+  source_type: news
+  published_date: 2025-12-10
+  notes: Scissero took the managed services team only, not Robin AI's technology platform.
+avantia-carta-itbrief:
+  title: Carta buys Avantia to launch legal platform for funds
+  url: https://itbrief.com.au/story/carta-buys-avantia-to-launch-legal-platform-for-funds
+  accessed_date: 2026-10-23
+  publisher: IT Brief Australia
+  source_type: news
+  published_date: 2026-05-14
+  notes: Carta's own post (carta.com/blog/avantia-law-acquisition) blocks automated reads.
+
+# --- Tax companies from the research queue (session legal-ai-landscape-bb) ---
+wk-fy2025:
+  title: Wolters Kluwer 2025 Full-Year Report
+  url: https://www.globenewswire.com/news-release/2026/02/25/3244280/0/en/wolters-kluwer-2025-full-year-report.html
+  accessed_date: 2026-10-23
+  publisher: Wolters Kluwer (GlobeNewswire)
+  source_type: filing
+  published_date: 2026-02-25
+wk-iknowconnect:
+  title: Wolters Kluwer launches expert AI capabilities in CCH iKnowConnect for tax and legal professionals
+  url: https://www.wolterskluwer.com/en/news/wolters-kluwer-launches-expert-ai-capabilities-in-cch-iknowconnect
+  accessed_date: 2026-10-23
+  publisher: Wolters Kluwer
+  source_type: announcement
+  published_date: 2025-09
+wk-answerconnect:
+  title: Wolters Kluwer launches GenAI functionality within CCH AnswerConnect
+  url: https://www.wolterskluwer.com/en/news/wolters-kluwer-launches-genai-functionality-within-cch-answerconnect
+  accessed_date: 2026-10-23
+  publisher: Wolters Kluwer
+  source_type: announcement
+wk-axcess-expert-ai:
+  title: Wolters Kluwer expands CCH Axcess Expert AI to deliver low-touch tax preparation with AI-powered Scan and K-1 automation
+  url: https://www.businesswire.com/news/home/20260629349555/en/Wolters-Kluwer-expands-CCH-Axcess-Expert-AI-to-deliver-low-touch-tax-preparation-with-AI-powered-Scan-and-K-1-automation
+  accessed_date: 2026-10-23
+  publisher: Wolters Kluwer (Business Wire)
+  source_type: announcement
+  published_date: 2026-06-29
+wk-cch-central-uk:
+  title: CCH Central (UK)
+  url: https://www.wolterskluwer.com/en-gb/solutions/cch-central
+  accessed_date: 2026-10-23
+  publisher: Wolters Kluwer
+  source_type: company_website
+bloomberg-tax-ai-2025:
+  title: New AI features from Bloomberg Tax & Accounting simplify complex tax research
+  url: https://www.prnewswire.com/news-releases/new-ai-features-from-bloomberg-tax--accounting-simplify-complex-tax-research-302397311.html
+  accessed_date: 2026-10-23
+  publisher: Bloomberg Tax & Accounting (PR Newswire)
+  source_type: announcement
+  published_date: 2025-03-10
+bloomberg-tax-ai-approach:
+  title: Our approach to AI
+  url: https://pro.bloombergtax.com/about/our-approach-to-ai/
+  accessed_date: 2026-10-23
+  publisher: Bloomberg Tax
+  source_type: company_website
+taxgpt-seed:
+  title: TaxGPT raises $4.6M to build the first AI tax co-pilot for accounting and tax firms
+  url: https://www.taxgpt.com/blog/taxgpt-raises-4-6m-to-build-the-first-ai-tax-co-pilot-for-accounting-and-tax-firms
+  accessed_date: 2026-10-23
+  publisher: TaxGPT
+  source_type: announcement
+  published_date: 2025-02-06
+taxgpt-axios:
+  title: AI tax assistant TaxGPT raises seed funding
+  url: https://www.axios.com/pro/fintech-deals/2025/02/06/ai-tax-assistant-taxgpt-seed
+  accessed_date: 2026-10-23
+  publisher: Axios Pro
+  source_type: news
+  published_date: 2025-02-06
+taxgpt-canada:
+  title: TaxGPT expands AI-powered tax solutions to the Canadian market
+  url: https://www.taxgpt.com/blog/taxgpt-expands-ai-powered-tax-solutions-to-the-canadian-market
+  accessed_date: 2026-10-23
+  publisher: TaxGPT
+  source_type: announcement
+  published_date: 2025-08
+juno-seed:
+  title: "Exclusive: Juno, CPA-founded startup that aims to make tax returns less painful with AI, raises $12M"
+  url: https://news.crunchbase.com/fintech/cpa-founded-ai-tax-return-startup-juno-seed-funding/
+  accessed_date: 2026-10-23
+  publisher: Crunchbase News
+  source_type: news
+  published_date: 2026-04-09
+accordance-seed:
+  title: Accordance raises $13M from Khosla Ventures and General Catalyst
+  url: https://accordance.com/press/accordance-raises-13m-from-khosla-ventures-and-general-catalyst
+  accessed_date: 2026-10-23
+  publisher: Accordance
+  source_type: announcement
+  published_date: 2025-09-08
+
+# --- Legal research companies from the research queue (session legal-ai-landscape-bb) ---
+flp-wikipedia:
+  title: Free Law Project
+  url: https://en.wikipedia.org/wiki/Free_Law_Project
+  accessed_date: 2026-10-23
+  publisher: Wikipedia
+  source_type: database
+flp-claude:
+  title: AI tools and assistants such as Claude can now connect to CourtListener's full functionality
+  url: https://free.law/2026/05/12/courtlistener-is-now-available-inside-claude/
+  accessed_date: 2026-10-23
+  publisher: Free Law Project
+  source_type: announcement
+  published_date: 2026-05-12
+flp-chatgpt:
+  title: "Grounded legal research in ChatGPT: CourtListener joins ChatGPT Enterprise"
+  url: https://free.law/2026/09/17/grounded-legal-research-in-chatgpt/
+  accessed_date: 2026-10-23
+  publisher: Free Law Project
+  source_type: announcement
+  published_date: 2026-09-17
+flp-api:
+  title: Full CourtListener data access via API now included with membership
+  url: https://free.law/2026/05/07/api-included-in-memberships/
+  accessed_date: 2026-10-23
+  publisher: Free Law Project
+  source_type: announcement
+  published_date: 2026-05-07
+descrybe-toolkit:
+  title: Free legal research site Descrybe.ai launches a paid suite of legal research tools, including its own citator
+  url: https://www.lawnext.com/2025/06/free-legal-research-site-descrybe-ai-launches-a-paid-suite-of-legal-research-tools-including-its-own-citator.html
+  accessed_date: 2026-10-23
+  publisher: LawNext
+  source_type: news
+  published_date: 2025-06
+descrybe-connector:
+  title: Descrybe empowers law firms to build and control their own AI-powered legal workflows
+  url: https://www.lawnext.com/2026/07/descrybe-empowers-law-firms-to-build-and-control-their-own-ai-powered-legal-workflows.html
+  accessed_date: 2026-10-23
+  publisher: LawNext
+  source_type: news
+  published_date: 2026-07
+predictice-maddyness:
+  title: Doctrine absorbe son rival français Predictice
+  url: https://www.maddyness.com/2025/09/17/doctrine-absorbe-son-rival-francais-predictice/
+  accessed_date: 2026-10-23
+  publisher: Maddyness
+  source_type: news
+  published_date: 2025-09-17
+predictice-usine:
+  title: Doctrine, spécialiste de l'IA pour les juristes, avale son concurrent Predictice
+  url: https://www.usine-digitale.fr/editorial/doctrine-specialiste-de-l-ia-pour-les-juristes-avale-son-concurrent-predictice.N2237883
+  accessed_date: 2026-10-23
+  publisher: L'Usine Digitale
+  source_type: news
+  published_date: 2025-09
+predictice-doctrine-faq:
+  title: "Foire aux questions : Doctrine rachète Predictice"
+  url: https://help.doctrine.fr/fr/articles/12309810-foire-aux-questions-doctrine-rachete-predictice
+  accessed_date: 2026-10-23
+  publisher: Doctrine
+  source_type: company_website
+ld-genial-page:
+  title: Lefebvre Dalloz lance GenIA-L, la première IA générative utilisant des contenus juridiques fiables
+  url: https://www.lefebvre-dalloz.fr/ressources/lefebvre-dalloz-lance-genia-l-la-premiere-ia-generative-utilisant-des-contenus-juridiques-fiables/
+  accessed_date: 2026-10-23
+  publisher: Lefebvre Dalloz
+  source_type: company_website
+ld-genial-2024:
+  title: "IA générative : Lefebvre Dalloz lance GenIA-L à destination des professionnels du droit"
+  url: https://www.usine-digitale.fr/article/ia-generative-lefebvre-dalloz-lance-genia-l-a-destination-des-professionnels-du-droit.N2207114
+  accessed_date: 2026-10-23
+  publisher: L'Usine Digitale
+  source_type: news
+  published_date: 2024-01
+casemine-amicus:
+  title: CaseMine launches AI-powered legal assistant AMICUS
+  url: https://www.barandbench.com/news/casemine-launches-ai-powered-legal-assistant-amicus
+  accessed_date: 2026-10-23
+  publisher: Bar & Bench
+  source_type: news
+  published_date: 2023-07
+casemine-al-2018:
+  title: Meet India's CaseMine, shaking up the legal AI case analysis market
+  url: https://www.artificiallawyer.com/2018/02/15/meet-indias-casemine-shaking-up-the-legal-ai-case-analysis-market/
+  accessed_date: 2026-10-23
+  publisher: Artificial Lawyer
+  source_type: news
+  published_date: 2018-02-15
+manupatra-about:
+  title: About Manupatra
+  url: https://www.manupatra.ai/about
+  accessed_date: 2026-10-23
+  publisher: Manupatra
+  source_type: company_website
+manupatra-ai-search:
+  title: Manupatra unveils AI Search, once again redefining the future of legal research in India
+  url: https://news.webindia123.com/news/Articles/Business/20251219/4396000.html
+  accessed_date: 2026-10-23
+  publisher: Manupatra (press release via webindia123)
+  source_type: announcement
+  published_date: 2025-12-19
+manupatra-citation-verifier:
+  title: Manupatra AI launches 'Citation Verifier' to tackle fake and inaccurate legal citations in the age of AI
+  url: https://m.thewire.in/article/ptiprnews/manupatra-ai-launches-citation-verifier-to-tackle-fake-and-inaccurate-legal-citations-in-the-age-of-ai
+  accessed_date: 2026-10-23
+  publisher: Manupatra (PTI press release via The Wire)
+  source_type: announcement
+judicata-fastcase:
+  title: Fastcase acquires Judicata's legal tech stack to build new legal research tools
+  url: https://www.fastcase.com/blog/fastcase-acquires-judicatas-legal-tech-stack-to-build-new-legal-research-tools
+  accessed_date: 2026-10-23
+  publisher: Fastcase
+  source_type: announcement
+  published_date: 2020-09-03
+fastcase-analytics-2022:
+  title: In major platform update, Fastcase adds analytics tracking motion grants and timelines in federal courts
+  url: https://www.lawnext.com/2022/03/in-major-platform-update-fastcase-adds-analytics-tracking-motion-grants-and-timelines-in-federal-courts.html
+  accessed_date: 2026-10-23
+  publisher: LawNext
+  source_type: news
+  published_date: 2022-03
+docketalarm-fastcase:
+  title: Fastcase acquires docket tracking and analytics company Docket Alarm
+  url: https://www.lawnext.com/2018/01/fastcase-acquires-docket-tracking-analytics-company-docket-alarm.html
+  accessed_date: 2026-10-23
+  publisher: LawNext
+  source_type: news
+  published_date: 2018-01
+
+# --- Compliance and IP companies from the research queue (session legal-ai-landscape-bb) ---
+fourc-cube:
+  title: CUBE acquires 4CRisk to boost AI compliance
+  url: https://fintech.global/2026/02/19/cube-and-4crisk-unite-on-ai-driven-compliance/
+  accessed_date: 2026-10-23
+  publisher: FinTech Global
+  source_type: news
+  published_date: 2026-02-19
+fourc-series-a:
+  title: 4CRisk.ai raises $8 million in Series A funding to reimagine compliance and risk management with cognitive technologies
+  url: https://techrseries.com/cloud/4crisk-ai-raises-8-million-in-series-a-funding-to-reimagine-compliance-risk-management-with-cognitive-technologies/
+  accessed_date: 2026-10-23
+  publisher: TechR Series
+  source_type: news
+  published_date: 2022
+formalize-series-b:
+  title: Formalize raises €30M to advance compliance solutions across Europe
+  url: https://tech.eu/2025/10/28/formalize-raises-eur30m-to-advance-compliance-solutions-across-europe/
+  accessed_date: 2026-10-23
+  publisher: Tech.eu
+  source_type: news
+  published_date: 2025-10-28
+xapien-uktn:
+  title: Xapien raises £8m for AI due diligence platform
+  url: https://www.uktech.news/ai/xapien-funding-ai-due-diligence-20240717
+  accessed_date: 2026-10-23
+  publisher: UKTN
+  source_type: news
+  published_date: 2024-07-17
+xapien-series-a:
+  title: Xapien secures $10M in Series A funding to drive AI-powered transformation of research industry
+  url: https://www.globenewswire.com/news-release/2024/07/17/2914293/0/en/Xapien-secures-10M-in-Series-A-funding-to-drive-AI-powered-transformation-of-research-industry.html
+  accessed_date: 2026-10-23
+  publisher: Xapien (GlobeNewswire)
+  source_type: announcement
+  published_date: 2024-07-17
+clarivate-wikipedia:
+  title: Clarivate
+  url: https://en.wikipedia.org/wiki/Clarivate
+  accessed_date: 2026-10-23
+  publisher: Wikipedia
+  source_type: database
+clarivate-derwent-ai:
+  title: Clarivate launches AI-powered patent search solution in Derwent
+  url: https://clarivate.com/news/clarivate-launches-ai-powered-patent-search-solution-in-derwent/
+  accessed_date: 2026-10-23
+  publisher: Clarivate
+  source_type: announcement
+  published_date: 2024-12
+clarivate-patent-monitor:
+  title: Clarivate launches Derwent Patent Monitor to enable fast and accurate decision-making with AI
+  url: https://ir.clarivate.com/news-events/press-releases/news-details/2025/Clarivate-Launches-Derwent-Patent-Monitor-to-Enable-Fast-and-Accurate-Decision-making-with-AI/default.aspx
+  accessed_date: 2026-10-23
+  publisher: Clarivate
+  source_type: announcement
+  published_date: 2025-11
+clarivate-ipone:
+  title: IPOne solutions
+  url: https://clarivate.com/intellectual-property/ipone-solutions/
+  accessed_date: 2026-10-23
+  publisher: Clarivate
+  source_type: company_website
+marqvision-series-b:
+  title: MarqVision raises $48M in Series B funding to advance brand protection
+  url: https://www.marqvision.com/blog/marqvision-series-b-funding
+  accessed_date: 2026-10-23
+  publisher: MarqVision
+  source_type: announcement
+  published_date: 2025-09-15
+marqvision-2024:
+  title: Online brand protection company MarqVision raises $16M, launches generative AI suite
+  url: https://vator.tv/2024-10-03-online-brand-protection-company-marqvision-raises-16m-launches-generative-ai-suite/
+  accessed_date: 2026-10-23
+  publisher: VatorNews
+  source_type: news
+  published_date: 2024-10-03
+patsnap-series-e:
+  title: Singapore/London-based PatSnap snaps up $300 million in Series E funding
+  url: https://tech.eu/2021/03/16/singapore-london-based-patsnap-snaps-up-300-million-in-series-e-funding
+  accessed_date: 2026-10-23
+  publisher: Tech.eu
+  source_type: news
+  published_date: 2021-03-16
+patsnap-verdict:
+  title: PatSnap raises $300m in round led by Tencent and SoftBank
+  url: https://www.verdict.co.uk/patsnap-300m-round-tencent-softbank/
+  accessed_date: 2026-10-23
+  publisher: Verdict
+  source_type: news
+  published_date: 2021-03
+patsnap-kr:
+  title: SoftBank and Tencent invest USD 300 million into Singaporean IP management software
+  url: https://amp.kr-asia.com/softbank-and-tencent-invest-usd-300-million-into-singaporean-ip-management-software
+  accessed_date: 2026-10-23
+  publisher: KrASIA
+  source_type: news
+  published_date: 2021-03
+patsnap-eureka:
+  title: "Hands-on with Patsnap's Eureka Scout: strong features meet evolving AI backbone"
+  url: https://www.rdworldonline.com/hands-on-with-patsnaps-eureka-scout-strong-features-meet-evolving-ai-backbone/
+  accessed_date: 2026-10-23
+  publisher: R&D World
+  source_type: news
+
+# --- Compliance, disputes, contracts and platforms from the research queue (session legal-ai-landscape-bb) ---
+cube-leadership:
+  title: CUBE leadership
+  url: https://www.cube.global/company/leadership
+  accessed_date: 2026-10-23
+  publisher: CUBE
+  source_type: company_website
+cube-hg:
+  title: CUBE and Hg unite to create industry defining regulatory compliance and risk platform
+  url: https://hgcapital.com/insights/cube-and-hg-unite
+  accessed_date: 2026-10-23
+  publisher: Hg
+  source_type: announcement
+  published_date: 2024-03-20
+cube-tr:
+  title: CUBE acquires global regulatory intelligence businesses from Thomson Reuters
+  url: https://hgcapital.com/insights/cube-acquires-global-regulatory-intelligence-businesses-from-thomson-reuters
+  accessed_date: 2026-10-23
+  publisher: Hg
+  source_type: announcement
+aavalynx-techeu:
+  title: Legal AI startup Aavalynx raises £1.5M to cut the cost of corporate disputes
+  url: https://tech.eu/2026/08/04/legal-ai-startup-aavalynx-raises-ps15m-to-cut-the-cost-of-corporate-disputes/
+  accessed_date: 2026-10-23
+  publisher: Tech.eu
+  source_type: news
+  published_date: 2026-08-04
+aavalynx-al:
+  title: Aavalynx raises £1.5m pre-seed for litigation insights
+  url: https://www.artificiallawyer.com/2026/08/05/aavalynx-raises-1-5m-pre-seed-for-litigation-insights/
+  accessed_date: 2026-10-23
+  publisher: Artificial Lawyer
+  source_type: news
+  published_date: 2026-08-05
+altlegal-growth:
+  title: Alt Legal receives growth investment to advance its global trademark management platform
+  url: https://www.altlegal.com/news/alt-legal-receives-growth-investment-to-advance-its-global-trademark-management-platform/
+  accessed_date: 2026-10-23
+  publisher: Alt Legal
+  source_type: announcement
+  published_date: 2025-12-11
+orbital-lawnext:
+  title: Orbital raises $60M Series B to automate real estate law with AI and fuel U.S. expansion
+  url: https://www.lawnext.com/2026/01/orbital-raises-60m-series-b-to-automate-real-estate-law-with-ai-and-fuel-u-s-expansion.html
+  accessed_date: 2026-10-23
+  publisher: LawNext
+  source_type: news
+  published_date: 2026-01-26
+summize-2026:
+  title: Summize raises $50 million to accelerate global expansion and advance AI contract intelligence
+  url: https://www.businesswire.com/news/home/20260127240240/en/Summize-Raises-%2450-Million-to-Accelerate-Global-Expansion-and-Advance-AI-Contract-Intelligence
+  accessed_date: 2026-10-23
+  publisher: Summize (Business Wire)
+  source_type: announcement
+  published_date: 2026-01-27
+summize-2022:
+  title: Manchester contract disruptor Summize lands £5m Series A funding
+  url: https://www.prolificnorth.co.uk/news/manchester-contract-disruptor-summize-lands-ps5m-series-funding/
+  accessed_date: 2026-10-23
+  publisher: Prolific North
+  source_type: news
+  published_date: 2022-10
+genie-bloomberglaw:
+  title: Google Ventures, Khosla back legal tech Genie's funding round
+  url: https://news.bloomberglaw.com/ip-law/google-ventures-khosla-back-legal-tech-genies-funding-round
+  accessed_date: 2026-10-23
+  publisher: Bloomberg Law
+  source_type: news
+  published_date: 2024-10
+hebbia-techcrunch-june:
+  title: AI search startup Hebbia raises nearly $100M Series B (report)
+  url: https://techcrunch.com/?p=2802498
+  accessed_date: 2026-10-23
+  publisher: TechCrunch
+  source_type: news
+  published_date: 2024-06-27
+hebbia-techcrunch-2024:
+  title: AI startup Hebbia raised $130M at a $700M valuation on $13 million of profitable revenue
+  url: https://techcrunch.com/2024/07/09/ai-startup-hebbia-rased-130m-at-a-700m-valuation-on-13-million-of-profitable-revenue
+  accessed_date: 2026-10-23
+  publisher: TechCrunch
+  source_type: news
+  published_date: 2024-07-09
+hebbia-lit:
+  title: AI search startup Hebbia raises $130m Series B
+  url: https://legaltechnology.com/ai-search-startup-hebbia-raises-130m-series-b/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2024-07
+hebbia-maginative:
+  title: Hebbia lands $130M to supercharge knowledge work with AI
+  url: https://www.maginative.com/article/hebbia-lands-130m-to-supercharge-knowledge-work-with-ai/
+  accessed_date: 2026-10-23
+  publisher: Maginative
+  source_type: news
+  published_date: 2024-07
+hebbia-sacra:
+  title: Hebbia revenue, valuation & funding
+  url: https://sacra.com/c/hebbia/
+  accessed_date: 2026-10-23
+  publisher: Sacra
+  source_type: database
+newcode-lit:
+  title: Newcode raises Series A, bringing 2026 funding to $20M
+  url: https://legaltechnology.com/newcode-raises-series-a-bringing-2026-funding-to-20m/
+  accessed_date: 2026-10-23
+  publisher: Legal IT Insider
+  source_type: news
+  published_date: 2026-08-24
+newcode-glp:
+  title: Norwegian AI legaltech start-up Newcode raises $13.5m in Series A funding round
+  url: https://www.globallegalpost.com/news/norwegian-ai-legaltech-start-up-newcode-raises-135m-in-series-a-funding-round-2104708571
+  accessed_date: 2026-10-23
+  publisher: The Global Legal Post
+  source_type: news
+  published_date: 2026-08
+
+# --- IP, entity, access-to-justice, practice and platform companies from the research queue (session legal-ai-landscape-9d, formerly bb) ---
+anaqua-nordic:
+  title: Nordic Capital completes acquisition of Anaqua
+  url: https://www.anaqua.com/resources/nordic-capital-completes-acquisition-of-anaqua
+  accessed_date: 2026-10-23
+  publisher: Anaqua
+  source_type: announcement
+  published_date: 2025-02-25
+anaqua-patrix:
+  title: Anaqua acquires Patrix to expand its IP management leadership
+  url: https://www.anaqua.com/resources/anaqua-acquires-patrix-to-expand-its-ip-management-leadership
+  accessed_date: 2026-10-23
+  publisher: Anaqua
+  source_type: announcement
+  published_date: 2026-04
+athennian-series-b:
+  title: Athennian raises $33 million in Series B funding, led by Centana Growth Partners, to expand business entity management platform
+  url: https://www.prnewswire.com/news-releases/athennian-raises-33-million-in-series-b-funding-led-by-centana-growth-partners-to-expand-business-entity-management-platform-301513640.html
+  accessed_date: 2026-10-23
+  publisher: Athennian (PR Newswire)
+  source_type: announcement
+  published_date: 2022-03-30
+courtroom5-gemini:
+  title: Courtroom5 joins Gemini Enterprise for Legal to help people facing court without a lawyer
+  url: https://courtroom5.com/blog/courtroom5-joins-gemini-enterprise-for-legal-to-help-people-facing-court-without-a-lawyer/
+  accessed_date: 2026-10-23
+  publisher: Courtroom5
+  source_type: announcement
+  published_date: 2026-08-25
+courtroom5-tbj:
+  title: "TBJ: Courtroom5 legal tech startup embraces AI for justice"
+  url: https://courtroom5.com/news/tbj-courtroom5-legal-tech-ai-justice/
+  accessed_date: 2026-10-23
+  publisher: Courtroom5 (reposting Triangle Business Journal)
+  source_type: company_website
+docketwise-lawnext:
+  title: Law practice management company MyCase acquires immigration platform Docketwise
+  url: https://www.lawnext.com/2022/05/law-practice-management-company-mycase-acquires-immigration-platform-docketwise.html
+  accessed_date: 2026-10-23
+  publisher: LawNext
+  source_type: news
+  published_date: 2022-05-16
+glean-series-f:
+  title: Glean raises $150M Series F
+  url: https://www.thesaasnews.com/news/glean-raises-150m-series-f
+  accessed_date: 2026-10-23
+  publisher: The SaaS News
+  source_type: news
+  published_date: 2025-06
+glean-futurum:
+  title: Glean doubles ARR to $200M. Can its knowledge graph beat Copilot?
+  url: https://futurumgroup.com/insights/glean-doubles-arr-to-200m-can-its-knowledge-graph-beat-copilot/
+  accessed_date: 2026-10-23
+  publisher: Futurum Group
+  source_type: news
+  published_date: 2026-04-03
+indiankanoon-voxpop:
+  title: Posts by Sushant Sinha (VoxPopuLII)
+  url: https://blog.law.cornell.edu/voxpop/tag/sushant-sinha/
+  accessed_date: 2026-10-23
+  publisher: Cornell LII VoxPopuLII
+  source_type: news
+  notes: The founder's own account of starting Indian Kanoon.
+lawdroid-al-2017:
+  title: LawDroid, the legal bot that incorporates your company on a smartphone
+  url: https://www.artificiallawyer.com/2017/02/24/lawdroid-the-legal-bot-that-incorporates-your-company-on-a-smartphone/
+  accessed_date: 2026-10-23
+  publisher: Artificial Lawyer
+  source_type: news
+  published_date: 2017-02-24
+lawdroid-lawnext-2026:
+  title: LawDroid taps legal aid business innovator to advance AI-powered legal services
+  url: https://www.lawnext.com/2026/01/lawdroid-taps-legal-aid-business-innovator-to-advance-ai-powered-legal-services.html
+  accessed_date: 2026-10-23
+  publisher: LawNext
+  source_type: news
+  published_date: 2026-01
+nuix-fy26:
+  title: Nuix Limited FY26 financial results
+  url: https://announcements.asx.com.au/asxpdf/20260824/pdf/073325n21jp1yt.pdf
+  accessed_date: 2026-10-23
+  publisher: Nuix (ASX announcement)
+  source_type: filing
+  published_date: 2026-08-24

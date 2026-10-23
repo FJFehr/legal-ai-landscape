@@ -1,0 +1,153 @@
+company_id,date,round_type,amount_usd,valuation_usd,lead_investors,source_ids,note
+harvey,2022-11,seed,5000000,,OpenAI Startup Fund,harvey-sacra,
+harvey,2023-04,series_a,21000000,,Sequoia,harvey-sacra,
+harvey,2023-12,series_b,80000000,,,harvey-sacra,
+harvey,2024-07,series_c,100000000,1500000000,GV,harvey-sacra,Some trackers list a lower valuation
+harvey,2025-02,series_d,300000000,3000000000,Sequoia,harvey-sacra,
+harvey,2025-06,series_e,300000000,5000000000,Kleiner Perkins; Coatue,harvey-sacra,
+harvey,2025-10,series_e_extension,59000000,,EQT Growth,harvey-sacra,EUR 50M
+harvey,2025-12,growth,160000000,8000000000,Andreessen Horowitz,harvey-sacra,Alongside a tender offer
+harvey,2026-03-25,growth,200000000,11000000000,GIC; Sequoia,harvey-cnbc-2026-03,
+harvey,2026-09-09,growth,550000000,15500000000,Diffusion; Lightspeed Venture Partners,harvey-2026-round;harvey-bloomberg-2026-09,Bloomberg reports $15.6B
+legora,2024-05,seed,10500000,,Benchmark,legora-wowtale-2026,Single secondary source
+legora,2024-07,series_a,25000000,,,legora-wowtale-2026,Single secondary source
+legora,2025-05-21,series_b,80000000,675000000,ICONIQ; General Catalyst,legora-series-b,
+legora,2025-10-30,series_c,150000000,1800000000,Bessemer Venture Partners,legora-series-c,
+legora,2026-03-10,series_d,550000000,5550000000,Accel,legora-techcrunch-series-d;legora-series-d,
+legora,2026-04,series_d_extension,50000000,,NVentures (Nvidia),legora-svic,
+legora,2026-10-21,series_e,550000000,8800000000,Atreides Management,legora-2026-series-e;legora-techcrunch-series-e,Post-money
+deepjudge,2024-06-19,seed,10700000,,Coatue,deepjudge-seed,
+deepjudge,2025-11-04,series_a,41200000,300000000,Felicis,deepjudge-series-a;deepjudge-forbes-2025,Valuation is approx. pre-money
+doctrine,2016-10,seed,2200000,,Otium Venture; Kima Ventures; The Family,doctrine-clay,
+doctrine,2018-06,series_a,11600000,,Otium Venture; Xavier Niel,doctrine-techcrunch-2018,EUR 10M
+doctrine,2023-04,growth,,,Summit Partners; Peugeot Invest,doctrine-summit-2023,Majority investment; terms undisclosed
+doctrine,2026-09-03,acquisition,,,RELX,doctrine-relx-agreement;doctrine-relx-completion,Acquired by RELX (LexisNexis); price undisclosed
+midpage,2023,pre_seed,1000000,,,midpage-seed-lawnext,Approximate
+midpage,2024,pre_seed,1000000,,,midpage-seed-lawnext,Approximate
+midpage,2025-06-02,seed,4000000,,,midpage-seed-lawnext;midpage-seed-artificiallawyer,Led by an unnamed legal publisher; LEA Partners participated
+blue-j,2024-12,series_c,,,,bluej-series-d,Mentioned in Series D coverage; amount not given
+blue-j,2025-08-05,series_d,122000000,,Oak HC/FT; Sapphire Ventures,bluej-series-d,CAD 168M
+norm-ai,2026-07-08,series_c,120000000,1200000000,Khosla Ventures,normai-series-c,Company site dates the round to June 2026
+unlikelyai,2020-10,other,,,,unlikelyai-seed,Angel round; GBP 1.1M
+unlikelyai,2022-09-12,seed,20000000,,Amadeus Capital Partners; Octopus Ventures,unlikelyai-seed,
+vlex,2025-11-10,acquisition,1000000000,,Clio,vlex-clio-completion,Approx. USD 1B in cash and stock
+luminance,2017-11,series_a,10000000,,,luminance-series-b-lit,
+luminance,2024-04-02,series_b,40000000,,March Capital,luminance-series-b-lit,
+luminance,2025-02-18,series_c,75000000,,Point72 Private Investments,luminance-series-c-forestay;luminance-series-c-legalio,
+ironclad,2017,series_a,8000000,,Accel,ironclad-sacra,
+ironclad,2018,series_b,23000000,,Sequoia Capital,ironclad-sacra,
+ironclad,2019,series_c,50000000,,Y Combinator Continuity,ironclad-sacra,
+ironclad,2021,series_d,100000000,,BOND,ironclad-sacra,Reported near $1B valuation; dated Dec 2020 or Jan 2021
+ironclad,2022-01-18,series_e,150000000,3200000000,Franklin Templeton,ironclad-ltm-2022,Existing investors only
+icertis,2018-02-08,series_d,50000000,,Meritech Capital Partners,icertis-series-d-2018,
+icertis,2019-07-17,series_e,115000000,1000000000,Greycroft; Premji Invest,icertis-series-e-2019,Valued at more than $1B
+icertis,2021-03-11,series_f,80000000,2800000000,B Capital Group,icertis-series-f-2021,Valuation over $2.8B
+icertis,2021,other,,5000000000,SoftBank Vision Fund 2,icertis-sacra,Secondary purchase from Eight Roads; no new capital; some sources date it 2022
+icertis,2022-10-31,debt,150000000,,Silicon Valley Bank,icertis-techcrunch-debt-2022,USD 75M convertible debt + USD 75M revolving credit
+icertis,2025-03,other,50000000,,B Capital,icertis-geekwire-2025,Used to pay down debt
+spellbook,2019,pre_seed,750000,,,spellbook-series-a-betakit,As Rally
+spellbook,2023-05-24,seed,10900000,,,spellbook-series-a-betakit,
+spellbook,2024-01-24,series_a,20000000,,Inovia Capital,spellbook-series-a-betakit,CAD 27M
+spellbook,2025-10-09,series_b,50000000,350000000,Khosla Ventures,spellbook-series-b-betakit,Post-money
+spellbook,2026-03-04,debt,40000000,,RBCx,spellbook-debt-betakit;spellbook-debt-artificiallawyer,CAD 54.7M credit facility for acquisitions
+legalon,2022-06-23,series_d,101000000,,SoftBank Vision Fund 2,legalon-series-d-bridge;legalon-lawnext-2022,JPY 13.7B; as LegalForce
+legalon,2025-07-24,series_e,50000000,,Goldman Sachs Growth Equity,legalon-series-e,
+pramaana-labs,2026-06-17,seed,27000000,,Khosla Ventures,pramaana-tnw;pramaana-tamradar,
+harmonic,2024-09,series_a,75000000,,,harmonic-series-c,As reported in Series C coverage
+harmonic,2025-07,series_b,100000000,,,harmonic-series-c,As reported in Series C coverage
+harmonic,2025-11-25,series_c,120000000,1450000000,Ribbit Capital,harmonic-series-c,Post-money
+axiom-math,2025-10,seed,64000000,,B Capital,axiom-seedtable,One source dates it to 2024
+axiom-math,2026-03-12,series_a,200000000,1600000000,Menlo Ventures,axiom-seedtable,Sacra reports $1.5B valuation
+elemental-cognition,2023-08,series_b,60000000,,,ec-cnbc,Form D shows USD 59.95M sold; Bridgewater Associates participated
+legalese,2017-01,seed,418000,,Walden International,legalese-e27,SGD 600K
+paxton-ai,2023,seed,6000000,,,paxton-series-a,
+paxton-ai,2025-01,series_a,22000000,,Unusual Ventures,paxton-series-a,Total reached $28M
+wexler-ai,2026-07-29,acquisition,,,Legora,wexler-legora-press;wexler-legora-lit,Price undisclosed
+qura,2025,seed,,,Cherry Ventures,qura-legora-al,EUR 2.1M
+qura,2026-04-23,acquisition,,,Legora,qura-legora-press;qura-legora-al,Price undisclosed
+semeris,2025-01,other,4300000,,Puma Growth Partners,semeris-2025,GBP 3.5M
+twin1,2026-08-20,seed,20000000,,Bessemer Venture Partners; Tribeca Venture Partners; Aramco Ventures,twin1-seed-al,Orrick strategic investor
+bench-iq,2025-08-27,seed,5300000,,Battery Ventures; Inovia Capital,bench-iq-seed,Includes $1M of venture debt
+jus-mundi,2024-09-11,series_b,22000000,,Acton Capital; True Global Ventures,jus-mundi-series-b,EUR 20M
+clio,2025-11-10,series_g,500000000,5000000000,New Enterprise Associates,clio-series-g-prn;clio-series-g-lit,Alongside a $350M debt facility
+ivo,2025-02-05,series_a,16000000,,,ivo-series-a-gnw,Lead reported as Blackbird or Costanoa
+ivo,2026-01-20,series_b,55000000,355000000,Blackbird,ivo-series-b-lit,Valuation per Reuters source; another report says $530M post-money
+spotdraft,2023-03-02,series_a,26000000,,Premji Invest,spotdraft-series-a-bw,
+spotdraft,2025-02-13,series_b,54000000,,Vertex Growth; Trident Partners,spotdraft-series-b-blog,Later release says $56M
+spotdraft,2026-01-26,series_b,8000000,,Qualcomm Ventures,spotdraft-qualcomm,Strategic Series B extension
+wordsmith,2025-06-03,series_a,25000000,100000000,Index Ventures,wordsmith-series-a-lit,Valuation above $100M
+noxtua,2025-04-25,series_b,92000000,,C.H.Beck,noxtua-series-b-techeu,EUR 80.7M
+gc-ai,2025-11,series_b,60000000,555000000,Scale Venture Partners; Northzone,gc-ai-series-b,
+everlaw,2021-11,series_d,202000000,2000000000,TPG Growth,everlaw-series-d,Valuation over $2B
+evenup,2024-10,series_d,135000000,1000000000,Bain Capital Ventures,evenup-series-d-lit,Valuation over $1B
+evenup,2025-10-07,series_e,150000000,2000000000,Bessemer Venture Partners,evenup-series-e-bl,Valuation over $2B
+eve,2025-01,series_a,47000000,,,eve-series-b-lawnext,
+eve,2025-09-30,series_b,103000000,1000000000,Spark Capital,eve-series-b-lawnext;eve-series-b-lit,Valuation over $1B
+filevine,2025-09,series_e,260000000,,Insight Partners; Accel,filevine-sacra,Per Sacra; part of a $400M package with a $140M Series D-2
+brightflag,2025-05-29,acquisition,482000000,,Wolters Kluwer,brightflag-wk;brightflag-lit,EUR 425M cash
+darrow,2023-09,series_b,35000000,,Georgian,darrow-series-b-calcalist,Total raised $54M at the time
+lawhive,2026-02-05,series_b,60000000,,Mitch Rales,lawhive-series-b-fortune,
+eudia,2025-02-13,series_a,30000000,,General Catalyst,eudia-series-a-verdict,Up to $105M: $30M upfront and $75M reserved for approved acquisitions
+solve-intelligence,2025-04,series_a,12000000,,,solve-series-b,As reported in Series B announcement
+solve-intelligence,2025-12-09,series_b,40000000,,Visionaries; 20VC,solve-series-b,Total funding $55M
+robin-ai,2024-01-03,series_b,26000000,,Temasek,robin-series-b,
+lexroom,2025-09-29,series_a,19000000,,Base10 Partners,lexroom-series-a-techeu,EUR 16M; partly secondary
+bryter,2020-08,series_a,,,,bryter-series-b,About eight months before the Series B; amount not in the source
+bryter,2021-04-07,series_b,66000000,,Tiger Global,bryter-series-b,Total raised over $90M
+josef,2019,seed,,,,josef-2022,About AUD 1M
+josef,2021-05,seed,,,Carthona Capital,josef-2021;josef-2022,AUD 2.5M
+josef,2022-11,other,,,OIF Ventures,josef-2022,AUD 5.2M pre-series round
+checkbox,2022-01,other,4500000,,,checkbox-prea,Pre-Series A; AUD 6.3M
+checkbox,2026-01-28,series_a,23000000,,Touring Capital,checkbox-series-a,AUD 32.7M; reported valuation above $100M
+alexi,2024-06-12,series_a,11000000,,Drive Capital,alexi-series-a,CAD 15M; over CAD 20M raised to date
+alexi,2025-02-11,debt,,,TD Innovation Partners,alexi-debt,CAD 4.5M venture debt
+pandektes,2025-02-04,seed,,,People Ventures; Interface Capital,pandektes-seed,EUR 2.9M
+pandektes,2026-10,series_a,,,Alstin Capital,pandektes-series-a,EUR 13.5M; total EUR 17.5M
+theo-ai,2024-11,pre_seed,2200000,,,theo-seed-al,
+theo-ai,2025-05,seed,4200000,,NextView Ventures; Collide Capital,theo-seed;theo-seed-al,A later round led by Run Ventures took the total past $10M (not yet sourced)
+haast,2026-04-10,series_a,12000000,,Peak XV Partners,haast-series-a;haast-citybiz,AUD 17.2M; total US$17.05M
+trellis,2018,seed,2000000,,Craft Ventures; Okapi Venture Capital,trellis-2020,Described as an initial financing
+trellis,2020-02-05,other,4400000,,Craft Ventures,trellis-2020,Announced as Alon Shwartz joined as co-founder
+trellis,2021-10-27,series_a,14100000,,Headline Ventures,trellis-2021,$20M raised to date
+trellis,2023-08-31,series_b,15000000,,Top Tier Capital Partners,trellis-series-b,
+mary-technology,2024-09-19,pre_seed,,,Empress Capital,mary-preseed,About AUD 920K
+mary-technology,2026-03-09,seed,,,OIF Ventures,mary-2026,AUD 7M
+walter-ai,2026-03-11,acquisition,,,Legora,walter-legora-press;walter-fasken,Price undisclosed; asset purchase
+graceview,2026-05-06,acquisition,,,Legora,graceview-legora-press;graceview-capitalbrief,Price undisclosed
+cadastral,2026-06-02,acquisition,,,Legora,cadastral-nonbillable,Price undisclosed
+casetext,2023-06-27,acquisition,650000000,,Thomson Reuters,casetext-orrick,USD 650M cash
+noetica,2026-02,acquisition,,,Thomson Reuters,noetica-tr-6k;noetica-tr-blog,Price undisclosed
+learned-hand,2026-09-30,acquisition,,,Clio,learned-hand-lit;learned-hand-aba,Price undisclosed
+lexion,2024-05-06,acquisition,165000000,,Docusign,lexion-docusign;lexion-geekwire,USD 165M cash
+sharedo,2025-03,acquisition,,,Clio,sharedo-oaklins,Price undisclosed
+benchmark-ai,2026-07-16,acquisition,,,Harvey,benchmark-harvey;benchmark-lit,Price undisclosed
+fides,2025-10-21,acquisition,,,LegalOn Technologies,legalon-fides,Price undisclosed
+taxgpt,2025-02-06,seed,4600000,,Rebel Fund; Mangusta Capital; Y Combinator; Launch,taxgpt-seed;taxgpt-axios,Company names these four as its leading VCs
+juno,2026-04-09,seed,12000000,,Bonfire Ventures,juno-seed,Impression Ventures and Xfund participated
+accordance,2025,pre_seed,3000000,,General Catalyst,accordance-seed,Announced together with the seed
+accordance,2025-09-08,seed,10000000,,Khosla Ventures,accordance-seed,
+predictice,2019,other,,,,predictice-maddyness,EUR 5M
+predictice,2025-09-17,acquisition,,,Doctrine,predictice-maddyness;predictice-usine,Price undisclosed; about EUR 20M reported by La Lettre (unconfirmed)
+judicata,2020-09-03,acquisition,,,Fastcase,judicata-fastcase,Technology and team
+docket-alarm,2018-01,acquisition,,,Fastcase,docketalarm-fastcase,
+4crisk,2022,series_a,8000000,,Cloud Apps Capital Partners,fourc-series-a,Touchdown Ventures syndicate partner
+4crisk,2026-02-19,acquisition,,,CUBE,fourc-cube,Terms undisclosed
+formalize,2025-10-28,series_b,,,Acton Capital; BlackFin Tech,formalize-series-b,EUR 30M; EUR 50M raised in total
+xapien,2024-07-17,series_a,10000000,,YFM Equity Partners,xapien-series-a;xapien-uktn,GBP 8M; GBP 14M raised in total
+marqvision,2024-10-03,other,16000000,,,marqvision-2024,Took its Series A to $36M
+marqvision,2025-09-15,series_b,48000000,,Peak XV Partners,marqvision-series-b,$90M raised in total
+patsnap,2021-03-16,series_e,300000000,,SoftBank Vision Fund 2; Tencent,patsnap-series-e;patsnap-verdict,Valued above $1B
+cube,2024-03-20,growth,,,Hg,cube-hg,Hg acquired a stake from Bregal Milestone; HgT share about GBP 9.7M
+aavalynx,2026-08-04,pre_seed,,,Omega Ventures,aavalynx-techeu;aavalynx-al,GBP 1.5M
+alt-legal,2025-12-11,growth,,,SSM Partners,altlegal-growth,Amount undisclosed
+orbital,2026-01-26,series_b,60000000,,Brighton Park Capital,orbital-lawnext,$75M raised in total
+summize,2022-10,series_a,,,YFM Equity Partners; Maven Capital Partners,summize-2022,GBP 5M
+summize,2026-01-27,growth,50000000,,,summize-2026,New investors Kennet Partners and Federated Hermes Private Equity
+genie-ai,2024-10,series_a,17800000,,GV; Khosla Ventures,genie-bloomberglaw,
+hebbia,2024-07-09,series_b,130000000,700000000,Andreessen Horowitz,hebbia-techcrunch-2024;hebbia-lit,Valuation about $700M (pre/post unclear)
+newcode,2026-03,seed,6500000,,,newcode-lit,
+newcode,2026-08-24,series_a,,,OnDean Forward,newcode-lit;newcode-glp,$13.5M per Global Legal Post; undisclosed per Legal IT Insider
+anaqua,2025-02-25,other,,,Nordic Capital,anaqua-nordic,Nordic Capital acquired a controlling interest from Astorg; terms undisclosed
+athennian,2022-03-30,series_b,33000000,,Centana Growth Partners,athennian-series-b,Also reported as CAD 41.5-42M
+docketwise,2022-05-16,acquisition,,,MyCase,docketwise-lawnext,Terms undisclosed
+glean,2025-06,series_f,150000000,7200000000,,glean-series-f;glean-futurum,

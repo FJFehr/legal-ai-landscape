@@ -1,0 +1,106 @@
+id: cadastral
+name: Cadastral
+legal_name: null
+aliases: []
+website: https://cadastral.ai
+status: acquired
+parent_company: Legora
+ai_native: true
+founded_year: 2024
+founded_source_ids:
+- cadastral-nonbillable
+headquarters:
+  city: New York
+  country: United States
+founders:
+- Abe Somani
+- Aman Dhesi
+what_they_do: 'AI agents for commercial real estate legal and transaction work: drafting and reviewing
+  documents, analysing property deals and preparing contracts.'
+what_sets_them_apart: null
+what_sets_them_apart_source_ids: []
+description: null
+classification:
+  primary_category: general_legal_ai
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+  - professional_services
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas:
+  - real_estate
+  source_ids:
+  - cadastral-nonbillable
+product:
+  product_names: []
+  capabilities:
+  - drafting
+  - document_review
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: &id001
+  - cadastral-nonbillable
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2026-06-02'
+    round_type: acquisition
+    amount_usd: null
+    lead_investors:
+    - Legora
+    source_ids: *id001
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Founded 2024, launched 2025; $9.5M seed in February 2026 (Non-Billable). Price undisclosed.
+sources: []

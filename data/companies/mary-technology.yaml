@@ -1,0 +1,126 @@
+id: mary-technology
+name: Mary Technology
+website: https://www.marytechnology.com
+headquarters:
+  city: Sydney
+  country: Australia
+what_they_do: 'Fact management for litigation: turns discovery documents, emails, transcripts
+  and reports (including handwriting) into a structured fact record in which every fact links
+  to its source document.'
+what_sets_them_apart: Extracts individual facts instead of embedding whole documents, then
+  shows each fact's source, flags conflicts and gaps, and tracks which facts a human has verified.
+what_sets_them_apart_source_ids:
+- mary-2026
+classification:
+  primary_category: litigation
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: 'Facts rather than law, but the same verification pattern: every fact source-linked,
+    conflicts flagged, human verification tracked. Funding: pre-seed ~A$920K (2024, led by
+    Empress Capital) plus A$1.36M extension (2025) = A$2.7M; seed A$7M (March 2026, led by
+    OIF Ventures). IQdoc lists ~US$4.5M. A reported Harvey integration isn''t confirmed by
+    primary coverage.'
+legal_name: null
+aliases:
+- Mary
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2023
+founded_source_ids:
+- mary-2026
+founders:
+- Rowan McNamee
+- Luke Abagi
+- Harry Raworth
+- Daniel Lord-Doyle
+description: Used by 2,000+ lawyers; named customers include Shine Lawyers, Maurice Blackburn,
+  Hall & Wilcox and Zaparas Lawyers. Opening a San Francisco office and a self-serve product
+  for smaller firms.
+market:
+  jurisdictions: []
+  geographic_markets:
+  - Australia
+  - United States
+  practice_areas:
+  - litigation
+  source_ids:
+  - mary-2026
+product:
+  product_names:
+  - name: Fact Management System
+    does: Source-linked fact record with conflict and gap flags
+  capabilities:
+  - document_review
+  - knowledge_management
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - mary-2026
+approach:
+  grounding:
+  - retrieval_citations
+  verification:
+  - support_check
+  - human_review
+  reasoning_trace: step_level_citations
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids:
+  - mary-2026
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2026-03-09'
+    round_type: seed
+    amount_usd: null
+    lead_investors:
+    - OIF Ventures
+    source_ids:
+    - mary-2026
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

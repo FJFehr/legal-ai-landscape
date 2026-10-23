@@ -1,0 +1,115 @@
+id: docketwise
+name: Docketwise
+website: https://www.docketwise.com
+headquarters:
+  city: null
+  country: United States
+what_they_do: 'Immigration law practice software: case management, immigration form preparation
+  from client questionnaires, and client-relationship management for immigration attorneys.'
+what_sets_them_apart: Specialised in immigration practice, described at acquisition as the
+  largest immigration software platform; integrated with MyCase so form data isn't entered
+  twice.
+what_sets_them_apart_source_ids:
+- docketwise-lawnext
+classification:
+  primary_category: practice_management
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Acquisition terms undisclosed; MyCase was then owned by Apax Partners. A 2026 blog
+    says the product is now '8am DocketWise' under AffiniPay (unconfirmed). CB Insights lists
+    a data breach discovered in October 2025. No AI features documented.
+legal_name: null
+aliases:
+- DocketWise
+status: acquired
+parent_company: MyCase
+ai_native: false
+founded_year: 2016
+founded_source_ids:
+- docketwise-lawnext
+founders:
+- Jeremy Peskin
+- James Pittman
+description: null
+market:
+  jurisdictions:
+  - United States
+  geographic_markets: []
+  practice_areas:
+  - immigration
+  source_ids:
+  - docketwise-lawnext
+product:
+  product_names:
+  - name: Docketwise
+    does: Immigration case management and form preparation
+  capabilities:
+  - workflow_automation
+  - drafting
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - docketwise-lawnext
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2022-05-16'
+    round_type: acquisition
+    amount_usd: null
+    lead_investors:
+    - MyCase
+    source_ids:
+    - docketwise-lawnext
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

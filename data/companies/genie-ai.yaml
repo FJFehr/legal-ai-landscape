@@ -1,0 +1,117 @@
+id: genie-ai
+name: Genie AI
+website: https://www.genieai.co
+headquarters:
+  city: London
+  country: United Kingdom
+what_they_do: 'AI legal assistant and editor for contracts: drafts personalised agreements
+  across jurisdictions in minutes and flags issues in existing contracts, aimed at businesses
+  as well as lawyers.'
+what_sets_them_apart: An 'agentic legal editor' for drafting and reviewing contracts end to
+  end, backed by Google Ventures and Khosla Ventures.
+what_sets_them_apart_source_ids:
+- genie-bloomberglaw
+classification:
+  primary_category: contract_ai
+  secondary_categories: []
+  customer_segments:
+  - smb
+  - in_house_legal
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Series A reported as $17.8M / EUR 16M / GBP 13.3M; total 'over $20M' including grants
+    and a Connect Ventures-led seed. Founded 2017 per Crunchbase (not yet confirmed from a
+    primary source). Customer segments inferred from 'businesses as well as lawyers'; check.
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: true
+founded_year: null
+founded_source_ids: []
+founders:
+- Rafie Faruq
+- Nitish Mutha
+description: null
+market:
+  jurisdictions: []
+  geographic_markets:
+  - United Kingdom
+  - United States
+  practice_areas:
+  - commercial
+  source_ids:
+  - genie-bloomberglaw
+product:
+  product_names:
+  - name: Genie
+    does: Contract drafting and review assistant
+  capabilities:
+  - drafting
+  - contract_review
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - genie-bloomberglaw
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 20000000
+  total_funding_as_of: 2024-10
+  total_funding_basis: independently_reported
+  total_funding_source_ids:
+  - genie-bloomberglaw
+  latest_round:
+    date: 2024-10
+    round_type: series_a
+    amount_usd: 17800000
+    lead_investors:
+    - GV
+    - Khosla Ventures
+    source_ids:
+    - genie-bloomberglaw
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

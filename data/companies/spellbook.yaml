@@ -1,0 +1,153 @@
+id: spellbook
+name: Spellbook
+legal_name: null
+aliases: [Rally]
+website: https://spellbook.com
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2018
+headquarters:
+  city: Toronto
+  country: Canada
+founders:
+  - Scott Stevenson
+
+what_they_do: >-
+  AI contract drafting and review for lawyers, used mainly inside Microsoft
+  Word. It redlines contracts and flags risks against a team's playbooks,
+  drafts from scratch or from the firm's own precedents, and answers questions
+  about the document.
+what_sets_them_apart: >-
+  Works inside Microsoft Word rather than in a separate platform, and sells to
+  small and mid-sized law firms and legal teams as well as large ones.
+what_sets_them_apart_source_ids: [spellbook-home, spellbook-series-b-betakit]
+description: >-
+  Founded in St. John's, Newfoundland as Rally, a document automation tool, and
+  renamed after its generative AI product launched in 2022. Customers include
+  Nestlé, eBay and Kennedys. In 2026 it took a $40M debt facility from RBCx to
+  fund acquisitions of smaller legal AI companies, and signed an exclusive
+  partnership with the Canadian Bar Association.
+
+classification:
+  primary_category: contract_ai
+  secondary_categories: []
+  customer_segments:
+    - law_firms
+    - in_house_legal
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [commercial, corporate]
+  source_ids: [spellbook-home]
+
+product:
+  product_names:
+    - name: Review
+      does: Redlines contracts and flags risks
+    - name: Draft
+      does: Drafts from scratch or from saved precedents
+    - name: Associate
+      does: Multi-document contract workflows
+    - name: Playbooks
+      does: Applies a team's standards to reviews
+    - name: Autonomous Contract Management
+      does: Intake, drafting, review and a monitored contract repository
+    - Compare
+    - Ask
+  capabilities:
+    - contract_review
+    - drafting
+    - question_answering
+    - workflow_automation
+  integrations:
+    - Microsoft Word
+    - Google Docs
+    - Slack
+    - Microsoft OneDrive
+    - Microsoft SharePoint
+    - Dropbox
+    - Google Drive
+    - iManage
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [spellbook-home]
+
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: [OpenAI]
+  source_ids: [spellbook-series-a-betakit, spellbook-home]
+
+metrics:
+  employees:
+    count: 150
+    min: null
+    max: null
+    as_of: 2026-03-04
+    basis: company_reported
+    source_ids: [spellbook-debt-betakit]
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: 5000
+    as_of: 2026-10-23
+    definition: organizations
+    source_ids: [spellbook-home]
+
+capital:
+  total_funding_usd: 81650000
+  total_funding_as_of: 2025-10-09
+  total_funding_basis: independently_reported
+  total_funding_source_ids: [spellbook-series-b-betakit, spellbook-series-a-betakit]
+  latest_round:
+    date: 2026-03-04
+    round_type: debt
+    amount_usd: 40000000
+    lead_investors: [RBCx]
+    source_ids: [spellbook-debt-betakit, spellbook-debt-artificiallawyer]
+  latest_valuation:
+    amount_usd: 350000000
+    date: 2025-10-09
+    valuation_type: post_money
+    basis: independently_reported
+    source_ids: [spellbook-series-b-betakit, spellbook-debt-artificiallawyer]
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: [luminance, legalon]
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Total funding is the sum of the equity rounds in funding_rounds.csv
+    ($0.75M + $10.9M + $20M + $50M), consistent with BetaKit's "over $80
+    million"; it excludes the $40M RBCx debt facility. The company says it is
+    on track for $100M ARR in 2026 after tripling revenue in 2025, but has
+    given no current figure. Customer count is a lower bound ("5,000+") from
+    the homepage. Only Scott Stevenson is named as co-founder; the Series A
+    announcement also thanks "Matt and Dan". ai_native is false because the
+    company began in 2018 as a document-automation tool. OpenAI GPT-4 was
+    named as a model in January 2024; current providers are not named, only
+    described as under zero data retention. Practice area tags are inferred from
+    the contract types the product covers.
+
+sources: []

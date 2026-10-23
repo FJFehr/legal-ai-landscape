@@ -1,0 +1,105 @@
+id: fides
+name: Fides
+legal_name: null
+aliases: []
+website: https://www.legalontech.com/press-releases/legalon-acquires-fides-to-streamline-governance-for-in-house-legal-teams
+status: acquired
+parent_company: LegalOn Technologies
+ai_native: null
+founded_year: 2021
+founded_source_ids:
+- legalon-fides
+headquarters:
+  city: Munich
+  country: Germany
+founders:
+- Lisa Gradow
+- Vincent Bobinski
+- Philippa Peters
+what_they_do: 'AI-enabled corporate governance platform for in-house legal teams: entity management and
+  board management, with data, deadlines and decisions in one place.'
+what_sets_them_apart: null
+what_sets_them_apart_source_ids: []
+description: null
+classification:
+  primary_category: practice_management
+  secondary_categories: []
+  customer_segments:
+  - in_house_legal
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: []
+  source_ids: []
+product:
+  product_names: []
+  capabilities:
+  - workflow_automation
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: &id001
+  - legalon-fides
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2025-10-21'
+    round_type: acquisition
+    amount_usd: null
+    lead_investors:
+    - LegalOn Technologies
+    source_ids: *id001
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Website points to LegalOn's acquisition release; no standalone site confirmed. Sequoia-backed;
+    customers include Allianz Global Investors and Lime. Still sold standalone as well as inside LegalOn.
+    Price undisclosed.
+sources: []

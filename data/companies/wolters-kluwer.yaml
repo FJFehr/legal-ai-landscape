@@ -1,0 +1,146 @@
+id: wolters-kluwer
+name: Wolters Kluwer
+website: https://www.wolterskluwer.com
+headquarters:
+  city: Alphen aan den Rijn
+  country: Netherlands
+what_they_do: Global publisher and software company for tax, accounting, legal and compliance
+  professionals. Its CCH tax products combine expert-written tax content with generative AI
+  for research answers, and automate tax preparation in CCH Axcess.
+what_sets_them_apart: 'Owns decades of editorially curated tax content and builds its ''expert
+  AI'' on top of it: answers are anchored in that content, link to the sources, and some are
+  reviewed by Wolters Kluwer experts.'
+what_sets_them_apart_source_ids:
+- wk-iknowconnect
+classification:
+  primary_category: compliance_ip
+  secondary_categories:
+  - legal_research
+  customer_segments:
+  - professional_services
+  - in_house_tax
+  - law_firms
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: 'Public company, so no funding rounds. Revenue is reported in EUR and not converted.
+    No UK generative-AI tax research product found yet: CCH Central/OneClick are UK practice
+    software, and Expert AI launches are US and APAC. A 2026 Wolters Kluwer note mentions
+    BEPS Pillar Two filing for the UK. Founding year not recorded (the group dates from a
+    1987 merger; check).'
+legal_name: null
+aliases:
+- CCH
+- Wolters Kluwer Tax & Accounting
+status: active
+parent_company: null
+ai_native: false
+founded_year: null
+founded_source_ids: []
+founders: []
+description: Listed in Amsterdam. 2025 revenue was EUR 6,125M, of which Tax & Accounting was
+  EUR 1,660M (27%), growing 7% organically. In the UK it sells CCH Central and CCH OneClick
+  practice and tax software to accountancy firms; its generative-AI research launches so far
+  are in the US and Asia-Pacific.
+market:
+  jurisdictions:
+  - United States
+  - United Kingdom
+  geographic_markets:
+  - United States
+  - United Kingdom
+  - Europe
+  - Asia-Pacific
+  practice_areas:
+  - tax
+  - general
+  - regulatory_compliance
+  source_ids:
+  - wk-iknowconnect
+  - wk-cch-central-uk
+  - wk-fy2025
+product:
+  product_names:
+  - name: CCH AnswerConnect
+    does: Tax research with generative AI answers
+  - name: CCH iKnowConnect
+    does: Expert AI tax and legal research (Asia-Pacific)
+  - name: CCH Axcess Expert AI
+    does: AI-assisted US tax preparation, document scanning and K-1 entry
+  - name: CCH Central
+    does: UK practice, accounts and tax software for accountancy firms
+  - VitalLaw
+  capabilities:
+  - tax_research
+  - tax_compliance
+  - legal_research
+  - question_answering
+  - workflow_automation
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - wk-iknowconnect
+  - wk-answerconnect
+  - wk-axcess-expert-ai
+  - wk-cch-central-uk
+approach:
+  grounding:
+  - curated_corpus
+  - retrieval_citations
+  verification:
+  - human_review
+  reasoning_trace: cited_answer
+  owns_legal_content: true
+  own_models: null
+  model_partners: []
+  source_ids:
+  - wk-iknowconnect
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

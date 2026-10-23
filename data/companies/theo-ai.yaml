@@ -1,0 +1,122 @@
+id: theo-ai
+name: Theo Ai
+website: https://theoai.ai
+headquarters:
+  city: Palo Alto
+  country: United States
+what_they_do: 'Predicts litigation outcomes: how likely a case is to win or settle and for
+  how much, trained on firm-specific historical case data and supervised by legal experts.
+  Sold to litigation funders, large law firms and in-house teams.'
+what_sets_them_apart: Forecasts the outcome and settlement value of a dispute rather than
+  researching the law, and backtests its predictions with litigation funders.
+what_sets_them_apart_source_ids:
+- theo-startup-corner
+- theo-seed
+classification:
+  primary_category: litigation
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+  - in_house_legal
+  - professional_services
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Pre-seed $2.2M (Nov 2024), seed $4.2M (May 2025); a later round led by Run Ventures
+    reportedly took the total past $10M (date and amount not found). Partnership with Mustang
+    Litigation Funding. Whether predictions are explained or cite cases is not documented.
+    HQ given as Palo Alto (StartX/Stanford ecosystem). Website is theoai.ai (theoai.com is
+    unrelated).
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2024
+founded_source_ids:
+- theo-startup-corner
+founders:
+- Patrick Ip
+- Tiago Luchini
+description: null
+market:
+  jurisdictions:
+  - United States
+  geographic_markets: []
+  practice_areas:
+  - litigation
+  source_ids:
+  - theo-startup-corner
+product:
+  product_names:
+  - name: Theo Ai
+    does: Win-probability and settlement prediction for disputes
+  capabilities:
+  - litigation_analytics
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - theo-startup-corner
+approach:
+  grounding: []
+  verification:
+  - human_review
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids:
+  - theo-startup-corner
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 9800000
+  total_funding_as_of: 2026-08
+  total_funding_basis: third_party_estimate
+  total_funding_source_ids:
+  - iqdoc-state-2026
+  latest_round:
+    date: 2025-05
+    round_type: seed
+    amount_usd: 4200000
+    lead_investors:
+    - NextView Ventures
+    - Collide Capital
+    source_ids:
+    - theo-seed
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

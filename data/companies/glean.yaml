@@ -1,0 +1,130 @@
+id: glean
+name: Glean
+website: https://www.glean.com
+headquarters:
+  city: Palo Alto
+  country: United States
+what_they_do: 'Enterprise AI search, assistant and agents: connects a company''s SaaS applications
+  into one permissions-aware knowledge graph so employees can search, ask questions and run
+  agents across all their work data.'
+what_sets_them_apart: Built around a permissions-aware enterprise knowledge graph that ranks
+  documents with behavioural signals, and supports 15+ language models with model choice per
+  agent step.
+what_sets_them_apart_source_ids:
+- glean-futurum
+classification:
+  primary_category: horizontal_ai
+  secondary_categories: []
+  customer_segments:
+  - professional_services
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: A knowledge-graph company, but for enterprise work data, not law. A reported $768M
+    round (Aug 2026, SaaSRise) is unconfirmed. Series F lead given as Wellington Management
+    by one secondary source. Whether answers cite their sources isn't documented in the cited
+    coverage. ARR of ~$300M (May 2026) appears only in an estimate.
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2019
+founded_source_ids:
+- glean-series-f
+founders:
+- Arvind Jain
+description: Reached $200M ARR in about nine months after passing $100M in the year to January
+  2025. Named customers include Booking.com, Comcast, eBay, Intuit and LinkedIn; no law-firm
+  customers named. Governance tooling (Glean Protect) and MCP integrations with tools such
+  as Box and Salesforce.
+market:
+  jurisdictions: []
+  geographic_markets:
+  - United States
+  - Europe
+  practice_areas:
+  - general
+  source_ids:
+  - glean-futurum
+product:
+  product_names:
+  - name: Glean Assistant
+    does: Personalised assistant over company data
+  - name: Glean Agents
+    does: Multi-step agents with per-step model choice
+  - Glean Protect
+  capabilities:
+  - enterprise_search
+  - knowledge_management
+  - question_answering
+  - knowledge_graph
+  - workflow_automation
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - glean-futurum
+  - glean-series-f
+approach:
+  grounding:
+  - knowledge_graph
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: false
+  model_partners: []
+  source_ids:
+  - glean-futurum
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2025-06
+    round_type: series_f
+    amount_usd: 150000000
+    lead_investors: []
+    source_ids:
+    - glean-series-f
+    - glean-futurum
+  latest_valuation:
+    amount_usd: 7200000000
+    date: 2025-06
+    valuation_type: unknown
+    basis: independently_reported
+    source_ids:
+    - glean-series-f
+    - glean-futurum
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

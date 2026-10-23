@@ -1,0 +1,158 @@
+id: thomson-reuters
+name: Thomson Reuters
+legal_name: null
+aliases: []
+website: https://www.thomsonreuters.com
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2008
+founded_source_ids: [tr-completion-2008]
+headquarters:
+  city: Toronto
+  country: Canada
+founders: []
+
+what_they_do: >-
+  Legal, tax and accounting information publisher (Westlaw, Practical Law,
+  Checkpoint) that builds AI on its own content. CoCounsel answers legal and
+  tax questions, reviews documents, and since October 2026 plans tax and audit
+  work, runs calculations and drafts workpapers for professional review.
+what_sets_them_apart: >-
+  Combines its own Westlaw, Practical Law and Checkpoint content with its own
+  legal model, and shows assumptions and calculations so professionals can
+  check the work.
+what_sets_them_apart_source_ids: [tr-cocounsel-tax-2026, tr-thomson-1-lawnext]
+description: >-
+  Public company. In August 2026 it launched Thomson 1.0, its own legal model
+  trained on its content and built on Qwen 3.5. The October 2026 CoCounsel
+  Tax, Audit & Accounting launch is US-only and is grounded in Checkpoint
+  (12M+ primary and analytical documents); it shows assumptions and
+  calculations so a professional can check the work.
+
+classification:
+  primary_category: legal_research
+  secondary_categories:
+    - general_legal_ai
+    - compliance_ip
+  customer_segments:
+    - law_firms
+    - in_house_legal
+    - professional_services
+    - in_house_tax
+    - government
+
+market:
+  jurisdictions: [United States]
+  geographic_markets: []
+  practice_areas: [general, tax]
+  source_ids: [tr-cocounsel-tax-2026]
+
+product:
+  product_names:
+    - name: "CoCounsel"
+      does: "AI assistant for legal and tax questions and document review"
+    - name: "CoCounsel Tax, Audit & Accounting"
+      does: "Plans tax and audit work, runs calculations, drafts workpapers (US)"
+    - name: "Westlaw"
+      does: "Legal research database"
+    - "Practical Law"
+    - name: "Checkpoint"
+      does: "Tax and accounting research content"
+    - name: "Thomson 1.0"
+      does: "Own legal model trained on its content"
+  capabilities:
+    - legal_research
+    - tax_research
+    - case_law_search
+    - citator
+    - drafting
+    - document_review
+    - tabular_review
+    - workflow_automation
+    - question_answering
+  integrations: []
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [tr-cocounsel-tax-2026, tr-thomson-1-lawnext]
+
+approach:
+  grounding: [curated_corpus, citator, retrieval_citations]
+  verification: [human_review]
+  reasoning_trace: null
+  owns_legal_content: true
+  own_models: true
+  model_partners: []
+  source_ids: [tr-cocounsel-tax-2026, tr-thomson-1-lawnext]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Listed company: funding fields do not apply. Jurisdictions list only what
+    this record sources (the US tax launch); Westlaw and Practical Law also
+    cover the UK. reasoning_trace is null: the October 2026 release promises
+    "enough visibility into how it got there" for a professional to validate
+    the work, but the only concrete inspection feature it names is an
+    assumptions tab in the generated Excel workbooks. It does not describe a
+    reasoning view, step-level citations or an audit log, which CONTRIBUTING
+    requires before full_trace. The release describes a "multi-model strategy"
+    without naming providers. Checkpoint is maintained by hundreds of CPAs and
+    tax attorneys. Secondary
+    coverage says TR also still uses Anthropic models; not confirmed from a
+    primary source, so model_partners is empty.
+    Founded year is 2008, when Thomson completed its acquisition of Reuters
+    and formed Thomson Reuters; its parts are much older.
+
+sources: []

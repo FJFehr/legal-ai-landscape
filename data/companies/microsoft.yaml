@@ -1,0 +1,126 @@
+id: microsoft
+name: Microsoft
+legal_name: null
+aliases: []
+website: https://www.microsoft.com
+status: active
+parent_company: null
+ai_native: false
+founded_year: 1975
+founded_source_ids: [microsoft-facts]
+headquarters:
+  city: Redmond
+  country: United States
+founders: []
+
+what_they_do: >-
+  Copilot for Legal (rolling out from October 2026) adds 20+ legal skills to
+  Copilot in Word and Cowork, for drafting, contract review against playbooks,
+  obligation tracking and legal research, with plug-ins from Harvey, Legora,
+  Bloomberg Law and others.
+what_sets_them_apart: >-
+  Brings legal skills into Word and Copilot, where lawyers already work, and
+  lets specialist vendors such as Harvey and Legora plug in.
+what_sets_them_apart_source_ids: [microsoft-copilot-legal]
+description: >-
+  The Robin AI technical team joined Microsoft before its narrower Legal Agent
+  launched in April 2026.
+
+classification:
+  primary_category: horizontal_ai
+  secondary_categories:
+    - general_legal_ai
+    - contract_ai
+  customer_segments:
+    - law_firms
+    - in_house_legal
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [general]
+  source_ids: [microsoft-copilot-legal]
+
+product:
+  product_names:
+    - name: "Copilot for Legal"
+      does: "20+ legal skills in Word and Cowork"
+  capabilities:
+    - drafting
+    - contract_review
+    - legal_research
+    - workflow_automation
+  integrations: [Harvey, Legora, Bloomberg Law, iManage, NetDocuments, Docusign]
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [microsoft-copilot-legal]
+
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: [microsoft-copilot-legal]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-22
+  next_review_due: null
+  notes: >-
+    Horizontal AI provider, tracked for its legal moves only. Details from one
+    trade-press article; confirm against Microsoft's own materials. Thomson
+    Reuters and LexisNexis are not listed as content partners.
+
+sources: []

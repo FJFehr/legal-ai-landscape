@@ -1,0 +1,119 @@
+id: harmonic
+name: Harmonic
+legal_name: null
+aliases: []
+website: https://harmonic.fun
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2023
+founded_source_ids: [harmonic-siliconangle-2025]
+headquarters:
+  city: Palo Alto
+  country: United States
+founders:
+  - Vlad Tenev
+  - Tudor Achim
+
+what_they_do: >-
+  AI lab building Aristotle, a model whose mathematical reasoning is checked
+  by formal verification in the Lean proof assistant. It accepts plain-English
+  or Lean input and returns verified proofs.
+what_sets_them_apart: >-
+  Every result is a Lean proof that a proof checker verifies, rather than an
+  answer a model asserts. Aristotle reached gold-medal level at the
+  International Mathematical Olympiad.
+what_sets_them_apart_source_ids: [harmonic-series-c]
+description: null
+
+classification:
+  primary_category: horizontal_ai
+  secondary_categories: []
+  customer_segments: []
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: []
+  source_ids: []
+
+product:
+  product_names:
+    - name: Aristotle
+      does: Reasoning model that outputs Lean-verified proofs
+  capabilities: []
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [harmonic-series-c]
+
+approach:
+  grounding: [formal_verification]
+  verification: [formal_proof]
+  reasoning_trace: full_trace
+  owns_legal_content: null
+  own_models: true
+  model_partners: []
+  source_ids: [harmonic-series-c]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2025-11-25
+    round_type: series_c
+    amount_usd: 120000000
+    lead_investors: [Ribbit Capital]
+    source_ids: [harmonic-series-c]
+  latest_valuation:
+    amount_usd: 1450000000
+    date: 2025-11-25
+    valuation_type: post_money
+    basis: independently_reported
+    source_ids: [harmonic-series-c]
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Not legal: a reference point for formally verified reasoning. Founders and
+    HQ are from wider coverage and not yet sourced here. Series A and B
+    amounts as reported in Series C coverage.
+    Founded 2023 per SiliconANGLE (July 2025).
+
+sources: []

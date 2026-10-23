@@ -1,0 +1,122 @@
+id: juno
+name: Juno
+website: https://juno.tax
+headquarters:
+  city: San Diego
+  country: United States
+what_they_do: 'Tax-return preparation automation for small and mid-sized accounting firms:
+  it reads IRS forms and unstructured client documents, enters about 90% of the data, and
+  flags prior-year changes and inconsistencies for the accountant to check.'
+what_sets_them_apart: 'Founded by a CPA who ran his own firm, and built to keep the accountant
+  in control: the product flags issues for human validation rather than filing on its own,
+  priced per return.'
+what_sets_them_apart_source_ids:
+- juno-seed
+classification:
+  primary_category: compliance_ip
+  secondary_categories: []
+  customer_segments:
+  - professional_services
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: 'Founding year: Dave Haase began building it in 2023. Tracxn also lists Jack Flitcroft
+    as a co-founder (unconfirmed). HQ given as San Diego (Crunchbase News); other sources
+    say San Francisco or Rancho Santa Fe. trueprep.ai redirects to juno.tax. ''Source-to-return
+    traceability'' appears in summaries but not in the primary article.'
+legal_name: null
+aliases:
+- TruePrep AI
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2023
+founded_source_ids:
+- juno-seed
+founders:
+- Dave Haase
+description: Launched a co-pilot in 2024 and a full tax product in July 2025; reports nearly
+  500 customers and mid-seven-figure ARR within eight months. Pricing starts around $45 per
+  return, falling to the low $30s at volume.
+market:
+  jurisdictions:
+  - United States
+  geographic_markets: []
+  practice_areas:
+  - tax
+  source_ids:
+  - juno-seed
+product:
+  product_names:
+  - name: Juno
+    does: Tax-return preparation and review automation
+  capabilities:
+  - tax_compliance
+  - document_review
+  - workflow_automation
+  integrations: []
+  deployment: null
+  pricing_model: usage
+  public_pricing_url: null
+  source_ids:
+  - juno-seed
+approach:
+  grounding: []
+  verification:
+  - human_review
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids:
+  - juno-seed
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 12000000
+  total_funding_as_of: '2026-04-09'
+  total_funding_basis: independently_reported
+  total_funding_source_ids:
+  - juno-seed
+  latest_round:
+    date: '2026-04-09'
+    round_type: seed
+    amount_usd: 12000000
+    lead_investors:
+    - Bonfire Ventures
+    source_ids:
+    - juno-seed
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

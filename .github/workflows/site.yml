@@ -1,0 +1,54 @@
+# Checks the data on every pull request and push (same rules as the site's "Data checks"
+# panel, in website/checks.js). On main it then publishes website/ + data/ to GitHub Pages.
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check data
+        run: |
+          npm install --no-save --silent js-yaml@4.1.0 papaparse@5.4.1
+          node website/checks.js
+      - name: Assemble site
+        run: |
+          mkdir -p _site
+          cp website/index.html website/checks.js website/filters.js website/analysis.js _site/
+          cp -r data _site/data
+          cp -r analysis _site/analysis
+          # Pages can't list folders, so give the page a list of company files.
+          ls data/companies | grep -E '\.ya?ml$' | jq -R . | jq -s . > _site/data/companies/index.json
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

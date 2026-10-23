@@ -1,0 +1,129 @@
+id: croner-i
+name: Croner-i
+legal_name: null
+aliases: [Croner]
+website: https://www.croneri.co.uk
+status: active
+parent_company: null
+ai_native: false
+founded_year: null
+headquarters:
+  city: null
+  country: United Kingdom
+founders: []
+
+what_they_do: >-
+  UK online research service for tax, accounting and audit professionals. Its
+  AI assistant, Croner Intelligence, answers questions conversationally from
+  Croner's own expert-written content and analyses uploaded documents against
+  legislation and commentary.
+what_sets_them_apart: >-
+  Answers only from Croner's own expert-written tax content, and checks each
+  answer for correctness and faithfulness to that content.
+what_sets_them_apart_source_ids: [croneri-intelligence]
+description: >-
+  Croner says every answer is checked for correctness, relevance, reasoning
+  and faithfulness to Croner content, and that responses are traceable. In
+  2025 it agreed an alliance to supply its tax content to KPMG UK.
+
+classification:
+  primary_category: compliance_ip
+  secondary_categories:
+    - legal_research
+  customer_segments:
+    - professional_services
+    - in_house_tax
+
+market:
+  jurisdictions: [United Kingdom]
+  geographic_markets: [United Kingdom]
+  practice_areas: [tax]
+  source_ids: [croneri-intelligence]
+
+product:
+  product_names:
+    - name: "Croner Intelligence"
+      does: "AI assistant that answers questions and analyses uploaded documents"
+    - "Navigate Tax"
+  capabilities:
+    - tax_research
+    - question_answering
+    - document_review
+    - drafting
+  integrations: []
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [croneri-intelligence, croneri-kpmg-alliance]
+
+approach:
+  grounding: [curated_corpus, retrieval_citations]
+  verification: [self_check]
+  reasoning_trace: cited_answer
+  owns_legal_content: true
+  own_models: null
+  model_partners: []
+  source_ids: [croneri-intelligence]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-22
+  next_review_due: null
+  notes: >-
+    Ownership unverified: Croner was part of Wolters Kluwer until 2016, when
+    Peninsula Business Services reportedly bought it; the current owner of the
+    Croner-i entity is not yet confirmed. Launch date of Croner Intelligence
+    unclear; the site says it is live, while a June 2026 trade article still
+    said "coming soon".
+    founded_year left null: Croner dates from 1941 (Croner Publications), but the current Croner-i Limited (Companies House 16852225) was incorporated in November 2025, so neither year describes the product well.
+
+sources: []

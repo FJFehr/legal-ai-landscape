@@ -1,0 +1,148 @@
+id: luminance
+name: Luminance
+legal_name: Luminance Technologies Ltd
+aliases: []
+website: https://www.luminance.com
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2015
+headquarters:
+  city: London
+  country: United Kingdom
+founders:
+  - Graham Sills
+
+what_they_do: >-
+  An AI contract platform for in-house legal teams and the business functions
+  around them. It drafts and negotiates contracts against a company's own
+  playbooks and precedent, reviews contract portfolios for risk and
+  obligations, and runs contract workflows from intake to signature.
+what_sets_them_apart: >-
+  Builds its own fine-tuned legal models instead of relying only on rented
+  frontier models, and for simple agreements such as NDAs lets two AI agents
+  negotiate with each other.
+what_sets_them_apart_source_ids: [luminance-cityam-2026, luminance-techeu-2026]
+description: >-
+  Founded by AI researchers from the University of Cambridge, with early
+  backing from Invoke Capital and the law firm Slaughter and May. It began in
+  M&A due diligence and has moved towards in-house contracting. In January 2026
+  it relaunched its platform around retaining negotiation history across a
+  company's contracts. In April 2026 it formed an alliance with LexisNexis that
+  brings Protégé legal research into the platform.
+
+classification:
+  primary_category: contract_ai
+  secondary_categories: []
+  customer_segments:
+    - in_house_legal
+    - law_firms
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [commercial]
+  source_ids: [luminance-home, luminance-lexisnexis-2026]
+
+product:
+  product_names:
+    - name: Lumi
+      does: Natural-language legal assistant
+    - name: Negotiation
+      does: Brings playbooks and precedent into contract negotiation
+    - name: Repository
+      does: Surfaces risk and obligations across a contract portfolio
+    - name: Workflows
+      does: Runs contract processes from intake to signature
+    - Luna
+  capabilities:
+    - contract_review
+    - drafting
+    - due_diligence
+    - workflow_automation
+    - question_answering
+  integrations: [LexisNexis Protégé]
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [luminance-home, luminance-lexisnexis-2026, luminance-techeu-2026]
+
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: true
+  model_partners: []
+  source_ids: [luminance-cityam-2026, luminance-techeu-2026, luminance-home]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: 1000
+    as_of: 2026-04-21
+    definition: organizations
+    source_ids: [luminance-lexisnexis-2026, luminance-techeu-2026]
+
+capital:
+  total_funding_usd: 165000000
+  total_funding_as_of: 2025-02-18
+  total_funding_basis: third_party_estimate
+  total_funding_source_ids: [luminance-series-c-legalio]
+  latest_round:
+    date: 2025-02-18
+    round_type: series_c
+    amount_usd: 75000000
+    lead_investors: [Point72 Private Investments]
+    source_ids: [luminance-series-c-forestay, luminance-series-c-legalio]
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Registered office is Cambridge (Companies House 09857705, incorporated 5
+    Nov 2015). London is the first office listed on the contact page and is
+    taken as HQ. Only Graham Sills is confirmed as a co-founder; other founders
+    are not named in primary sources. ai_native is false because the company
+    predates generative AI. Customer count is a lower bound ("1,000+"). Total
+    funding ($165M) comes from a single secondary source; Clay gives about
+    $138M. Rounds before 2017 are missing. No valuation has been disclosed;
+    aggregator estimates of about $1.5B are left out. A 2026 City AM piece
+    describes a "£56.8m Series C", which appears to be the February 2025 round
+    restated in GBP, not a new raise. The company says it uses "specialist
+    legal models" with validation and "auditable outputs" but does not document
+    how, so grounding and reasoning_trace are left empty. The company reports
+    headcount growth of 80% in 2024 and 40% in 2025, and revenue doubling in
+    2024 and 2025, but gives no absolute figures.
+
+sources: []

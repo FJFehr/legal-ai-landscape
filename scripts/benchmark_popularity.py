@@ -1,0 +1,103 @@
+"""Refresh the popularity counts in data/benchmarks.yaml.
+
+For each benchmark it looks up, where a link exists:
+  citations     Semantic Scholar citation count for links.paper on arXiv
+  hf_downloads  Hugging Face downloads (last 30 days) for links.dataset
+  hf_likes      Hugging Face likes for links.dataset
+  github_stars  GitHub stars for links.code
+and writes a one-line `popularity:` entry, dated with as_of, just above that benchmark's
+`links:`. Nothing else in the file changes. Missing values stay null, never 0.
+
+Run from the repo root: python3 scripts/benchmark_popularity.py
+Needs PyYAML. Uses public APIs without keys; set GITHUB_TOKEN to raise GitHub's limit.
+"""
+import datetime, json, os, re, sys, time, urllib.request
+from pathlib import Path
+
+import yaml
+
+FILE = Path("data/benchmarks.yaml")
+
+
+def get_json(url, data=None, headers=None):
+    req = urllib.request.Request(url, data=data, headers={"User-Agent": "legal-ai-landscape", **(headers or {})})
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 3:   # rate limited: back off and retry
+                time.sleep(5 * (attempt + 1))
+                continue
+            if e.code == 404:
+                return None
+            raise
+
+
+def arxiv_id(url):
+    m = re.search(r"arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})", url or "")
+    return m and m.group(1)
+
+
+def citations(benchmarks):
+    ids = {b["id"]: arxiv_id(b["links"].get("paper")) for b in benchmarks}
+    wanted = [f"arXiv:{a}" for a in ids.values() if a]
+    rows = get_json("https://api.semanticscholar.org/graph/v1/paper/batch?fields=citationCount",
+                    data=json.dumps({"ids": wanted}).encode(), headers={"Content-Type": "application/json"}) or []
+    counts = {w: (r or {}).get("citationCount") for w, r in zip(wanted, rows)}
+    return {bid: counts.get(f"arXiv:{a}") for bid, a in ids.items() if a}
+
+
+def hugging_face(url):
+    m = re.search(r"huggingface\.co/datasets/([^/?#]+/[^/?#]+)", url or "")
+    if not m:
+        return None, None
+    d = get_json(f"https://huggingface.co/api/datasets/{m.group(1)}") or {}
+    return d.get("downloads"), d.get("likes")
+
+
+def github_stars(url):
+    m = re.search(r"github\.com/([^/?#]+/[^/?#]+)", url or "")
+    if not m:
+        return None
+    token = os.environ.get("GITHUB_TOKEN")
+    d = get_json(f"https://api.github.com/repos/{m.group(1).removesuffix('.git')}",
+                 headers={"Authorization": f"Bearer {token}"} if token else None) or {}
+    return d.get("stargazers_count")
+
+
+def fmt(v):
+    return "null" if v is None else str(v)
+
+
+def main():
+    text = FILE.read_text()
+    benchmarks = yaml.safe_load(text)["benchmarks"]
+    today = datetime.date.today().isoformat()
+    cites = citations(benchmarks)
+    lines = {}
+    for b in benchmarks:
+        downloads, likes = hugging_face(b["links"].get("dataset"))
+        stars = github_stars(b["links"].get("code"))
+        lines[b["id"]] = (f"    popularity: {{citations: {fmt(cites.get(b['id']))}, hf_downloads: {fmt(downloads)}, "
+                          f"hf_likes: {fmt(likes)}, github_stars: {fmt(stars)}, as_of: {today}}}")
+        print(f"{b['id']:32} {lines[b['id']].split('{', 1)[1].rstrip('}')}")
+
+    # Rewrite each benchmark block: drop any old popularity line, insert the new one above `links:`.
+    out, current = [], None
+    for line in text.splitlines(keepends=True):
+        m = re.match(r"  - id: (\S+)", line)
+        if m:
+            current = m.group(1)
+        if line.startswith("    popularity:"):
+            continue
+        if current in lines and re.match(r"    links:", line):
+            out.append(lines.pop(current) + "\n")
+        out.append(line)
+    if lines:
+        sys.exit(f"No links: line found for {sorted(lines)}")
+    FILE.write_text("".join(out))
+
+
+if __name__ == "__main__":
+    main()

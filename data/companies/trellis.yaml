@@ -1,0 +1,125 @@
+id: trellis
+name: Trellis
+website: https://trellis.law
+headquarters:
+  city: Los Angeles
+  country: United States
+what_they_do: 'Legal research and analytics on US state trial courts: searchable dockets and
+  rulings with AI insights on judges, opposing counsel, motions, verdicts and legal issues,
+  across 45 states and 3,000+ courts.'
+what_sets_them_apart: Covers state trial courts, where most US litigation happens but published
+  case law tools are thin, and sells its data through an API as well as its own app.
+what_sets_them_apart_source_ids:
+- trellis-series-b
+- trellis-2021
+classification:
+  primary_category: litigation
+  secondary_categories:
+  - legal_research
+  customer_segments:
+  - law_firms
+  - in_house_legal
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Founded 2018 per TechCrunch (2020), which says data collection began in 2016; one profile says 2017; Alon Shwartz joined as co-founder
+    in 2020. Total funding is the sum of recorded rounds; IQdoc lists ~$31M and databases
+    $21.5-35.6M. In May 2026 its data reportedly became available through Claude (not yet
+    sourced). Spelling Shwartz/Schwartz varies.
+legal_name: Trellis Research, Inc.
+aliases:
+- Trellis Research
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2018
+founded_source_ids:
+- trellis-2020
+founders:
+- Nicole Clark
+- Alon Shwartz
+description: null
+market:
+  jurisdictions:
+  - United States
+  geographic_markets: []
+  practice_areas:
+  - litigation
+  source_ids:
+  - trellis-series-b
+product:
+  product_names:
+  - name: Trellis
+    does: State trial court research and judge analytics
+  - name: Trellis API
+    does: State court data for other products
+  capabilities:
+  - case_law_search
+  - legal_research
+  - litigation_analytics
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - trellis-series-b
+  - trellis-2021
+approach:
+  grounding:
+  - curated_corpus
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: true
+  own_models: null
+  model_partners: []
+  source_ids:
+  - trellis-series-b
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2023-08-31'
+    round_type: series_b
+    amount_usd: 15000000
+    lead_investors:
+    - Top Tier Capital Partners
+    source_ids:
+    - trellis-series-b
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

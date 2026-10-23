@@ -1,0 +1,114 @@
+id: paxton-ai
+name: Paxton AI
+website: https://www.paxton.ai
+headquarters:
+  city: null
+  country: United States
+what_they_do: AI legal assistant for research, drafting and document analysis, sold to law
+  firms and independent lawyers at a published per-seat price.
+what_sets_them_apart: One of only two legal AI companies that publish open benchmark tasks
+  and rubrics. It reports a 94% non-hallucination rate on Stanford's legal hallucination benchmark
+  (self-run, not independently verified).
+what_sets_them_apart_source_ids:
+- iqdoc-state-2026
+- paxton-series-a
+classification:
+  primary_category: legal_research
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+  - smb
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Oregon-based; HQ city not sourced. IQdoc lists a published price of $499 per seat
+    per month. The 94% figure is Paxton's own run of the Stanford benchmark.
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2023
+founders:
+- Tanguy Chau
+description: null
+market:
+  jurisdictions:
+  - United States
+  geographic_markets: []
+  practice_areas:
+  - general
+  source_ids:
+  - paxton-series-a
+product:
+  product_names:
+  - Paxton
+  capabilities:
+  - legal_research
+  - drafting
+  - document_review
+  integrations: []
+  deployment: null
+  pricing_model: per_user
+  public_pricing_url: null
+  source_ids:
+  - paxton-series-a
+  - iqdoc-state-2026
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 28000000
+  total_funding_as_of: 2025-01
+  total_funding_basis: company_reported
+  total_funding_source_ids:
+  - paxton-series-a
+  latest_round:
+    date: 2025-01
+    round_type: series_a
+    amount_usd: 22000000
+    lead_investors:
+    - Unusual Ventures
+    source_ids:
+    - paxton-series-a
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

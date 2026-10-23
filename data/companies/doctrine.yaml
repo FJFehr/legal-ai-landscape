@@ -1,0 +1,122 @@
+id: doctrine
+name: Doctrine
+legal_name: null
+aliases: []
+website: https://www.doctrine.fr
+status: acquired
+parent_company: RELX (LexisNexis)
+ai_native: false
+founded_year: 2016
+headquarters:
+  city: Paris
+  country: France
+founders: []
+
+what_they_do: >-
+  A legal research and intelligence platform for French law. It aggregates case
+  law, legislation and commentary into one search engine, and adds an AI
+  assistant that answers legal questions with cited sources.
+what_sets_them_apart: >-
+  Focused on French law: one search engine over French case law, legislation
+  and commentary, now backed by LexisNexis.
+what_sets_them_apart_source_ids: [doctrine-relx-agreement]
+description: >-
+  One of the largest legal-information platforms in France. RELX agreed to buy
+  Doctrine in April 2026 and completed the deal on 3 September 2026. Doctrine
+  now sits within LexisNexis CEMEA.
+
+classification:
+  primary_category: legal_research
+  secondary_categories:
+    - general_legal_ai
+  customer_segments:
+    - law_firms
+    - in_house_legal
+
+market:
+  jurisdictions: [France]
+  geographic_markets: [France]
+  practice_areas: [general]
+  source_ids: [doctrine-relx-agreement]
+
+product:
+  product_names: []
+  capabilities:
+    - legal_research
+    - case_law_search
+    - question_answering
+  integrations: []
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [doctrine-relx-agreement]
+
+approach:
+  grounding: [curated_corpus, retrieval_citations]
+  verification: []
+  reasoning_trace: cited_answer
+  owns_legal_content: true
+  own_models: null
+  model_partners: []
+  source_ids: [doctrine-relx-agreement]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2026-09-03
+    round_type: acquisition
+    amount_usd: null
+    lead_investors: [RELX]
+    source_ids: [doctrine-relx-completion]
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-22
+  next_review_due: null
+  notes: >-
+    Founders not yet verified. Total funding unknown because the 2023 Summit
+    Partners / Peugeot Invest majority investment was undisclosed. Acquisition
+    price undisclosed; third-party valuation estimates ($44-66M) are unofficial
+    and left out.
+
+sources: []

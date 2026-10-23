@@ -1,0 +1,147 @@
+id: icertis
+name: Icertis
+legal_name: Icertis, Inc.
+aliases: []
+website: https://www.icertis.com
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2009
+headquarters:
+  city: Bellevue
+  country: United States
+founders:
+  - Samir Bodas
+  - Monish Darda
+
+what_they_do: >-
+  Enterprise contract management software for large companies' legal,
+  procurement, sales and finance teams. It stores and manages contracts with
+  customers, suppliers and partners, and its Vera AI layer drafts, redlines
+  and reviews agreements and tracks whether contract commitments are met.
+what_sets_them_apart: >-
+  Aimed at very large enterprises: more than a third of the Fortune 100 use
+  it. It focuses on what happens after signature, tracking whether
+  obligations and supplier commitments are actually fulfilled.
+what_sets_them_apart_source_ids: [icertis-dioptra-2025, icertis-vera-2026]
+description: >-
+  Founded in Pune and Bellevue. SoftBank Vision Fund 2 and SAP hold minority
+  stakes. In November 2025 it acquired Dioptra, a legal AI contract-review
+  startup. In February 2026 Bloomberg reported that it was exploring a sale at
+  up to $5B, with Goldman Sachs advising; no deal has been reported since. In
+  July 2026 CEO Anand Subbaraman stepped down, and CFO Rajat Bahri and board
+  chair Jim Moffatt became interim co-CEOs.
+
+classification:
+  primary_category: contract_ai
+  secondary_categories: []
+  customer_segments:
+    - in_house_legal
+    - government
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [commercial]
+  source_ids: [icertis-dioptra-2025]
+
+product:
+  product_names:
+    - name: Icertis Contract Intelligence
+      does: Enterprise contract management platform
+    - name: Vera
+      does: AI layer behind its copilot and agents
+    - name: Vera Copilot
+      does: Answers natural-language questions about contracts
+    - name: Vera Engage
+      does: AI-assisted drafting and redlining against playbooks
+    - Vera Analytics
+    - Vera Obligations
+  capabilities:
+    - contract_review
+    - drafting
+    - workflow_automation
+    - question_answering
+  integrations: [SAP, Microsoft, Salesforce]
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [icertis-vera-2026, icertis-dioptra-2025]
+
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: [icertis-vera-2026]
+
+metrics:
+  employees:
+    count: null
+    min: 2000
+    max: null
+    as_of: 2022-10-31
+    basis: independently_reported
+    source_ids: [icertis-techcrunch-debt-2022]
+  revenue:
+    amount_usd: 300000000
+    metric: arr
+    period_end: 2024
+    basis: company_reported
+    source_ids: [icertis-geekwire-2025]
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: 520000000
+  total_funding_as_of: 2022-10-31
+  total_funding_basis: independently_reported
+  total_funding_source_ids: [icertis-techcrunch-debt-2022]
+  latest_round:
+    date: 2025-03
+    round_type: other
+    amount_usd: 50000000
+    lead_investors: [B Capital]
+    source_ids: [icertis-geekwire-2025]
+  latest_valuation:
+    amount_usd: 2800000000
+    date: 2021-03-11
+    valuation_type: post_money
+    basis: company_reported
+    source_ids: [icertis-series-f-2021]
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: [ironclad]
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    The latest priced primary round is the March 2021 Series F at "over $2.8B".
+    SoftBank Vision Fund 2 later bought shares from Eight Roads at about $5B;
+    that was a secondary sale, dated 2021 or 2022 depending on the source,
+    so it is recorded as an "other" row, not as the company valuation. The
+    February 2026 "up to $5B" figure is a sale-talk price, not a valuation.
+    Total funding ($520M) is TechCrunch's figure including the 2022 $150M debt
+    package; it excludes the 2025 $50M, which was used to pay down debt.
+    Rounds before 2018 are not yet recorded. ARR is a lower bound ("more than
+    $300M" for 2024); Sacra reports the company "approaching $350M" in August
+    2025. Headcount ("more than 2,000") dates from October 2022. Vera is
+    described as grounded in a "context layer" of contract data, but the
+    grounding method and model providers are not documented.
+
+sources: []

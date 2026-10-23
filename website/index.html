@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Legal AI Landscape</title>
+  <meta name="description" content="An open, collaborative directory of Legal AI companies: what they do, where they are, and how they are funded.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E2%9A%96%EF%B8%8F%3C/text%3E%3C/svg%3E">
+  <script>
+    // Set the theme before first paint: saved choice, else the system setting.
+    (function () {
+      let t = null;
+      try { t = localStorage.getItem("theme"); } catch {}
+      if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/4.1.0/js-yaml.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+  <script src="checks.js"></script>
+  <script src="filters.js"></script>
+  <script src="analysis.js"></script>
+  <style>
+    /* ===================== DESIGN TOKENS =====================
+       Ported from the "mysterious_primary" palette of ../on-the-fly
+       (template/js/palettes.js): khaki-tinted parchment neutrals, teal
+       (--brand, the palette's primary) and gold (--warn, its accent).
+       Light-mode muted/brand/warn and both soft fills are nudged in
+       lightness (same hues) so all text keeps at least 5:1 contrast on bg,
+       surface and the hover fills; dark mode is the palette verbatim. */
+    :root {
+      --maxw: 1100px;
+      --font-serif: "Playfair Display", Georgia, serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    html[data-theme="light"] {
+      --bg: #f0ece3;        /* Khaki parchment page */
+      --surface: #f8f5ef;   /* Lighter parchment: table, cards, inputs */
+      --text: #2a2521;      /* Brown-black */
+      --muted: #665f52;
+      --border: #dacfba;
+      --brand: #236a61;     /* Teal: links, active states, key lines */
+      --brand-soft: #d7e9e7;/* Pale teal: hover and active fills */
+      --warn: #735c16;      /* Gold: "est.", status badges, data checks */
+      --warn-soft: #f3eace;
+      color-scheme: light;
+    }
+    html[data-theme="dark"] {
+      --bg: #1e1a16;        /* Wet earth */
+      --surface: #28231e;
+      --text: #ede6d8;
+      --muted: #a79c8a;
+      --border: #3a332b;
+      --brand: #8dc1ba;     /* Light teal */
+      --brand-soft: #1c2d2a;
+      --warn: #e1cc88;      /* Pale gold */
+      --warn-soft: #332c1a;
+      color-scheme: dark;
+    }
+
+    /* ===================== BASE ===================== */
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 16px/1.6 var(--font-sans);
+      -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+    }
+    a { color: var(--brand); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 16px; }
+    input, select, button { font: inherit; color: inherit; }
+
+    /* ===================== HEADER & NAV ===================== */
+    .header {
+      position: sticky; top: 0; z-index: 10;
+      background: var(--bg); border-bottom: 1px solid var(--border);
+      margin-top: 40px;
+    }
+    .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 8px; padding-bottom: 8px; }
+    .name { font-family: var(--font-serif); font-size: 28px; font-weight: 700; letter-spacing: -0.02em; color: var(--text); white-space: nowrap; }
+    .name:hover { text-decoration: none; }
+    .theme-toggle {
+      background: none; border: 0; border-radius: 4px; cursor: pointer; font-size: 18px;
+      min-width: 44px; min-height: 44px; display: flex; align-items: center; justify-content: center;
+    }
+    .theme-toggle:hover { background: var(--brand-soft); }
+
+    /* ===================== SECTION HEADER ===================== */
+    main.wrap { padding-top: 32px; padding-bottom: 48px; }
+
+    /* ===================== FILTERS ===================== */
+    .controls { display: grid; gap: 12px; margin-bottom: 12px; }
+    input[type="search"], select, input[type="number"] {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 7px 10px;
+    }
+    input:focus-visible, select:focus-visible, button:focus-visible { outline: 2px solid var(--brand); outline-offset: 1px; }
+    input[type="search"] { width: 100%; font-size: 16px; }
+    input[type="number"] { width: 6.5em; }
+    .row { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: end; }
+    .row label { display: grid; gap: 4px; font-size: 13px; color: var(--muted); }
+    .range { display: flex; gap: 6px; align-items: center; }
+    button.link { background: none; border: 0; color: var(--brand); cursor: pointer; padding: 7px 0; font-size: 14px; }
+    button.link:hover { text-decoration: underline; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chips + .chips { margin-top: 8px; }
+    .chip, .pill {
+      display: inline-block; padding: 4px 12px; font-size: 13px; font-weight: 500;
+      color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 4px;
+      cursor: pointer; transition: all .2s ease;
+    }
+    .chip:hover, .pill:hover { background: var(--brand-soft); border-color: var(--text); text-decoration: none; transform: translateY(-1px); }
+    .chip[aria-pressed="true"] { background: var(--brand-soft); border-color: var(--brand); color: var(--brand); }
+    .shown { min-height: 1.5em; margin: 0 0 6px; font-size: 13px; color: var(--muted); }
+    .shown button.link { padding: 0; font-size: 13px; }
+    .facets { display: grid; gap: 8px; }
+    .facet { display: grid; grid-template-columns: 9em minmax(0, 1fr); gap: 8px; align-items: baseline; }
+    .facet .ft { font-size: 13px; color: var(--muted); }
+    .facet.subfacet .chips { padding-left: 12px; border-left: 2px solid var(--brand); }
+    .chip .n { margin-left: 6px; font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+    .chip.unknown { font-style: italic; color: var(--muted); }
+    .chip.zero:not([aria-pressed="true"]) { opacity: .55; }
+    details.more > summary { cursor: pointer; color: var(--brand); font-size: 14px; margin-bottom: 8px; }
+    @media (max-width: 600px) { .facet { grid-template-columns: 1fr; gap: 4px; } }
+
+    /* ===================== TABLE ===================== */
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); }
+    table.main-table { width: 100%; border-collapse: collapse; min-width: 960px; }
+    .main-table > * > tr > th, .main-table > * > tr > td { padding: 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); }
+    .main-table > * > tr:last-child > td { border-bottom: 0; }
+    .main-table th { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); vertical-align: bottom !important; }
+    th[data-sort] { cursor: pointer; user-select: none; }
+    th[data-sort]:hover { color: var(--text); }
+    th[aria-sort="ascending"], th[aria-sort="descending"] { color: var(--brand); }
+    th[aria-sort="ascending"]::after { content: " ▲"; }
+    th[aria-sort="descending"]::after { content: " ▼"; }
+    .num { text-align: right !important; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    th.num { white-space: normal; }
+    td.what { min-width: 280px; max-width: 420px; font-size: 15px; }
+    td.co { min-width: 130px; }
+    td.co a { font-weight: 600; color: var(--text); }
+    td.co a:hover { color: var(--brand); text-decoration: none; }
+    td.catcell { min-width: 100px; font-size: 13px; color: var(--muted); }
+    .sub { font-size: 13px; color: var(--muted); }
+    .main-table td.num .sub, .main-table td:last-child .sub { white-space: nowrap; }
+    .na { color: var(--muted); }
+    .badge {
+      display: inline-block; margin-left: 4px; padding: 0 7px; border-radius: 4px;
+      font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em;
+      background: var(--warn-soft); color: var(--warn);
+    }
+    abbr.est { font-size: 11px; color: var(--warn); text-decoration: none; cursor: help; }
+    tr.main { cursor: pointer; transition: background-color .2s ease; scroll-margin-top: 140px; }
+    tr.main:hover, tr.main.open { background: var(--brand-soft); }
+    tr.main:focus-visible { outline: 2px solid var(--brand); outline-offset: -2px; }
+    tr.main.open > td { border-bottom-color: transparent !important; }
+    .empty { text-align: center; color: var(--muted); padding: 32px !important; }
+
+    /* ===================== DETAIL CARD =====================
+       Main column (what sets them apart, products, how it works) beside an
+       "at a glance" sidebar; funding, analyst view and sources as bands below. */
+    tr.detail > td { padding: 0 12px 16px !important; background: var(--brand-soft); }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px 24px; }
+    .card h3 { margin: 20px 0 8px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .card h3:first-child { margin-top: 0; }
+    .card h3 .sub { text-transform: none; letter-spacing: 0; font-weight: 400; font-style: italic; }
+    .card-grid { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 32px; }
+    .card p.lead { margin: 0; font-size: 18px; line-height: 1.5; max-width: 62ch; }
+    .card p.lead.na { font-size: 15px; font-style: italic; color: var(--muted); }
+    .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+    .product { border: 1px solid var(--border); border-left: 3px solid var(--brand); border-radius: 4px; padding: 8px 12px; background: var(--bg); }
+    .product strong { display: block; font-size: 15px; }
+    .product span { display: block; font-size: 13px; color: var(--muted); line-height: 1.45; margin-top: 2px; }
+    ul.how { margin: 0; padding-left: 18px; font-size: 15px; }
+    ul.how li { margin: 2px 0; }
+    p.caps { margin: 12px 0 0; font-size: 13px; color: var(--muted); }
+    p.caps span { font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; font-size: 11px; margin-right: 6px; }
+    .card p.desc { margin: 0; font-size: 14px; color: var(--muted); max-width: 70ch; }
+    .glance { border-left: 1px solid var(--border); padding-left: 24px; }
+    .glance dl { margin: 0; }
+    .fact { margin: 0 0 10px; }
+    .fact dt { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .fact dd { margin: 0; font-size: 14px; }
+    dl.inline { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 4px 24px; margin: 0; }
+    .band { border-top: 1px solid var(--border); margin-top: 20px; padding-top: 4px; }
+    .band > p { margin: 0; font-size: 14px; }
+    details.rounds-toggle { margin-top: 6px; font-size: 14px; }
+    details.rounds-toggle summary { cursor: pointer; color: var(--brand); }
+    table.rounds { border-collapse: collapse; font-size: 14px; margin-top: 8px; }
+    table.rounds th, table.rounds td { padding: 4px 16px 4px 0; text-align: left; border-bottom: 1px solid var(--border); }
+    table.rounds th { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .sources { margin: 0; padding-left: 18px; font-size: 13px; columns: 2; column-gap: 32px; }
+    .sources li { break-inside: avoid; margin-bottom: 4px; }
+    .card-foot { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; margin-top: 16px; }
+    .research { font-size: 12px; color: var(--muted); max-width: 70ch; }
+    .pills { display: flex; gap: 8px; flex-shrink: 0; }
+
+    /* ===================== TABS & ANALYSIS (website/analysis.js) ===================== */
+    .tabs { display: flex; gap: 6px; }
+    .tabs a { color: var(--muted); font-size: 15px; padding: 4px 10px; border-radius: 4px; transition: color .2s, background-color .2s; }
+    .tabs a:hover { color: var(--text); background: var(--brand-soft); text-decoration: none; }
+    .tabs a[aria-current="page"] { color: var(--brand); background: var(--brand-soft); font-weight: 600; }
+    .an-loading { color: var(--muted); }
+    .an-section { border-top: 1px solid var(--border); margin-top: 28px; padding-top: 8px; }
+    .an-section h2 { font-family: var(--font-serif); font-size: 22px; margin: 12px 0 4px; }
+    .an-section h3 { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 22px 0 8px; }
+    .an-section h4 { font-size: 14px; margin: 8px 0 6px; }
+    .an-sub { margin: 0 0 12px; font-size: 14px; color: var(--muted); }
+    .me { fill: var(--text); stroke: var(--surface); stroke-width: 1.5; }
+    .an-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 40px; }
+    .bars { display: grid; gap: 6px; }
+    .bar-row { display: grid; grid-template-columns: minmax(0, 170px) minmax(40px, 1fr) auto; align-items: center; gap: 10px; font-size: 13px; }
+    .bar-label { color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .bar-track { height: 12px; }
+    .bar { display: block; height: 100%; border-radius: 0 4px 4px 0; background: color-mix(in srgb, var(--brand) 45%, var(--surface)); }
+    .bar-row.hi .bar { background: var(--brand); }
+    .bar-row.hi .bar-label { font-weight: 600; }
+    .bar-val { color: var(--muted); font-variant-numeric: tabular-nums; }
+    /* Full-width bar charts with long category names: labels wrap rather than being cut off. */
+    .bars.wide { gap: 8px; }
+    .bars.wide .bar-row { grid-template-columns: minmax(0, 300px) minmax(80px, 1fr) minmax(0, 15em); font-size: 14px; }
+    .bars.wide .bar-label { white-space: normal; overflow: visible; line-height: 1.3; }
+    .bars.wide .bar-track { height: 16px; }
+    .an-list { margin: 0; padding-left: 18px; font-size: 14px; }
+    table.an-rank { border-collapse: collapse; width: 100%; font-size: 14px; }
+    table.an-rank th, table.an-rank td { padding: 6px 10px 6px 0; border-bottom: 1px solid var(--border); text-align: left; }
+    table.an-rank th { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .mini { display: inline-block; width: 70px; height: 8px; background: var(--border); border-radius: 4px; vertical-align: middle; overflow: hidden; }
+    .mini span { display: block; height: 100%; background: var(--brand); border-radius: 4px; }
+    /* Written analysis: a centred reading column, larger than the data views. */
+    .an-doc { font-size: 17px; line-height: 1.75; max-width: 76ch; margin-left: auto; margin-right: auto; }
+    /* Air between points so each claim and its citation reads as its own unit. */
+    .an-doc p { margin: 0 0 18px; }
+    .an-doc li { margin-bottom: 14px; }
+    .an-doc li:last-child { margin-bottom: 0; }
+    .an-doc ul, .an-doc ol { margin: 0 0 22px; padding-left: 24px; }
+    .an-doc h1 { font-family: var(--font-serif); font-size: 32px; line-height: 1.25; margin: 18px 0 10px; }
+    .an-doc h2 { font-size: 23px; margin-top: 32px; }
+    .an-doc h3 { text-transform: none; letter-spacing: 0; font-size: 19px; color: var(--text); }
+    .an-doc table { border-collapse: collapse; font-size: 16px; margin: 10px 0 18px; }
+    .an-doc th, .an-doc td { border-bottom: 1px solid var(--border); padding: 6px 14px 6px 0; text-align: left; vertical-align: top; }
+    .an-doc code { font-size: 14px; background: var(--brand-soft); padding: 1px 5px; border-radius: 3px; }
+
+    /* IQdoc tab: page header, segment pie, citations, benchmark table. */
+    .mk-head { font-size: 17px; max-width: 76ch; margin: 0 auto; }   /* same column as .an-doc */
+    .mk-head h1 { font-family: var(--font-serif); font-size: 34px; line-height: 1.2; margin: 0 0 6px; }
+    .mk-pie { display: grid; grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); gap: 24px 40px; align-items: start; }
+    .mk-pie figure { margin: 0; }
+    .mk-pie figcaption { font-size: 12px; color: var(--muted); text-align: center; margin-top: 6px; }
+    svg.pie { width: 100%; height: auto; display: block; overflow: visible; }
+    svg.pie path { stroke: var(--surface); stroke-width: 2; }
+    svg.pie .pt:hover path { stroke: var(--text); }
+    .pie-n { font-size: 12px; font-weight: 600; fill: var(--text); pointer-events: none; }
+    .pie-n.on-dark { fill: var(--surface); }
+    .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+    .mk-table td { vertical-align: top; }
+    .mk-legend summary { cursor: pointer; }
+    .mk-legend details .sub { display: block; margin: 4px 0 2px; font-size: 13px; }
+    .mk-callouts { margin-top: 14px; }
+    .mk-callouts li { margin: 10px 0; line-height: 1.6; }
+    .mk-cite { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
+    a.cite { font-size: 13px; color: var(--brand); font-style: italic; }
+    .mk-scroll { overflow-x: auto; }
+    .kind { font-size: 12px; font-weight: 600; padding: 1px 7px; border-radius: 4px; white-space: nowrap; background: var(--brand-soft); color: var(--text); }
+    .kind-vendor { background: var(--warn-soft); color: var(--warn); }
+    /* Benchmarks tab: catalogue table with link pills and caveat notes. */
+    .bm-table td { padding-top: 10px; padding-bottom: 10px; }
+    .bm-table td:nth-child(1) { min-width: 150px; }
+    .bm-table td:nth-child(3) { min-width: 220px; max-width: 300px; }
+    .bm-table td:nth-child(4) { min-width: 240px; max-width: 360px; }
+    .bm-links { min-width: 140px; }
+    .bm-links .pill { display: inline-block; margin: 0 6px 6px 0; padding: 2px 9px; font-size: 12px; }
+    .bm-note { margin-top: 6px; font-size: 12.5px; color: var(--warn); }
+    .bm-first { border-top: 0; margin-top: 0; }
+    .bm-filters { display: grid; gap: 8px; margin: 4px 0 6px; }
+    .bm-sort-label { align-self: center; margin-right: 2px; }
+    .bm-cover { font-style: italic; }
+    .bm-pop { min-width: 110px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .bm-table tr[hidden] { display: none; }
+    .bm-jump { padding: 0; font-size: inherit; text-align: left; }
+    .bm-users { font-size: 13px; min-width: 220px; }
+    .bm-methods td:nth-child(2), .bm-methods td:nth-child(4) { min-width: 240px; max-width: 380px; }
+    .bm-key td { background: var(--brand-soft); }
+    .bm-tag { display: inline-block; margin: 0 4px 4px 0; padding: 1px 7px; font-size: 12px; border-radius: 4px; background: var(--brand-soft); white-space: nowrap; }
+    .bm-yes { font-weight: 600; color: var(--brand); }
+    .bm-scoring td:last-child { min-width: 260px; max-width: 420px; }
+    tr.bm-flash > td { background: var(--warn-soft); transition: background-color .4s; }
+
+    /* Phone width: header wraps with the tabs on their own row; two-column layouts stack. */
+    @media (max-width: 720px) {
+      .an-grid, .mk-pie { grid-template-columns: minmax(0, 1fr); }
+      .mk-pie figure { max-width: 300px; margin: 0 auto; }
+    }
+    @media (max-width: 600px) {
+      .header .wrap { flex-wrap: wrap; row-gap: 4px; }
+      .name { font-size: 22px; }
+      .tabs { order: 3; width: 100%; overflow-x: auto; }
+      .tabs a { white-space: nowrap; }
+    }
+
+    /* ===================== MESSAGES ===================== */
+    .error { color: var(--warn); }
+    details.checks { margin-top: 16px; font-size: 13px; color: var(--warn); }
+    details.checks ul { margin: 6px 0; }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap">
+      <a href="#top" class="name">Legal AI Landscape</a>
+      <nav class="tabs" aria-label="Views">
+        <a href="?view=companies" data-view="companies" aria-current="page">Companies</a>
+        <a href="?view=analysis" data-view="analysis" hidden>Analysis</a>
+        <a href="?view=iqdoc" data-view="iqdoc">IQdoc</a>
+        <a href="?view=benchmarks" data-view="benchmarks">Benchmarks</a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+  <div id="top"></div>
+
+  <main class="wrap" id="view-companies">
+    <section class="controls" aria-label="Filters">
+      <input id="q" type="search" placeholder="Search name, what they do, products, location…" autocomplete="off">
+      <div class="row">
+        <label>Country <select id="country"><option value="">All</option></select></label>
+        <label>Status
+          <select id="status">
+            <option value="">All</option>
+            <option value="active">Active</option>
+            <option value="acquired">Acquired</option>
+            <option value="closed">Closed</option>
+          </select>
+        </label>
+        <label>Founded year
+          <span class="range"><input id="from" type="number" placeholder="from" inputmode="numeric"> – <input id="to" type="number" placeholder="to" inputmode="numeric"></span>
+        </label>
+        <button id="reset" type="button" class="link">Reset</button>
+      </div>
+      <div id="facets-main" class="facets"></div>
+      <details id="more" class="more">
+        <summary>More filters: practice area, customers, approach</summary>
+        <div id="facets-more" class="facets"></div>
+      </details>
+    </section>
+
+    <p id="shown" class="shown" aria-live="polite"></p>
+
+    <div class="table-wrap">
+      <table class="main-table">
+        <thead>
+          <tr>
+            <th data-sort="name">Company</th>
+            <th>What they do</th>
+            <th data-sort="category">Category</th>
+            <th data-sort="founded" class="num">Founded</th>
+            <th data-sort="employees" class="num">Employees</th>
+            <th data-sort="valuation" class="num" title="The most recent reported valuation and its date; not a live price">Last reported valuation</th>
+            <th data-sort="funding" class="num">Total funding</th>
+            <th data-sort="round">Latest round</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p id="error" class="error" hidden></p>
+    <details id="checks" class="checks" hidden><summary></summary><ul></ul></details>
+  </main>
+  <main class="wrap analysis" id="view-analysis" hidden></main>
+  <main class="wrap analysis" id="view-iqdoc" hidden></main>
+  <main class="wrap analysis" id="view-benchmarks" hidden></main>
+
+
+  <script>
+  const REPO = "FJFehr/legal-ai-landscape";
+  // Locally the page is served from /website/ next to /data/; on GitHub Pages both sit at the site root.
+  const DATA = location.pathname.includes("/website/") ? "../data/" : "data/";
+
+  // ---------- Data loading (reuse this for future chart pages) ----------
+
+  async function fetchText(path) {
+    const res = await fetch(DATA + path, { cache: "no-cache" });
+    if (!res.ok) throw new Error(`Could not load data/${path} (${res.status})`);
+    return res.text();
+  }
+
+  // GitHub Pages can't list folders, so the deploy workflow writes companies/index.json.
+  // Locally, fall back to the directory listing from `python3 -m http.server`.
+  async function listCompanyFiles() {
+    try { return JSON.parse(await fetchText("companies/index.json")); } catch {}
+    const html = await fetchText("companies/");
+    return [...html.matchAll(/href="([^"/]+\.ya?ml)"/g)].map((m) => decodeURIComponent(m[1]));
+  }
+
+  async function loadLandscape() {
+    const issues = [];
+    const parse = (text, file) => {
+      try { return jsyaml.load(text, { schema: jsyaml.JSON_SCHEMA }); }
+      catch (e) { issues.push({ file, message: `YAML error: ${e.reason || e.message}` }); return null; }
+    };
+
+    const files = await listCompanyFiles();
+    const [docs, sourcesText, roundsText, vocabText] = await Promise.all([
+      Promise.all(files.map(async (f) => [f, parse(await fetchText("companies/" + f), `data/companies/${f}`)])),
+      fetchText("sources.yaml"),
+      fetchText("funding_rounds.csv"),
+      fetchText("vocabulary.yaml"),
+    ]);
+
+    const sources = parse(sourcesText, "data/sources.yaml") || {};
+    const vocabulary = parse(vocabText, "data/vocabulary.yaml") || {};
+    const csv = Papa.parse(roundsText.trim(), { header: true, skipEmptyLines: true });
+    for (const e of csv.errors) issues.push({ file: "data/funding_rounds.csv", message: `row ${e.row + 2}: ${e.message}` });
+    const rounds = csv.data.map(normaliseRound);
+
+    // Same rules as CI (website/checks.js).
+    issues.push(...checkLandscape({ companies: docs, rounds, sources, vocabulary }));
+
+    const companies = [];
+    for (const [file, c] of docs) {
+      if (!c || !c.name) continue;
+      for (const s of c.sources || []) if (s && s.id) sources[s.id] = s; // inline sources also allowed
+      c.file = `data/companies/${file}`;
+      c.rounds = rounds.filter((r) => r.company_id === c.id).sort((a, b) => a.date.localeCompare(b.date));
+      companies.push(c);
+    }
+    return { companies, rounds, sources, vocabulary, issues };
+  }
+
+  // Every source id referenced anywhere in a company record or its funding rounds.
+  function collectSourceIds(c) {
+    const out = new Set();
+    const walk = (o) => {
+      if (Array.isArray(o)) return o.forEach(walk);
+      if (o && typeof o === "object") for (const [k, v] of Object.entries(o)) {
+        if (k === "rounds" || k === "sources") continue;
+        if (/source_ids$/.test(k) && Array.isArray(v)) v.forEach((s) => out.add(s));
+        else walk(v);
+      }
+    };
+    walk(c);
+    for (const r of c.rounds || []) r.source_ids.forEach((s) => out.add(s));
+    return [...out];
+  }
+
+  // ---------- Formatting ----------
+
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch]);
+  // "general_legal_ai" -> "General legal AI", "series_a" -> "Series A"
+  const label = (s) => s ? String(s).replace(/^in_house/, "in-house").replace(/_/g, " ").replace(/^./, (ch) => ch.toUpperCase())
+    .replace(/\b(ai|ip|smb|arr|clm)\b/gi, (w) => w.toUpperCase()).replace(/^(Series|Pre) ([a-z])\b/i, (_, a, b) => `${a} ${b.toUpperCase()}`) : "";
+  function usd(n) {
+    if (n == null) return "";
+    if (n >= 1e9) return `$${+(n / 1e9).toFixed(n >= 1e10 ? 1 : 2)}B`;
+    if (n >= 1e6) return `$${+(n / 1e6).toFixed(1)}M`;
+    if (n >= 1e3) return `$${+(n / 1e3).toFixed(0)}K`;
+    return `$${n}`;
+  }
+  function employees(e) {
+    if (!e) return null;
+    if (e.count != null) return e.count.toLocaleString();
+    if (e.min != null && e.max != null) return `${e.min.toLocaleString()}–${e.max.toLocaleString()}`;
+    if (e.min != null) return `${e.min.toLocaleString()}+`;
+    return null;
+  }
+
+  // Headline figures: the company file wins; otherwise derive from funding_rounds.csv.
+  function figures(c) {
+    const cap = c.capital || {};
+    const rounds = c.rounds;
+    const lastVal = [...rounds].reverse().find((r) => r.valuation_usd != null);
+    // Only sum rounds when every investment round has a disclosed amount; otherwise the total is unknown.
+    const invest = rounds.filter((r) => r.round_type !== "acquisition");
+    const sum = invest.every((r) => r.amount_usd != null) ? invest.reduce((t, r) => t + r.amount_usd, 0) : 0;
+    const last = rounds[rounds.length - 1];
+    const lr = cap.latest_round && cap.latest_round.date ? cap.latest_round : last && { date: last.date, round_type: last.round_type, amount_usd: last.amount_usd };
+    const emp = c.metrics && c.metrics.employees;
+    const v = cap.latest_valuation;
+    return {
+      valuation: v && v.amount_usd != null
+        ? { amount: v.amount_usd, date: v.date, basis: v.basis, note: label(v.valuation_type) }
+        : lastVal ? { amount: lastVal.valuation_usd, date: lastVal.date, note: "From funding_rounds.csv" } : null,
+      funding: cap.total_funding_usd != null
+        ? { amount: cap.total_funding_usd, date: cap.total_funding_as_of, basis: cap.total_funding_basis }
+        // Earlier rounds may be missing from the CSV, so a sum is only a lower bound.
+        : sum ? { amount: sum, date: last.date, floor: true, note: "Sum of recorded rounds; earlier rounds may be missing, so the total is at least this" } : null,
+      round: lr || null,
+      employees: employees(emp) && { text: employees(emp), date: emp.as_of, basis: emp.basis },
+      employeesSort: emp ? (emp.count ?? emp.min ?? null) : null,
+    };
+  }
+
+  // A number with its date underneath, flagged "est." when it isn't company- or independently reported.
+  const ESTIMATED = new Set(["third_party_estimate", "estimate"]);
+  function metricCell(m, text) {
+    if (!m) return `<span class="na">—</span>`;
+    const basis = m.basis && data.vocabulary.basis?.[m.basis];
+    const title = [m.date && `as of ${m.date}`, m.note, basis].filter(Boolean).join(" · ");
+    const est = ESTIMATED.has(m.basis) ? ` <abbr class="est" title="${esc(basis)}">est.</abbr>` : "";
+    return `<span title="${esc(title)}">${text}</span>${est}${m.date ? `<div class="sub">${esc(m.date)}</div>` : ""}`;
+  }
+
+  // ---------- Table UI ----------
+
+  let data;
+  const $ = (id) => document.getElementById(id);
+  // Facets come from website/filters.js; these keys are also the URL hash parameters.
+  const FACET_KEYS = ["era", "native", "cat", "type", "cap", "area", "seg", "ground", "verif", "trace"];
+  const MORE = new Set(["area", "seg", "ground", "verif", "trace"]); // behind "More filters"
+  const TIPS = { cat: "categories", ground: "grounding", verif: "verification", trace: "reasoning_trace" };
+  const blank = () => ({ q: "", country: "", status: "", from: "", to: "", sort: "name", dir: 1, ...Object.fromEntries(FACET_KEYS.map((k) => [k, []])) });
+  const state = blank();
+  const open = new Set();
+  let scrollToOpen = null; // row to scroll to after a #open= link
+  let facets = [], present = {};
+
+  const sortValue = {
+    name: (c) => c.name.toLowerCase(),
+    category: (c) => c.classification?.primary_category,
+    founded: (c) => c.founded_year,
+    employees: (c) => c.fig.employeesSort,
+    valuation: (c) => c.fig.valuation?.amount,
+    funding: (c) => c.fig.funding?.amount,
+    round: (c) => c.fig.round?.date,
+  };
+
+  function readHash() {
+    const p = new URLSearchParams(location.hash.slice(1));
+    Object.assign(state, blank(), {
+      q: p.get("q") ?? "",
+      country: p.get("country") ?? "", status: p.get("status") ?? "", from: p.get("from") ?? "", to: p.get("to") ?? "",
+      sort: sortValue[p.get("sort")] ? p.get("sort") : "name", dir: p.get("dir") === "desc" ? -1 : 1,
+      ...Object.fromEntries(FACET_KEYS.filter((k) => p.get(k)).map((k) => [k, p.get(k).split("|")])),
+    });
+    // #open=<id> expands that company's row (used by links from the Analysis tab).
+    open.clear();
+    for (const id of (p.get("open") || "").split("|").filter(Boolean)) open.add(id);
+    scrollToOpen = p.get("open") ? [...open][0] : null;
+  }
+  function writeHash() {
+    const p = new URLSearchParams();
+    if (state.q) p.set("q", state.q);
+    for (const k of FACET_KEYS) if (state[k].length) p.set(k, state[k].join("|"));
+    for (const k of ["country", "status", "from", "to"]) if (state[k]) p.set(k, state[k]);
+    if (state.sort !== "name") p.set("sort", state.sort);
+    if (state.dir === -1) p.set("dir", "desc");
+    if (open.size) p.set("open", [...open].join("|"));
+    history.replaceState(null, "", p.toString() ? `#${p}` : location.pathname);
+  }
+
+  // Search, dropdowns and the year range; the chip facets are applied on top (filters.js).
+  function basic(c) {
+    if (state.q) {
+      const hay = [c.name, ...(c.aliases || []), c.what_they_do, c.description, c.headquarters?.city, c.headquarters?.country,
+        ...(c.product?.product_names || []).flatMap((p) => (typeof p === "string" ? [p] : [p.name, p.does])), c.what_sets_them_apart, ...(c.product?.capabilities || [])].join(" ").toLowerCase().replace(/_/g, " ");
+      if (!state.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))) return false;
+    }
+    if (state.country && c.headquarters?.country !== state.country) return false;
+    if (state.status && (c.status || "active") !== state.status) return false;
+    if (state.from && !(c.founded_year >= +state.from)) return false;
+    if (state.to && !(c.founded_year <= +state.to)) return false;
+    return true;
+  }
+  const matches = (c) => basic(c) && matchesFacets(c, state, facets);
+
+  // ---------- Filter chips ----------
+
+  const optionLabel = (f, value) => value === UNKNOWN ? "Unknown" : f.options.find((o) => o.value === value)?.label || label(value);
+
+  // One facet row. Options never seen in the data are hidden unless selected; counts are
+  // the result size if that chip were the only one picked in its facet.
+  function facetHtml(f, counts) {
+    let values = [...f.options.map((o) => o.value), UNKNOWN];
+    if (f.sub) values = values.filter((v) => state[f.sub].includes(f.groupOf(v)));
+    values = values.filter((v) => present[f.key]?.[v] || state[f.key].includes(v));
+    if (!values.length) return "";
+    const tips = data.vocabulary[TIPS[f.key]];
+    const chips = values.map((v) => {
+      const n = counts[f.key]?.[v] || 0;
+      const tip = tips && !Array.isArray(tips) ? tips[v] : v === UNKNOWN ? "Not yet recorded for these companies" : "";
+      return `<button type="button" class="chip${v === UNKNOWN ? " unknown" : ""}${n ? "" : " zero"}" data-facet="${f.key}" data-value="${esc(v)}"` +
+        ` aria-pressed="${state[f.key].includes(v)}"${tip ? ` title="${esc(tip)}"` : ""}>${esc(optionLabel(f, v))}<span class="n">${n}</span></button>`;
+    }).join("");
+    const title = f.sub ? "…narrow to" : f.title;
+    return `<div class="facet${f.sub ? " subfacet" : ""}"><span class="ft">${esc(title)}</span><div class="chips" role="group" aria-label="${esc(f.title)}">${chips}</div></div>`;
+  }
+
+  function renderFacets() {
+    const counts = facetCounts(data.companies, state, facets, basic);
+    $("facets-main").innerHTML = facets.filter((f) => !MORE.has(f.key)).map((f) => facetHtml(f, counts)).join("");
+    $("facets-more").innerHTML = facets.filter((f) => MORE.has(f.key)).map((f) => facetHtml(f, counts)).join("");
+    if ([...MORE].some((k) => state[k].length)) $("more").open = true;
+  }
+
+  function summary(shown) {
+    const active = facets.flatMap((f) => state[f.key].map((v) => (f.key === "trace" ? "Trace ≥ " : "") + optionLabel(f, v)));
+    if (state.from || state.to) active.push(`Founded ${state.from || "…"}–${state.to || "…"}`);
+    if (shown.length === data.companies.length && !active.length) return `${data.companies.length} companies`;
+    return `Showing ${shown.length} of ${data.companies.length} companies${active.map((a) => ` · ${esc(a)}`).join("")}` +
+      (active.length || shown.length < data.companies.length ? ` · <button type="button" class="link" id="clear">Clear filters</button>` : "");
+  }
+
+  function compare(a, b) {
+    const f = sortValue[state.sort];
+    const x = f(a), y = f(b);
+    if (x == null && y == null) return a.name.localeCompare(b.name);
+    if (x == null) return 1;
+    if (y == null) return -1;
+    return (x < y ? -1 : x > y ? 1 : 0) * state.dir;
+  }
+
+  const dash = `<span class="na">—</span>`;
+  const list = (title, xs) => (xs && xs.length ? `<div><dt>${title}</dt><dd>${xs.map(esc).join(", ")}</dd></div>` : "");
+  const linkSource = (id) => {
+    const s = data.sources[id];
+    if (!s) return `<li>${esc(id)} <span class="sub">(missing from sources.yaml)</span></li>`;
+    const meta = [s.publisher, s.published_date, label(s.source_type)].filter(Boolean).map(esc).join(" · ");
+    return `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.url)}</a> <span class="sub">${meta}</span></li>`;
+  };
+
+  function row(c) {
+    const f = c.fig, r = f.round, isOpen = open.has(c.id);
+    const loc = [c.headquarters?.city, c.headquarters?.country].filter(Boolean).map(esc).join(", ");
+    const status = c.status || "active";
+    const badge = status !== "active" ? ` <span class="badge">${esc(status)}${c.parent_company ? " · " + esc(c.parent_company) : ""}</span>` : "";
+
+    const main = `
+      <tr class="main${isOpen ? " open" : ""}" data-id="${esc(c.id)}" tabindex="0" aria-expanded="${isOpen}">
+        <td class="co"><a href="${esc(c.website)}" target="_blank" rel="noopener">${esc(c.name)}</a>${badge}<div class="sub">${loc}</div></td>
+        <td class="what">${esc(c.what_they_do)}</td>
+        <td class="catcell">${esc(label(c.classification?.primary_category))}</td>
+        <td class="num">${c.founded_year ?? dash}</td>
+        <td class="num">${metricCell(f.employees, f.employees && esc(f.employees.text))}</td>
+        <td class="num">${metricCell(f.valuation, f.valuation && usd(f.valuation.amount))}</td>
+        <td class="num">${metricCell(f.funding, f.funding && usd(f.funding.amount) + (f.funding.floor ? "+" : ""))}</td>
+        <td>${r ? `${esc(label(r.round_type) || "Round")}${r.amount_usd ? " · " + usd(r.amount_usd) : ""}<div class="sub">${esc(r.date)}</div>` : dash}</td>
+      </tr>`;
+    if (!isOpen) return main;
+
+    const names = (ids) => (ids || []).map((id) => data.companies.find((x) => x.id === id)?.name || id);
+    const fact = (title, value) => (value ? `<div class="fact"><dt>${title}</dt><dd>${value}</dd></div>` : "");
+    const joined = (xs, fn = (x) => x) => (xs && xs.length ? xs.map(fn).map(esc).join(", ") : "");
+
+    // Main column: what sets them apart → products → how it works → background.
+    const products = (c.product?.product_names || []).map((p) => (typeof p === "string" ? { name: p } : p));
+    const productTiles = products.length ? `
+      <h3>Products</h3>
+      <div class="products">${products.map((p) => `
+        <div class="product"><strong>${esc(p.name)}</strong>${p.does ? `<span>${esc(p.does)}</span>` : ""}</div>`).join("")}
+      </div>` : "";
+
+    const ap = c.approach || {};
+    const vocab = data.vocabulary;
+    const how = [
+      ...(ap.grounding || []).map((g) => esc(vocab.grounding?.[g] || label(g))),
+      ...(ap.verification || []).map((v) => esc(vocab.verification?.[v] || label(v))),
+      ap.reasoning_trace && `Reasoning shown to users: ${esc((vocab.reasoning_trace?.[ap.reasoning_trace] || label(ap.reasoning_trace)).toLowerCase())}`,
+      ap.owns_legal_content != null && (ap.owns_legal_content ? "Owns or edits the legal content it reasons over" : "Doesn't own the legal content it reasons over"),
+      ap.own_models != null && (ap.own_models ? "Trains its own models" : "Uses third-party models"),
+      ap.model_partners?.length && `Model partners: ${esc(ap.model_partners.join(", "))}`,
+    ].filter(Boolean);
+    const caps = (c.product?.capabilities || []).map(label);
+
+    // Funding: one summary line, full table on request.
+    const disclosed = c.rounds.filter((x) => x.amount_usd != null);
+    const fundingLine = [
+      f.funding && `${f.funding.floor ? "At least " : ""}${usd(f.funding.amount)} raised`,
+      c.rounds.length && `${c.rounds.length} recorded event${c.rounds.length > 1 ? "s" : ""}`,
+      r && `latest: ${label(r.round_type) || "round"}${r.amount_usd ? " " + usd(r.amount_usd) : ""} (${r.date})`,
+      f.valuation && `last reported valuation ${usd(f.valuation.amount)} (${f.valuation.date})`,
+    ].filter(Boolean).join(" · ");
+    const rounds = c.rounds.length ? `
+      <details class="rounds-toggle"><summary>Show ${c.rounds.length} funding event${c.rounds.length > 1 ? "s" : ""}${disclosed.length < c.rounds.length ? ` (${c.rounds.length - disclosed.length} undisclosed)` : ""}</summary>
+        <table class="rounds">
+          <tr><th>Date</th><th>Round</th><th class="num">Amount</th><th class="num">Valuation</th><th>Led by</th><th>Note</th></tr>
+          ${c.rounds.map((x) => `<tr><td>${esc(x.date)}</td><td>${esc(label(x.round_type))}</td><td class="num">${usd(x.amount_usd) || dash}</td><td class="num">${usd(x.valuation_usd) || dash}</td><td>${esc(x.lead_investors.join(", "))}</td><td class="sub">${esc(x.note)}</td></tr>`).join("")}
+        </table>
+      </details>` : "";
+
+    const cv = c.competitive || {};
+    const analyst = [
+      fact("Direct competitors", joined(names(cv.direct_competitor_ids))),
+      fact("Differentiation", esc(cv.differentiation_notes || "")),
+      fact("Strengths", joined(cv.strengths)),
+      fact("Limitations", joined(cv.limitations)),
+      fact("Notes", esc(cv.analyst_notes || "")),
+    ].join("");
+
+    const rev = c.metrics?.revenue;
+    const glance = [
+      fact("Founded", c.founded_year ? String(c.founded_year) : ""),
+      fact("Headquarters", [c.headquarters?.city, c.headquarters?.country].filter(Boolean).map(esc).join(", ")),
+      fact("Customers", joined(c.classification?.customer_segments, label)),
+      fact("Practice areas", joined(c.market?.practice_areas, label)),
+      fact("Jurisdictions", joined(c.market?.jurisdictions)),
+      fact("Also in", joined(c.classification?.secondary_categories, label)),
+      fact("Integrations", joined(c.product?.integrations)),
+      fact("Revenue", rev?.amount_usd ? `${usd(rev.amount_usd)} ${esc(label(rev.metric))} <span class="sub">${esc(rev.period_end || "")}</span>` : ""),
+      fact("AI-native", c.ai_native != null ? (c.ai_native ? "Yes" : "No") : ""),
+      fact("Founders", joined(c.founders)),
+      fact("Also known as", joined(c.aliases)),
+      c.parent_company ? fact("Parent", esc(c.parent_company)) : "",
+    ].join("");
+
+    const sids = collectSourceIds(c);
+
+    return main + `
+      <tr class="detail"><td colspan="8"><div class="card">
+        <div class="card-grid">
+          <div class="card-main">
+            <h3>What sets them apart</h3>
+            ${c.what_sets_them_apart ? `<p class="lead">${esc(c.what_sets_them_apart)}</p>` : `<p class="lead na">Not researched yet.</p>`}
+            ${productTiles}
+            ${how.length ? `<h3>How it works</h3><ul class="how">${how.map((x) => `<li>${x}</li>`).join("")}</ul>` : ""}
+            ${caps.length ? `<p class="caps"><span>Capabilities</span> ${caps.map(esc).join(" · ")}</p>` : ""}
+            ${c.description ? `<h3>Background</h3><p class="desc">${esc(c.description)}</p>` : ""}
+          </div>
+          <aside class="glance">
+            <h3>At a glance</h3>
+            <dl>${glance}</dl>
+          </aside>
+        </div>
+        ${fundingLine || rounds ? `<div class="band"><h3>Funding</h3><p>${esc(fundingLine) || "No funding events recorded."}</p>${rounds}</div>` : ""}
+        ${analyst ? `<div class="band"><h3>Analyst view <span class="sub">(opinion, not verified fact)</span></h3><dl class="inline">${analyst}</dl></div>` : ""}
+        <div class="band">
+          <h3 id="src-${esc(c.id)}">Sources (${sids.length})</h3>
+          <ul class="sources">${sids.map(linkSource).join("")}</ul>
+          <div class="card-foot">
+            <span class="research">Research: ${esc(label(c.research?.status) || "unknown")}${c.research?.last_reviewed ? ` · last reviewed ${esc(c.research.last_reviewed)}` : ""}${c.research?.notes ? ` · ${esc(c.research.notes)}` : ""}</span>
+            <span class="pills">
+              <a class="pill" href="${esc(c.website)}" target="_blank" rel="noopener">Website</a>
+            </span>
+          </div>
+        </div>
+      </div></td></tr>`;
+  }
+
+  function render() {
+    const shown = data.companies.filter(matches).sort(compare);
+    $("rows").innerHTML = shown.map(row).join("") || `<tr><td colspan="8" class="empty">No companies match these filters.</td></tr>`;
+    $("shown").innerHTML = summary(shown);
+    for (const th of document.querySelectorAll("th[data-sort]")) {
+      th.setAttribute("aria-sort", th.dataset.sort === state.sort ? (state.dir === 1 ? "ascending" : "descending") : "none");
+    }
+    renderFacets();
+    for (const k of ["q", "country", "status", "from", "to"]) $(k).value = state[k];
+    writeHash();
+    if (scrollToOpen) {
+      document.querySelector(`tr.main[data-id="${CSS.escape(scrollToOpen)}"]`)?.scrollIntoView({ block: "start" });
+      scrollToOpen = null;
+    }
+  }
+
+  function setup() {
+    for (const c of data.companies) c.fig = figures(c);
+    facets = buildFacets(data.vocabulary);
+    present = facetCounts(data.companies, blank(), facets); // which options occur at all
+    const countries = [...new Set(data.companies.map((c) => c.headquarters?.country).filter(Boolean))].sort();
+    $("country").insertAdjacentHTML("beforeend", countries.map((c) => `<option>${esc(c)}</option>`).join(""));
+
+    if (data.issues.length) {
+      $("checks").hidden = false;
+      $("checks").querySelector("summary").textContent = `Data checks: ${data.issues.length} issue${data.issues.length > 1 ? "s" : ""}`;
+      $("checks").querySelector("ul").innerHTML = data.issues.map((i) => `<li><code>${esc(i.file)}</code>: ${esc(i.message)}</li>`).join("");
+    }
+
+    $("q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
+    for (const k of ["country", "status", "from", "to"]) $(k).addEventListener("input", (e) => { state[k] = e.target.value; render(); });
+    // All chip groups share one handler. Chips are re-rendered on every change, so focus is restored.
+    document.querySelector(".controls").addEventListener("click", (e) => {
+      const b = e.target.closest(".chip[data-facet]");
+      if (!b) return;
+      const { facet: k, value: v } = b.dataset;
+      const f = facets.find((x) => x.key === k);
+      const on = state[k].includes(v);
+      state[k] = on ? state[k].filter((x) => x !== v) : f.single ? [v] : [...state[k], v];
+      // Dropping a product family also drops the capabilities picked inside it.
+      if (k === "type" && on) { const cap = facets.find((x) => x.key === "cap"); state.cap = state.cap.filter((x) => cap.groupOf(x) !== v); }
+      render();
+      document.querySelector(`.chip[data-facet="${k}"][data-value="${CSS.escape(v)}"]`)?.focus();
+    });
+    const reset = () => { Object.assign(state, blank(), { sort: state.sort, dir: state.dir }); render(); };
+    $("reset").addEventListener("click", reset);
+    $("shown").addEventListener("click", (e) => { if (e.target.id === "clear") reset(); });
+    document.querySelector(".main-table thead").addEventListener("click", (e) => {
+      const key = e.target.closest("th[data-sort]")?.dataset.sort;
+      if (!key) return;
+      state.dir = state.sort === key ? -state.dir : (key === "name" || key === "category" ? 1 : -1);
+      state.sort = key;
+      render();
+    });
+    const toggle = (tr) => {
+      const id = tr?.dataset.id;
+      if (!id) return;
+      open.has(id) ? open.delete(id) : open.add(id);
+      render();
+      document.querySelector(`tr.main[data-id="${CSS.escape(id)}"]`)?.focus();
+    };
+    $("rows").addEventListener("click", (e) => { if (!e.target.closest("a")) toggle(e.target.closest("tr.main")); });
+    $("rows").addEventListener("keydown", (e) => {
+      if ((e.key === "Enter" || e.key === " ") && e.target.matches("tr.main")) { e.preventDefault(); toggle(e.target); }
+    });
+    window.addEventListener("hashchange", () => { readHash(); render(); });
+  }
+
+  // Theme toggle (the initial theme is set in <head> before first paint).
+  (function () {
+    const btn = $("theme-toggle"), root = document.documentElement;
+    const sync = () => { btn.textContent = root.dataset.theme === "dark" ? "☀️" : "🌙"; };
+    sync();
+    btn.addEventListener("click", () => {
+      root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme); } catch {}
+      sync();
+      btn.blur();
+    });
+  })();
+
+  loadLandscape()
+    .then((d) => { data = d; readHash(); setup(); render(); document.dispatchEvent(new CustomEvent("landscape:loaded", { detail: d })); })
+    .catch((err) => {
+      $("error").hidden = false;
+      $("error").textContent = `${err.message}. To view locally, run "python3 -m http.server" in the repo root and open /website/.`;
+    });
+  </script>
+</body>
+</html>

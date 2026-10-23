@@ -1,0 +1,109 @@
+id: lexion
+name: Lexion
+legal_name: null
+aliases: []
+website: https://lexion.ai
+status: acquired
+parent_company: Docusign
+ai_native: null
+founded_year: 2019
+founded_source_ids:
+- lexion-docusign
+headquarters:
+  city: Seattle
+  country: United States
+founders:
+- Gaurav Oberoi
+- Emad Elwany
+- James Baird
+what_they_do: 'AI contract management: drafting, negotiation and review of agreements, contract workflows
+  and extraction of key terms.'
+what_sets_them_apart: null
+what_sets_them_apart_source_ids: []
+description: null
+classification:
+  primary_category: contract_ai
+  secondary_categories: []
+  customer_segments:
+  - in_house_legal
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas:
+  - commercial
+  source_ids:
+  - lexion-docusign
+product:
+  product_names: []
+  capabilities:
+  - contract_review
+  - drafting
+  - workflow_automation
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: &id001
+  - lexion-docusign
+  - lexion-geekwire
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2024-05-06'
+    round_type: acquisition
+    amount_usd: 165000000
+    lead_investors:
+    - Docusign
+    source_ids: *id001
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Price $165M in cash, subject to adjustments. The founders met at the Allen Institute for AI;
+    GeekWire gives 2018 as the founding year, Docusign 2019.
+sources: []

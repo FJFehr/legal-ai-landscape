@@ -1,0 +1,124 @@
+id: checkbox
+name: Checkbox
+website: https://www.checkbox.ai
+headquarters:
+  city: Sydney
+  country: Australia
+what_they_do: 'An AI ''legal front door'' for in-house legal teams: it collects legal requests
+  from email, Slack, Teams and Salesforce, automates routine ones with AI agents and routes
+  complex work to lawyers.'
+what_sets_them_apart: Focuses on the intake and triage layer of in-house legal work rather
+  than on legal research, building on its origins as a no-code legal app builder.
+what_sets_them_apart_source_ids:
+- checkbox-series-a
+- checkbox-prea
+classification:
+  primary_category: practice_management
+  secondary_categories:
+  - contract_ai
+  customer_segments:
+  - in_house_legal
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Founded 2016 (Forbes Australia) or 2017 (Tracxn). The Series A reportedly values
+    it above $100M (AFR, via Forbes); not recorded as a valuation because it is a lower bound.
+    Sells globally (100+ enterprises) but markets outside Australia are not yet sourced.
+legal_name: null
+aliases:
+- Checkbox.ai
+- Checkbox Technology
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2016
+founded_source_ids:
+- checkbox-series-a
+founders:
+- Evan Wong
+- James Han
+description: Used by more than 100 enterprises, including Telstra, Woolworths, Coca-Cola Europacific
+  Partners and Xero.
+market:
+  jurisdictions: []
+  geographic_markets:
+  - Australia
+  practice_areas:
+  - general
+  source_ids:
+  - checkbox-series-a
+product:
+  product_names:
+  - name: Checkbox
+    does: 'Legal front door: request intake, triage and automation'
+  capabilities:
+  - workflow_automation
+  - rules_as_code
+  integrations:
+  - Slack
+  - Microsoft Teams
+  - Salesforce
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - checkbox-series-a
+  - checkbox-prea
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 28000000
+  total_funding_as_of: 2026-08
+  total_funding_basis: third_party_estimate
+  total_funding_source_ids:
+  - iqdoc-state-2026
+  latest_round:
+    date: '2026-01-28'
+    round_type: series_a
+    amount_usd: 23000000
+    lead_investors:
+    - Touring Capital
+    source_ids:
+    - checkbox-series-a
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

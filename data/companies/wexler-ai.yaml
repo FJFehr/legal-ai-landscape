@@ -1,0 +1,112 @@
+id: wexler-ai
+name: Wexler AI
+website: https://www.wexler.ai
+headquarters:
+  city: London
+  country: United Kingdom
+what_they_do: 'Fact intelligence for litigation and disputes: extracts, verifies and reasons
+  over the factual record in large, unstructured document sets.'
+what_sets_them_apart: Works on the facts of a matter rather than the law, building a verified
+  factual record. Legora bought it in July 2026 to be the fact layer under its agentic workflows.
+what_sets_them_apart_source_ids:
+- wexler-legora-press
+- wexler-legora-lit
+classification:
+  primary_category: litigation
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Formerly GLO AI Ltd; raised a seed round led by Pear VC in September 2025 (amount not yet sourced). Acquisition price undisclosed. Funding total is IQdoc's approximate figure. 'Verifies'
+    is the company's word; the verification method isn't documented, so approach is left blank.
+legal_name: null
+aliases:
+- Wexler by Legora
+status: acquired
+parent_company: Legora
+ai_native: true
+founded_year: 2023
+founded_source_ids: [wexler-startup-corner]
+founders:
+- Gregory Mostyn
+- Kush Madlani
+description: Clients reported at acquisition include Clifford Chance, Goodwin and Herbert
+  Smith Freehills Kramer. It was Legora's fifth acquisition of 2026.
+market:
+  jurisdictions: []
+  geographic_markets:
+  - United Kingdom
+  practice_areas:
+  - litigation
+  source_ids:
+  - wexler-legora-press
+product:
+  product_names: []
+  capabilities:
+  - document_review
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - wexler-legora-press
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 6700000
+  total_funding_as_of: 2026-08
+  total_funding_basis: third_party_estimate
+  total_funding_source_ids:
+  - iqdoc-state-2026
+  latest_round:
+    date: '2026-07-29'
+    round_type: acquisition
+    amount_usd: null
+    lead_investors:
+    - Legora
+    source_ids:
+    - wexler-legora-press
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

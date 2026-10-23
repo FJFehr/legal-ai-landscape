@@ -1,0 +1,117 @@
+id: casemine
+name: CaseMine
+website: https://www.casemine.com
+headquarters:
+  city: null
+  country: India
+what_they_do: AI legal research platform for Indian law, with search tools that find related
+  judgments by meaning, and AMICUS, a GPT-powered legal assistant launched in 2023.
+what_sets_them_apart: Self-funded by its parent data-science firm rather than venture capital,
+  and among the first in India to launch a generative legal assistant (AMICUS, July 2023),
+  trained on Indian, UK and US legal data.
+what_sets_them_apart_source_ids:
+- casemine-amicus
+- casemine-al-2018
+classification:
+  primary_category: legal_research
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+  - in_house_legal
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Owned by Gauge Analytics, founded by Aniruddha Yadav; no external funding per Artificial
+    Lawyer (2018) and Tracxn. Founding year 2013 or 2014 depending on source, so left blank.
+    NCR (Delhi region) based per press; city not confirmed. Coverage of UK and US law beyond
+    AMICUS's training data not yet confirmed.
+legal_name: null
+aliases:
+- Gauge Analytics
+status: active
+parent_company: null
+ai_native: false
+founded_year: null
+founded_source_ids: []
+founders:
+- Aniruddha Yadav
+description: null
+market:
+  jurisdictions:
+  - India
+  geographic_markets: []
+  practice_areas:
+  - general
+  source_ids:
+  - casemine-amicus
+product:
+  product_names:
+  - name: AMICUS
+    does: Generative AI legal assistant
+  - CaseIQ
+  capabilities:
+  - legal_research
+  - case_law_search
+  - question_answering
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - casemine-amicus
+  - casemine-al-2018
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

@@ -1,0 +1,128 @@
+id: clio
+name: Clio
+legal_name: null
+aliases: []
+website: https://www.clio.com
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2008
+headquarters:
+  city: Burnaby
+  country: Canada
+founders: []
+
+what_they_do: >-
+  Cloud practice-management software for law firms, covering matters, time and
+  billing, client intake and documents. Since buying vLex in November 2025 it
+  also offers vLex's legal research database and its Vincent AI assistant.
+what_sets_them_apart: >-
+  Combines law-firm practice management with a global legal research database
+  (more than a billion documents across 110 jurisdictions) and an AI assistant
+  on one platform.
+what_sets_them_apart_source_ids: [clio-series-g-lit]
+description: >-
+  Its $500M Series G in November 2025, at a $5B valuation, closed alongside
+  the roughly $1B vLex acquisition and a $350M debt facility. Products include
+  Clio Manage, Grow, Draft and Work, plus Clio Operate (from the March 2025
+  ShareDo acquisition) for large firms. CEO Jack Newton framed vLex as bringing
+  the "practice of law" into a "business of law" platform, against what he
+  called the Thomson Reuters and LexisNexis "duopoly". In September 2026 it
+  bought Learned Hand, AI for judges and courts.
+
+classification:
+  primary_category: practice_management
+  secondary_categories:
+    - legal_research
+    - general_legal_ai
+  customer_segments:
+    - law_firms
+    - smb
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [general]
+  source_ids: [clio-series-g-lit]
+
+product:
+  product_names:
+    - name: Vincent AI
+      does: Legal research and drafting assistant from vLex
+  capabilities:
+    - legal_research
+    - workflow_automation
+  integrations: []
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [clio-series-g-prn, clio-series-g-lit, clio-vlex-newton-lawnext, sharedo-oaklins, learned-hand-lit]
+
+approach:
+  grounding: [curated_corpus]
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: true
+  own_models: null
+  model_partners: []
+  source_ids: [clio-series-g-lit]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2025-11-10
+    round_type: series_g
+    amount_usd: 500000000
+    lead_investors: [New Enterprise Associates]
+    source_ids: [clio-series-g-prn, clio-series-g-lit]
+  latest_valuation:
+    amount_usd: 5000000000
+    date: 2025-11-10
+    valuation_type: unknown
+    basis: company_reported
+    source_ids: [clio-series-g-prn]
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Founding year is 2008 per GeekWire; Sacra says 2007. Earlier
+    rounds (including a $900M round in 2024 led by NEA) not yet recorded, so
+    total funding is unknown. Founders not yet sourced.
+
+sources: []

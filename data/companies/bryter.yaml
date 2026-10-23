@@ -1,0 +1,131 @@
+id: bryter
+name: BRYTER
+website: https://bryter.com
+headquarters:
+  city: Berlin
+  country: Germany
+what_they_do: 'No-code decision automation for legal and compliance teams: experts turn their
+  know-how into self-service apps, assistants and workflows without programming. It now adds
+  AI tools for research, drafting and contract review.'
+what_sets_them_apart: 'A rules-first approach: legal experts encode their own decision logic
+  as no-code apps, so answers follow explicit, reviewable rules. More than 2,000 business
+  applications have been built on it.'
+what_sets_them_apart_source_ids:
+- bryter-series-b
+classification:
+  primary_category: contract_ai
+  secondary_categories:
+  - practice_management
+  customer_segments:
+  - in_house_legal
+  - law_firms
+  - professional_services
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: 'Rules-based decision automation: the commercial cousin of rules-as-code. Total is
+    ''over $90 million'' (company, 2021); databases give $89-99M. HQ is given as Berlin (LegalTech
+    Atlas) or New York (Tracxn); the company calls itself remote-first. Other co-founders
+    are named only by aggregators (Michael Hübl). BEAMON AI is listed on its site; how its
+    AI and rules layers combine isn''t documented.'
+legal_name: null
+aliases:
+- Bryter
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2018
+founded_source_ids:
+- bryter-series-b
+founders:
+- Michael Grupp
+description: Remote-first, with hubs in Berlin, London and New York. The 2021 Series B was
+  raised mainly for US expansion.
+market:
+  jurisdictions: []
+  geographic_markets:
+  - Europe
+  - United States
+  practice_areas:
+  - general
+  - regulatory_compliance
+  source_ids:
+  - bryter-series-b
+product:
+  product_names:
+  - name: BRYTER Workflows
+    does: No-code builder for legal decision apps and workflows
+  - name: BEAMON AI
+    does: AI for research, drafting and contract review
+  capabilities:
+  - rules_as_code
+  - workflow_automation
+  - drafting
+  - contract_review
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - bryter-series-b
+approach:
+  grounding:
+  - rules_as_code
+  verification:
+  - deterministic_rules
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids:
+  - bryter-series-b
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 90000000
+  total_funding_as_of: '2021-04-07'
+  total_funding_basis: company_reported
+  total_funding_source_ids:
+  - bryter-series-b
+  latest_round:
+    date: '2021-04-07'
+    round_type: series_b
+    amount_usd: 66000000
+    lead_investors:
+    - Tiger Global
+    source_ids:
+    - bryter-series-b
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

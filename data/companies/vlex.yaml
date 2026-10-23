@@ -1,0 +1,127 @@
+id: vlex
+name: vLex
+legal_name: null
+aliases: [Fastcase]
+website: https://vlex.com
+status: acquired
+parent_company: Clio
+ai_native: false
+founded_year: 2000
+founded_source_ids: [vlex-about]
+headquarters:
+  city: Barcelona
+  country: Spain
+founders: []
+
+what_they_do: >-
+  Global legal research database with more than a billion documents, and
+  Vincent AI, a generative assistant that researches and drafts from that
+  database. Now part of Clio.
+what_sets_them_apart: >-
+  Breadth: a global database of more than a billion legal documents behind its
+  Vincent AI assistant, now part of Clio.
+what_sets_them_apart_source_ids: [vlex-clio-completion]
+description: >-
+  Merged with Fastcase in 2023. Its content covers more than a billion
+  editorially enriched documents across 110 jurisdictions, plus Docket Alarm
+  litigation data. Clio agreed to buy vLex for about $1 billion on 30 June 2025,
+  and the deal closed on 10 November 2025. Clio's CEO said legal research was
+  Clio's "number one feature request". Has UK offices and UK case-law coverage.
+
+classification:
+  primary_category: legal_research
+  secondary_categories:
+    - general_legal_ai
+  customer_segments:
+    - law_firms
+    - in_house_legal
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [general]
+  source_ids: [vlex-clio-completion]
+
+product:
+  product_names:
+    - name: "Vincent AI"
+      does: "Researches and drafts from the vLex database"
+  capabilities:
+    - legal_research
+    - case_law_search
+    - drafting
+    - question_answering
+  integrations: []
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [vlex-clio-completion, clio-series-g-prn, clio-vlex-agreement]
+
+approach:
+  grounding: [curated_corpus, retrieval_citations]
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: true
+  own_models: null
+  model_partners: []
+  source_ids: [vlex-clio-completion]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2025-11-10
+    round_type: acquisition
+    amount_usd: 1000000000
+    lead_investors: [Clio]
+    source_ids: [vlex-clio-completion]
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-22
+  next_review_due: null
+  notes: >-
+    Acquisition price approximate (cash and stock). Earlier funding rounds not
+    yet recorded. UK case-law coverage and reasoning_trace not yet sourced.
+    Founded in Barcelona in 2000 by Lluís and Àngel Faus.
+
+sources: []

@@ -1,0 +1,124 @@
+id: aavalynx
+name: Aavalynx
+website: https://www.aavalynx.ai
+headquarters:
+  city: null
+  country: United Kingdom
+what_they_do: 'Case intelligence for disputes: helps in-house teams, law firms and litigation
+  funders structure, analyse and query dispute documents across a litigation portfolio, spot
+  trends and forecast outcomes.'
+what_sets_them_apart: Answers only from the dispute documents the user supplies, not the model's
+  general knowledge, and links each statement to its source passage so a lawyer can open the
+  supporting text.
+what_sets_them_apart_source_ids:
+- aavalynx-techeu
+classification:
+  primary_category: litigation
+  secondary_categories: []
+  customer_segments:
+  - in_house_legal
+  - law_firms
+  - professional_services
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Pre-seed GBP 1.5M (Aug 2026) led by Omega Ventures with Two Ravens and angels. Described
+    as London-based in some coverage and Jersey-based in others, so city left blank. One source
+    names Lauri Hyry as co-founder (unconfirmed). Same source-linked pattern as Mary Technology,
+    applied to disputes.
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2023
+founded_source_ids:
+- aavalynx-techeu
+founders:
+- Hanna Roos
+description: Founded by Hanna Roos, a disputes lawyer formerly at Freshfields, Latham & Watkins
+  and Quinn Emanuel; commercially live since 2024. Billing analytics is in development.
+market:
+  jurisdictions: []
+  geographic_markets:
+  - United Kingdom
+  - Europe
+  practice_areas:
+  - litigation
+  - arbitration
+  source_ids:
+  - aavalynx-techeu
+product:
+  product_names:
+  - name: Aavalynx
+    does: Dispute portfolio analysis with source-linked answers
+  capabilities:
+  - litigation_analytics
+  - document_review
+  - question_answering
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - aavalynx-techeu
+approach:
+  grounding:
+  - retrieval_citations
+  verification: []
+  reasoning_trace: step_level_citations
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids:
+  - aavalynx-techeu
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2026-08-04'
+    round_type: pre_seed
+    amount_usd: null
+    lead_investors:
+    - Omega Ventures
+    source_ids:
+    - aavalynx-techeu
+    - aavalynx-al
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

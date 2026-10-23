@@ -1,0 +1,129 @@
+id: legora
+name: Legora
+legal_name: null
+aliases: [Leya]
+website: https://legora.com
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2023
+headquarters:
+  city: Stockholm
+  country: Sweden
+founders:
+  - Max Junestrand
+  - Sigge Labor
+  - August Erséus
+
+what_they_do: >-
+  A collaborative AI workspace for lawyers. It reviews, researches and drafts
+  across large document sets, including side-by-side tabular review of many
+  contracts at once, and lets firms build their own repeatable workflows.
+what_sets_them_apart: >-
+  Built around collaboration and tabular review: many contracts compared side
+  by side, plus workflows that firms build themselves.
+what_sets_them_apart_source_ids: [legora-home]
+description: >-
+  Founded in Stockholm as Leya and later renamed. It is Harvey's main competitor
+  for large-law-firm deals, with offices in New York and London. It made five
+  acquisitions between March and July 2026: Walter AI (agentic workflows,
+  Canada), Qura (EU legal research data), Graceview (regulatory monitoring),
+  Cadastral (commercial real estate) and Wexler AI (its "fact layer").
+
+classification:
+  primary_category: general_legal_ai
+  secondary_categories:
+    - legal_research
+    - contract_ai
+  customer_segments:
+    - law_firms
+    - in_house_legal
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [general]
+  source_ids: []
+
+product:
+  product_names: []
+  capabilities:
+    - legal_research
+    - drafting
+    - document_review
+    - tabular_review
+    - workflow_automation
+  integrations: []
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [legora-home, walter-legora-press, qura-legora-press, graceview-legora-press, cadastral-nonbillable, wexler-legora-press]
+
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: false
+  own_models: null
+  model_partners: []
+  source_ids: []
+
+metrics:
+  employees:
+    count: null
+    min: 1000
+    max: null
+    as_of: 2026-10-21
+    basis: company_reported
+    source_ids: [legora-2026-series-e]
+  revenue:
+    amount_usd: 200000000
+    metric: arr
+    period_end: 2026-10-21
+    basis: company_reported
+    source_ids: [legora-2026-series-e, legora-techcrunch-series-e]
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: 1415500000
+  total_funding_as_of: 2026-10-21
+  total_funding_basis: independently_reported
+  total_funding_source_ids: [legora-techtimes]
+  latest_round:
+    date: 2026-10-21
+    round_type: series_e
+    amount_usd: 550000000
+    lead_investors: [Atreides Management]
+    source_ids: [legora-2026-series-e, legora-techcrunch-series-e]
+  latest_valuation:
+    amount_usd: 8800000000
+    date: 2026-10-21
+    valuation_type: post_money
+    basis: company_reported
+    source_ids: [legora-2026-series-e, legora-techcrunch-series-e]
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: [harvey]
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-22
+  next_review_due: null
+  notes: >-
+    Employee count and ARR are lower bounds ("1,000+", "$200M+"). Total funding
+    is the sum of funding_rounds.csv and is consistent with Tech Times ("more than
+    $1.4B"). Seed and Series A amounts rest on a single secondary source.
+
+sources: []

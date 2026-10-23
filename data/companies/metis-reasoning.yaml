@@ -1,0 +1,123 @@
+id: metis-reasoning
+name: Metis Reasoning
+legal_name: null
+aliases: []
+website: https://metisreasoning.ai
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2026
+headquarters:
+  city: London
+  country: United Kingdom
+founders:
+  - Thore Graepel
+  - Piers Ingram
+  - Michael Warren
+  - David Berman
+
+what_they_do: >-
+  Early-stage AI lab building reasoning systems that keep an explicit record
+  of what they know and how certain they are, and accept new claims only when
+  evidence supports them, so reasoning can be checked step by step. No product
+  yet.
+what_sets_them_apart: >-
+  Aims for reasoning that can be audited: the system keeps an explicit record
+  of what it knows and how certain it is. Research stage, with no product yet.
+what_sets_them_apart_source_ids: [metis-whitepaper, metis-tnw]
+description: >-
+  Founded by AlphaGo co-creator Thore Graepel after he left Google DeepMind.
+  Came out of stealth in October 2026 with about 12 people and a white paper,
+  "The Age of Reasoning". Target areas include engineering, science, medical
+  and legal reasoning.
+
+classification:
+  primary_category: horizontal_ai
+  secondary_categories: []
+  customer_segments: []
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [general]
+  source_ids: [metis-tnw]
+
+product:
+  product_names: []
+  capabilities: []
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [metis-home, metis-whitepaper]
+
+approach:
+  grounding: [knowledge_graph]
+  verification: [evidence_gating]
+  reasoning_trace: full_trace
+  owns_legal_content: null
+  own_models: true
+  model_partners: []
+  source_ids: [metis-tnw, metis-whitepaper]
+
+metrics:
+  employees:
+    count: 12
+    min: null
+    max: null
+    as_of: 2026-10-20
+    basis: independently_reported
+    source_ids: [metis-tnw]
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-22
+  next_review_due: null
+  notes: >-
+    Funding undisclosed; reportedly raising tens of millions of dollars.
+    Founded year is the public launch year. grounding knowledge_graph is an
+    approximation of its "explicit record of knowledge and certainty"; the
+    white paper describes an approach, not a product, and publishes no
+    results.
+
+sources: []

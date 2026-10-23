@@ -1,0 +1,128 @@
+id: 4crisk
+name: 4CRisk.ai
+website: https://www.4crisk.ai
+headquarters:
+  city: null
+  country: United States
+what_they_do: 'AI compliance and risk mapping: analyses a company''s policies and procedures
+  and maps them to regulatory obligations, controls and risks, with an AI assistant (Ask ARIA)
+  for compliance questions.'
+what_sets_them_apart: Uses its own specialised language models trained on regulatory, compliance
+  and risk sources to map internal policies to obligations at a granular level; now being
+  folded into CUBE's regulatory intelligence platform.
+what_sets_them_apart_source_ids:
+- fourc-cube
+classification:
+  primary_category: compliance_ip
+  secondary_categories: []
+  customer_segments:
+  - in_house_legal
+  - professional_services
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Series A $8M (2022) led by Cloud Apps Capital Partners with Touchdown Ventures; acquisition
+    terms undisclosed. HQ city not stated (US-based team). Whether mappings cite the regulatory
+    text isn't documented. The website now redirects to cube.global. CUBE itself is added
+    to the research queue.
+legal_name: null
+aliases:
+- 4CRisk
+status: acquired
+parent_company: CUBE
+ai_native: true
+founded_year: 2019
+founded_source_ids:
+- fourc-cube
+founders:
+- Venky Yerrapotu
+description: Covers financial services plus cyber, AI, privacy, labour and ESG compliance,
+  with teams in the US, India and the UK. CUBE (backed by Hg, 1,000+ customers) acquired it
+  in February 2026 to link regulatory change to its impact on a firm's own policies.
+market:
+  jurisdictions: []
+  geographic_markets:
+  - United States
+  - United Kingdom
+  - India
+  practice_areas:
+  - regulatory_compliance
+  - privacy
+  - employment
+  source_ids:
+  - fourc-cube
+product:
+  product_names:
+  - name: Ask ARIA
+    does: AI compliance assistant
+  - name: Compliance Map
+    does: Maps regulations to internal policies and controls
+  capabilities:
+  - regulatory_mapping
+  - question_answering
+  - workflow_automation
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - fourc-cube
+  - fourc-series-a
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: true
+  model_partners: []
+  source_ids:
+  - fourc-cube
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2026-02-19'
+    round_type: acquisition
+    amount_usd: null
+    lead_investors:
+    - CUBE
+    source_ids:
+    - fourc-cube
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

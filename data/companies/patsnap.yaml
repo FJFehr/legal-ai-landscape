@@ -1,0 +1,127 @@
+id: patsnap
+name: PatSnap
+website: https://www.patsnap.com
+headquarters:
+  city: Singapore
+  country: Singapore
+what_they_do: 'AI platform for patent and R&D intelligence: searches and analyses millions
+  of patents and research papers for IP, R&D and innovation teams, with Eureka AI agents for
+  tasks such as technology and company scouting.'
+what_sets_them_apart: Pairs a large global patent and research database with AI agents for
+  R&D and IP teams; one of the few patent-intelligence companies valued above $1B.
+what_sets_them_apart_source_ids:
+- patsnap-series-e
+- patsnap-eureka
+classification:
+  primary_category: compliance_ip
+  secondary_categories: []
+  customer_segments:
+  - in_house_legal
+  - professional_services
+  - law_firms
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Total funding $351.6M per Crunchbase (via KrASIA); VentureBeat said over $450M. Valued
+    above $1B at the Series E (unicorn), so no exact valuation recorded. A June 2026 confidential
+    filing for a Hong Kong/Singapore listing is reported only by a secondary source citing
+    Bloomberg; unverified. How Eureka grounds its answers isn't documented.
+legal_name: null
+aliases:
+- Patsnap
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2007
+founded_source_ids:
+- patsnap-verdict
+founders:
+- Jeffrey Tiong
+description: Offices in Singapore and London. The $300M Series E in March 2021 was led by
+  SoftBank Vision Fund 2 and Tencent, with Sequoia China, Shun Wei Capital and Vertex Ventures.
+market:
+  jurisdictions: []
+  geographic_markets:
+  - Asia-Pacific
+  - Europe
+  - United States
+  practice_areas:
+  - ip
+  source_ids:
+  - patsnap-series-e
+product:
+  product_names:
+  - name: Eureka
+    does: AI agents for IP and R&D research, including Scout
+  - Patsnap Analytics
+  capabilities:
+  - legal_research
+  - knowledge_management
+  - due_diligence
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - patsnap-eureka
+  - patsnap-series-e
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 351600000
+  total_funding_as_of: '2021-03-16'
+  total_funding_basis: third_party_estimate
+  total_funding_source_ids:
+  - patsnap-kr
+  latest_round:
+    date: '2021-03-16'
+    round_type: series_e
+    amount_usd: 300000000
+    lead_investors:
+    - SoftBank Vision Fund 2
+    - Tencent
+    source_ids:
+    - patsnap-series-e
+    - patsnap-verdict
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

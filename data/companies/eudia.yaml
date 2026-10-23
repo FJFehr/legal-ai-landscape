@@ -1,0 +1,115 @@
+id: eudia
+name: Eudia
+legal_name: null
+aliases: []
+website: https://www.eudia.com
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2023
+headquarters:
+  city: Palo Alto
+  country: United States
+founders:
+  - Omar Haroun
+  - Ashish Agrawal
+  - David Van Reyk
+
+what_they_do: >-
+  AI platform for legal teams at Fortune 500 companies, which it calls
+  "augmented intelligence".
+what_sets_them_apart: >-
+  Most of its Series A ($75M of up to $105M) is reserved for acquisitions
+  approved by its lead investor, General Catalyst.
+what_sets_them_apart_source_ids: [eudia-series-a-verdict]
+description: null
+
+classification:
+  primary_category: general_legal_ai
+  secondary_categories: []
+  customer_segments:
+    - in_house_legal
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [general]
+  source_ids: [eudia-series-a-verdict]
+
+product:
+  product_names: []
+  capabilities: []
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: []
+
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2025-02-13
+    round_type: series_a
+    amount_usd: 30000000
+    lead_investors: [General Catalyst]
+    source_ids: [eudia-series-a-verdict]
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Series A amount recorded as the $30M paid upfront; a further $75M depends
+    on approved acquisitions. Customers named in coverage include Cargill, DHL
+    and Duracell. Founders and HQ from Dealroom and the company site.
+
+sources: []

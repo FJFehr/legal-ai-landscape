@@ -1,0 +1,140 @@
+id: free-law-project
+name: Free Law Project
+website: https://free.law
+headquarters:
+  city: Oakland
+  country: United States
+what_they_do: Nonprofit that runs CourtListener, a free, searchable and API-accessible archive
+  of US court opinions, dockets, oral arguments and judges, with a citator linking opinions;
+  and RECAP, which frees PACER court documents.
+what_sets_them_apart: 'Open legal data infrastructure rather than a product: its case law,
+  citation graph and PACER filings are available through an API and, since 2026, as connectors
+  inside Claude and ChatGPT, so AI assistants can ground answers in real case law.'
+what_sets_them_apart_source_ids:
+- flp-claude
+- flp-chatgpt
+- flp-api
+classification:
+  primary_category: legal_research
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+  - government
+  - consumers
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Nonprofit funded by donations, memberships and commercial API agreements; no funding
+    rounds. 'litigation_analytics' reflects its judge and docket data. A natural data partner
+    for any reasoning product grounded in US case law. Case-law counts differ by date (3M+
+    opinions on Wikipedia; 9M+ decisions per Free Law Project in 2026).
+legal_name: null
+aliases:
+- CourtListener
+- RECAP
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2013
+founded_source_ids:
+- flp-wikipedia
+founders:
+- Michael Lissner
+- Brian Carver
+description: A 501(c)(3) charity founded in Emeryville, California. CourtListener's case-law
+  collection covers over nine million decisions from more than 2,000 courts. Since May 2026
+  full API access, including PACER endpoints, comes with any account at basic rate limits;
+  higher limits need a membership or commercial agreement.
+market:
+  jurisdictions:
+  - United States
+  geographic_markets: []
+  practice_areas:
+  - general
+  - litigation
+  source_ids:
+  - flp-wikipedia
+  - flp-api
+product:
+  product_names:
+  - name: CourtListener
+    does: Free case law, dockets and citator, with an API
+  - name: RECAP
+    does: Free copies of PACER federal court documents
+  - name: CourtListener connectors
+    does: Case-law access inside Claude (MCP) and ChatGPT
+  capabilities:
+  - case_law_search
+  - citator
+  - legal_research
+  - litigation_analytics
+  integrations:
+  - Claude
+  - ChatGPT
+  deployment: null
+  pricing_model: other
+  public_pricing_url: null
+  source_ids:
+  - flp-wikipedia
+  - flp-claude
+  - flp-chatgpt
+  - flp-api
+approach:
+  grounding:
+  - curated_corpus
+  - citator
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: true
+  own_models: null
+  model_partners: []
+  source_ids:
+  - flp-wikipedia
+  - flp-claude
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

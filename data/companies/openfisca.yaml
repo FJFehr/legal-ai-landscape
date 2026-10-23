@@ -1,0 +1,117 @@
+id: openfisca
+name: OpenFisca
+legal_name: null
+aliases: []
+website: https://openfisca.org
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2011
+founded_source_ids: [openfisca-oecd-opsi]
+headquarters:
+  city: null
+  country: France
+founders: []
+
+what_they_do: >-
+  Free, open-source engine for writing laws and regulations as code and
+  computing them over open APIs. Governments use it for tax and benefit
+  calculators, eligibility checks and reform simulators.
+what_sets_them_apart: >-
+  The most widely used open rules-as-code engine. Users include Barcelona's
+  benefits service and the French National Assembly's LexImpact reform
+  simulator; PolicyEngine builds on it.
+what_sets_them_apart_source_ids: [openfisca-home]
+description: null
+
+classification:
+  primary_category: compliance_ip
+  secondary_categories: []
+  customer_segments:
+    - government
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [tax]
+  source_ids: [openfisca-home]
+
+product:
+  product_names: []
+  capabilities:
+    - rules_as_code
+    - tax_compliance
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [openfisca-home]
+
+approach:
+  grounding: [rules_as_code]
+  verification: [deterministic_rules]
+  reasoning_trace: null
+  owns_legal_content: false
+  own_models: null
+  model_partners: []
+  source_ids: [openfisca-home]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Open-source project, not a company. HQ country France assumed from origin
+    (French administration); the site does not say who governs it.
+    Founding year is the project start: first developed in 2011 at France Stratégie and released as free software that year; Etalab joined in 2014.
+
+sources: []

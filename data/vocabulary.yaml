@@ -1,0 +1,152 @@
+# Agreed labels. Company files, funding_rounds.csv and sources.yaml may only use
+# these values; the automated checks reject anything else. To add a label, add it
+# here in the same pull request so reviewers can see it.
+
+# Market segments (classification.primary_category / secondary_categories).
+# Mirrors the segments in legal-ai-companies.md.
+categories:
+  general_legal_ai: General-purpose legal AI platforms and assistants
+  legal_research: Legal research, databases and legal intelligence
+  contract_ai: Contract AI, CLM and due diligence
+  litigation: Litigation, e-discovery and disputes
+  practice_management: Practice management and legal operations
+  legal_services: AI-enabled legal services and law firms
+  compliance_ip: Compliance, tax, intellectual property and specialist AI
+  horizontal_ai: Horizontal AI and adjacent platforms
+
+# What the product does (product.capabilities).
+capabilities:
+  - legal_research
+  - case_law_search
+  - citator
+  - drafting
+  - document_review
+  - tabular_review
+  - contract_review
+  - due_diligence
+  - workflow_automation
+  - knowledge_management
+  - enterprise_search
+  - question_answering
+  - tax_research
+  - tax_compliance
+  - citation_verification
+  - knowledge_graph
+  - rules_as_code
+  - regulatory_mapping
+  - litigation_analytics        # Judge, court and counsel analytics; outcome prediction
+
+# Product-type families for the website's "Product type" filter. Every capability
+# above belongs to exactly one family (the checks enforce this).
+capability_groups:
+  research:
+    label: Research & citations
+    capabilities: [legal_research, case_law_search, citator, tax_research, citation_verification, litigation_analytics]
+  drafting_review:
+    label: Drafting & document review
+    capabilities: [drafting, document_review, tabular_review]
+  contracts:
+    label: Contracts & diligence
+    capabilities: [contract_review, due_diligence]
+  knowledge:
+    label: Knowledge & search
+    capabilities: [knowledge_management, enterprise_search, question_answering]
+  automation_rules:
+    label: Automation & rules
+    capabilities: [workflow_automation, rules_as_code, regulatory_mapping, tax_compliance, knowledge_graph]
+
+# Areas of law a product covers (market.practice_areas). Use general for
+# products not aimed at any one area.
+practice_areas:
+  - tax
+  - corporate
+  - commercial                # Commercial contracts and transactions
+  - finance
+  - litigation
+  - employment
+  - ip
+  - regulatory_compliance
+  - real_estate
+  - competition
+  - arbitration
+  - privacy
+  - immigration
+  - general
+
+# How answers are tied to legal sources (approach.grounding). List all that apply.
+grounding:
+  none: No documented link to legal sources
+  retrieval_citations: Retrieves documents and cites them in answers
+  curated_corpus: Answers from an edited, licensed or owned body of legal content
+  citator: Checks whether cited authorities are still good law
+  knowledge_graph: Structured graph of legal entities and their relations
+  rules_as_code: Law encoded as executable rules
+  formal_verification: Conclusions checked by a logic or proof engine
+
+# How conclusions are checked before the user relies on them (approach.verification).
+# List all that the product documents.
+verification:
+  human_review: Output is designed to be reviewed and signed off by a professional
+  self_check: A model checks or grades the answer before it is shown
+  citation_check: Checks that cited authorities exist and match the official record
+  quote_check: Checks quoted text against the source
+  support_check: Checks that a source supports the proposition it is cited for
+  deterministic_rules: Conclusions are computed by executing encoded rules
+  evidence_gating: Claims are accepted only when evidence supports them, with uncertainty tracked
+  formal_proof: Conclusions are proved by a proof engine; unproved answers are withheld
+
+# What a user can inspect afterwards (approach.reasoning_trace). Pick the highest
+# level the product documents.
+reasoning_trace:
+  none: Answer only
+  cited_answer: Answer with source citations
+  step_level_citations: Each reasoning step cites its source
+  full_trace: The full reasoning chain can be inspected
+  exportable_audit_log: The trace can be exported or kept as an audit record
+
+customer_segments:
+  - law_firms
+  - in_house_legal
+  - professional_services
+  - in_house_tax
+  - government
+  - consumers
+  - smb
+
+status: [active, acquired, closed]
+
+research_status: [not_started, in_progress, partially_verified, verified]
+
+# Funding events (capital.latest_round.round_type and funding_rounds.csv).
+round_types:
+  - pre_seed
+  - seed
+  - series_a
+  - series_b
+  - series_c
+  - series_d
+  - series_d_extension
+  - series_e
+  - series_e_extension
+  - series_f
+  - series_g
+  - growth
+  - debt
+  - acquisition
+  - ipo
+  - other
+
+valuation_types: [post_money, pre_money, estimate, unknown]
+
+# How a number is known (every metric's basis field).
+basis:
+  company_reported: Stated by the company itself
+  independently_reported: Reported by press or a filing with its own sourcing
+  third_party_estimate: Taken from a database or aggregator (e.g. Dealroom, Sacra)
+  estimate: Our own estimate; explain it in research.notes
+
+source_types: [company_website, announcement, filing, official_guidance, news, database]
+
+deployment: [saas, private_cloud, on_premise, hybrid, unknown]
+
+pricing_model: [per_user, usage, enterprise_quote, other, unknown]

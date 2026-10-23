@@ -1,0 +1,127 @@
+id: anthropic
+name: Anthropic
+legal_name: null
+aliases: []
+website: https://www.anthropic.com
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2021
+headquarters:
+  city: San Francisco
+  country: United States
+founders: []
+
+what_they_do: >-
+  Builds the Claude family of AI models. Claude for Legal adds practice-area
+  plug-ins and connectors to legal tools such as Westlaw, Box and Docusign;
+  KPMG is embedding Claude in its global tax and legal platform.
+what_sets_them_apart: >-
+  A foundation-model maker rather than a legal specialist: it trains its own
+  Claude models and reaches legal users through Claude for Legal plug-ins and
+  partners such as KPMG.
+what_sets_them_apart_source_ids: [anthropic-claude-legal-tc, anthropic-kpmg]
+description: null
+
+classification:
+  primary_category: horizontal_ai
+  secondary_categories:
+    - general_legal_ai
+  customer_segments:
+    - law_firms
+    - in_house_legal
+    - professional_services
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [general]
+  source_ids: [anthropic-claude-legal-tc]
+
+product:
+  product_names:
+    - name: "Claude"
+      does: "General-purpose AI models and assistant"
+    - name: "Claude for Legal"
+      does: "Practice-area plug-ins and connectors to Westlaw, Box and Docusign"
+    - "Cowork"
+  capabilities:
+    - legal_research
+    - drafting
+    - document_review
+    - workflow_automation
+  integrations: [Westlaw, Box, Docusign]
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [anthropic-claude-legal-tc, anthropic-kpmg]
+
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: true
+  model_partners: []
+  source_ids: [anthropic-claude-legal-tc]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-22
+  next_review_due: null
+  notes: >-
+    Horizontal AI provider, tracked for its legal and tax moves only. Funding
+    and valuation not yet recorded. The TechCrunch article does not mention
+    citation checking or tax tools; the KPMG release mentions tax agents but
+    not citations or audit trails.
+
+sources: []

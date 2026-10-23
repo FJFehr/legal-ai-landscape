@@ -1,0 +1,127 @@
+id: hebbia
+name: Hebbia
+website: https://www.hebbia.com
+headquarters:
+  city: New York
+  country: United States
+what_they_do: 'AI platform (Matrix) for analysing large document sets: agents run multi-step
+  tasks across filings, PDFs, spreadsheets and transcripts and return specific answers. Built
+  mainly for finance (hedge funds, investment banks), also used by law firms.'
+what_sets_them_apart: Agents that complete multi-step document tasks rather than chat, showing
+  the sources and steps behind each answer, aimed first at financial services.
+what_sets_them_apart_source_ids:
+- hebbia-maginative
+- hebbia-techcrunch-june
+classification:
+  primary_category: horizontal_ai
+  secondary_categories:
+  - general_legal_ai
+  customer_segments:
+  - professional_services
+  - law_firms
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Valuation ~$700M per TechCrunch, which couldn't confirm pre- or post-money. Early
+    reports put the round near $100M; the announcement said $130M (Index Ventures, GV and
+    Peter Thiel participated). CB Insights lists a 'Series B-II' (Feb 2026) with no terms.
+    Law-firm customers not named. The 'sources and steps' trace claim comes from secondary
+    coverage.
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2020
+founded_source_ids:
+- hebbia-techcrunch-june
+founders:
+- George Sivulka
+description: null
+market:
+  jurisdictions: []
+  geographic_markets:
+  - United States
+  practice_areas:
+  - finance
+  - general
+  source_ids:
+  - hebbia-techcrunch-june
+product:
+  product_names:
+  - name: Matrix
+    does: Agents for multi-step analysis across large document sets
+  capabilities:
+  - document_review
+  - tabular_review
+  - question_answering
+  - enterprise_search
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - hebbia-maginative
+  - hebbia-techcrunch-june
+approach:
+  grounding:
+  - retrieval_citations
+  verification: []
+  reasoning_trace: step_level_citations
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids:
+  - hebbia-maginative
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 161000000
+  total_funding_as_of: 2024-07
+  total_funding_basis: third_party_estimate
+  total_funding_source_ids:
+  - hebbia-sacra
+  latest_round:
+    date: '2024-07-09'
+    round_type: series_b
+    amount_usd: 130000000
+    lead_investors:
+    - Andreessen Horowitz
+    source_ids:
+    - hebbia-techcrunch-2024
+    - hebbia-lit
+  latest_valuation:
+    amount_usd: 700000000
+    date: '2024-07-09'
+    valuation_type: unknown
+    basis: independently_reported
+    source_ids:
+    - hebbia-techcrunch-2024
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

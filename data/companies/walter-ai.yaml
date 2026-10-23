@@ -1,0 +1,103 @@
+id: walter-ai
+name: Walter AI
+legal_name: null
+aliases: []
+website: https://legora.com/newsroom/legora-acquires-walter-ai-to-expand-its-agentic-platform-for-legal-teams
+status: acquired
+parent_company: Legora
+ai_native: true
+founded_year: null
+founded_source_ids: []
+headquarters:
+  city: Vancouver
+  country: Canada
+founders: []
+what_they_do: Agent-native legal AI that ran multi-step legal workflows, with document editing and iManage
+  and Outlook integrations, used by Canadian law firms such as Fasken and McCarthy Tétrault.
+what_sets_them_apart: null
+what_sets_them_apart_source_ids: []
+description: null
+classification:
+  primary_category: general_legal_ai
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: []
+  source_ids: []
+product:
+  product_names: []
+  capabilities:
+  - drafting
+  - workflow_automation
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: &id001
+  - walter-legora-press
+  - walter-fasken
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2026-03-11'
+    round_type: acquisition
+    amount_usd: null
+    lead_investors:
+    - Legora
+    source_ids: *id001
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Website points to Legora's acquisition announcement; no standalone site could be confirmed. Fasken's
+    deal notice says Walter Software sold all its assets to Legora AB. Founding year and founders not
+    yet sourced; Ryan Wilson led the team at acquisition.
+sources: []

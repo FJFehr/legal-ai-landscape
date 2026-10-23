@@ -1,0 +1,131 @@
+id: pramaana-labs
+name: Pramaana Labs
+legal_name: null
+aliases: []
+website: https://pramaanalabs.ai
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2025
+headquarters:
+  city: Palo Alto
+  country: United States
+founders:
+  - Ranjan Rajagopalan
+  - Krishnan Raghavan
+  - Sanjay Ganapathy Subramaniam
+
+what_they_do: >-
+  A verification layer for AI in rule-heavy fields, starting with tax. Experts
+  encode the rules (tax code, legal and clinical rules) in formal logic; an
+  LLM drafts answers, and a proof engine checks them against the rules,
+  returning only answers it can prove, with proof artifacts experts can
+  inspect.
+what_sets_them_apart: >-
+  Uses formal proof rather than retrieval or model self-checks: an answer is
+  released only with a machine-checkable derivation from the encoded rules.
+  Tax and statutory reasoning is its first vertical.
+what_sets_them_apart_source_ids: [pramaana-home, pramaana-techtimes]
+description: >-
+  Founded by IIT Madras alumni. Raised a $27M seed led by Khosla Ventures in
+  June 2026. Former IRS Commissioner Danny Werfel advises on tax. Coverage
+  notes the limit of the approach: a proof is only as good as the encoded
+  rules.
+
+classification:
+  primary_category: horizontal_ai
+  secondary_categories:
+    - compliance_ip
+  customer_segments:
+    - professional_services
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [tax, regulatory_compliance]
+  source_ids: [pramaana-home]
+
+product:
+  product_names:
+    - name: Domain Formalizer
+      does: Turns domain rules into formal representations a prover can check
+  capabilities:
+    - rules_as_code
+    - tax_research
+    - question_answering
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [pramaana-home]
+
+approach:
+  grounding: [rules_as_code, formal_verification]
+  verification: [formal_proof]
+  reasoning_trace: full_trace
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: [pramaana-home, pramaana-techtimes, pramaana-tnw]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2026-06-17
+    round_type: seed
+    amount_usd: 27000000
+    lead_investors: [Khosla Ventures]
+    source_ids: [pramaana-tnw, pramaana-tamradar]
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    HQ reported as Palo Alto (TAMradar), San Francisco (Tech Times) and
+    Bengaluru (one aggregator). Founded September 2025 per TAMradar. Lean is
+    named in press coverage, not on the website. No customers disclosed. Which
+    tax jurisdiction it formalizes first is not stated; the CEO's examples are
+    US.
+
+sources: []

@@ -1,0 +1,127 @@
+id: legalese
+name: Legalese
+legal_name: Legalese Pte. Ltd.
+aliases: []
+website: https://legalese.com
+status: active
+parent_company: null
+ai_native: false
+founded_year: null
+headquarters:
+  city: Singapore
+  country: Singapore
+founders:
+  - Meng Weng Wong
+  - Alexis Chun
+
+what_they_do: >-
+  Builds L4, a language for writing legislation, regulations and contract
+  terms as executable code. Rules are deployed as APIs and through an MCP
+  server, so AI agents run the rule instead of interpreting it and get a
+  yes/no answer with a full evaluation trace.
+what_sets_them_apart: >-
+  Positions encoded rules as tools for AI agents: the agent executes the rule,
+  so the answer is deterministic and comes with a trace of which conditions
+  were met.
+what_sets_them_apart_source_ids: [legalese-verification]
+description: null
+
+classification:
+  primary_category: compliance_ip
+  secondary_categories:
+    - contract_ai
+  customer_segments:
+    - government
+    - in_house_legal
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [regulatory_compliance, commercial]
+  source_ids: [legalese-verification]
+
+product:
+  product_names:
+    - name: L4
+      does: Language for writing legal rules as code
+    - name: Legalese Cloud
+      does: Hosts L4 rules as APIs and MCP tools
+  capabilities:
+    - rules_as_code
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [legalese-verification]
+
+approach:
+  grounding: [rules_as_code]
+  verification: [deterministic_rules]
+  reasoning_trace: full_trace
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: [legalese-verification]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2017-01
+    round_type: seed
+    amount_usd: 418000
+    lead_investors: [Walden International]
+    source_ids: [legalese-e27]
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Formal verification of rule sets is listed as future work, not current. L4
+    began as a Singapore Management University research programme funded by
+    the National Research Foundation. Later funding unknown. Says deployment
+    gives "a full audit trail"; mechanism not described, so reasoning_trace is
+    full_trace.
+    founded_year left null: directories disagree (2014 or 2015) and no registry record was found.
+
+sources: []

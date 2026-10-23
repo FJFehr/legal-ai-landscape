@@ -1,0 +1,118 @@
+id: formalize
+name: Formalize
+website: https://formalize.com
+headquarters:
+  city: Copenhagen
+  country: Denmark
+what_they_do: 'Governance, risk and compliance platform for European SMEs: whistleblowing,
+  GDPR, NIS2, DORA, ISO 27001 and SOC 2 compliance in one product.'
+what_sets_them_apart: Built for European SMEs rather than large enterprises, growing from
+  a whistleblowing tool into a broad compliance platform used in over 80 countries and 12+
+  languages.
+what_sets_them_apart_source_ids:
+- formalize-series-b
+classification:
+  primary_category: compliance_ip
+  secondary_categories: []
+  customer_segments:
+  - smb
+  - in_house_legal
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Series B EUR 30M (Oct 2025), EUR 50M raised in total; not converted to USD. Secondary
+    sources name Magnus Boye and Kristoffer Abell as co-founders and give the legal name Whistleblower
+    Software ApS (Crunchbase lists Aarhus). AI features are mentioned only in general terms.
+    Expanding to DACH and France.
+legal_name: null
+aliases:
+- Whistleblower Software
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2021
+founded_source_ids:
+- formalize-series-b
+founders:
+- Jakob Lilholm
+description: null
+market:
+  jurisdictions: []
+  geographic_markets:
+  - Europe
+  practice_areas:
+  - regulatory_compliance
+  - privacy
+  source_ids:
+  - formalize-series-b
+product:
+  product_names:
+  - name: Formalize
+    does: 'GRC platform: whistleblowing, GDPR, NIS2, DORA, ISO 27001'
+  capabilities:
+  - regulatory_mapping
+  - workflow_automation
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - formalize-series-b
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2025-10-28'
+    round_type: series_b
+    amount_usd: null
+    lead_investors:
+    - Acton Capital
+    - BlackFin Tech
+    source_ids:
+    - formalize-series-b
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

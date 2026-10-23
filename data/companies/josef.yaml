@@ -1,0 +1,126 @@
+id: josef
+name: Josef
+website: https://joseflegal.com
+headquarters:
+  city: Melbourne
+  country: Australia
+what_they_do: No-code platform that lets lawyers automate legal tasks themselves, from document
+  drafting to guided legal advice and triage, and publish them as tools for clients or colleagues.
+what_sets_them_apart: Built by lawyers for lawyers to automate their own expertise without
+  engineers; used by firms including Gunderson Dettmer, Clifford Chance and MinterEllison.
+what_sets_them_apart_source_ids:
+- josef-2022
+classification:
+  primary_category: practice_management
+  secondary_categories:
+  - contract_ai
+  customer_segments:
+  - law_firms
+  - in_house_legal
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: 'Founding year given as 2018 (most sources) or 2017. Rounds: ~A$1M (2019), A$2.5M
+    led by Carthona Capital (2021), A$5.2M ''pre-series'' led by OIF Ventures (2022). Tracxn
+    reports a fourth round (Dec 2024) not confirmed here. Josef Q is described by a competitor
+    as a closed-domain Q&A tool; not yet confirmed from Josef.'
+legal_name: null
+aliases:
+- Josef Legal
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2018
+founded_source_ids:
+- josef-2022
+founders:
+- Tom Dreyfus
+- Sam Flynn
+- Kirill Kliavin
+description: null
+market:
+  jurisdictions: []
+  geographic_markets:
+  - Australia
+  - United States
+  practice_areas:
+  - general
+  source_ids:
+  - josef-2022
+product:
+  product_names:
+  - name: Josef
+    does: No-code builder for legal automations and guided advice
+  - Josef Q
+  capabilities:
+  - workflow_automation
+  - rules_as_code
+  - drafting
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - josef-2022
+  - josef-2021
+approach:
+  grounding:
+  - rules_as_code
+  verification:
+  - deterministic_rules
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids:
+  - josef-2022
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 8000000
+  total_funding_as_of: 2026-08
+  total_funding_basis: third_party_estimate
+  total_funding_source_ids:
+  - iqdoc-state-2026
+  latest_round:
+    date: 2022-11
+    round_type: other
+    amount_usd: null
+    lead_investors:
+    - OIF Ventures
+    source_ids:
+    - josef-2022
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

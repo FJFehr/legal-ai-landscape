@@ -1,0 +1,135 @@
+priority,name,found_in,segment,region,reported_funding,why_this_priority,known_status,status,owner,notes
+3,Ontra,Longlist §7,§7: Private-market contract automation,United States,,research / tax / compliance focus,,todo,,
+3,PatentPal,Longlist §7,§7: Patent drafting automation,United States,,research / tax / compliance focus,,todo,,
+3,Patlytics,IQdoc Appendix A; Longlist §8b,IP & patents,USA,~$65M (IQdoc),well funded (≥$50M),,todo,,
+3,Supio,IQdoc Appendix A; Longlist §4,Litigation & PI,USA,$91M (IQdoc),well funded (≥$50M),,todo,,
+3,TrialView,IQdoc Appendix A; Longlist §8b,Litigation & PI,UK,$4.1M (IQdoc),UK,,todo,,
+3,V7 Go,Longlist §1,§1: AI document workflows (horizontal platform with legal use cases),United Kingdom,,UK,,todo,,
+2,August,Longlist §1,§1: AI-native legal workspace,United States,,,,todo,,
+2,Avvoka,IQdoc Appendix A; Longlist §8b,Contracts & in-house,UK,~£14M+ (IQdoc),UK,,todo,,
+2,BigHand,Longlist §5,§5: Legal workflow and operations,United Kingdom,,UK,,todo,,
+2,Case Status,IQdoc Appendix A; Longlist §8b,Litigation & PI,USA,~$21M (IQdoc),,,todo,,
+2,CaseMark,Longlist §1,§1: Legal document and workflow automation,United States,,,,todo,,
+2,Casepoint,Longlist §4,§4: E-discovery and review,United States,,,,todo,,
+2,Cimplifi,Longlist §4,§4: E-discovery and legal services,United States,,,,todo,,
+2,CloudNine,Longlist §4,§4: E-discovery software,United States,,,,todo,,
+2,ContractPodAi / Leah,Longlist §3,§3: Contracting and enterprise legal AI,United Kingdom,,UK,,todo,,
+2,Conveyd,IQdoc Appendix A; Longlist §8b,Real estate,UK,~£2.5M (IQdoc),UK,,todo,,
+2,Crosby,IQdoc Appendix A; Longlist §6,AI-native law firm,USA,$85.8M (IQdoc),well funded (≥$50M),,todo,,
+2,Dealstack,IQdoc Appendix A; Longlist §8b,Contracts & in-house,UK,$5.5M (IQdoc),UK,,todo,,
+2,DeepIP,IQdoc Appendix A; Longlist §8b,IP & patents,USA / France,$40M (IQdoc),,,todo,,
+2,Definely,IQdoc Appendix A; Longlist §3,Contracts & in-house,UK,~$47M (IQdoc),UK,,todo,,
+2,Diligen,Longlist §1; Longlist §3,§1: Contract analysis,Canada,,,,todo,,
+2,DISCO,Longlist §4,§4: Litigation technology and e-discovery,United States,,,,todo,,
+2,Enter,IQdoc Appendix A; Longlist §8b,Litigation & PI,Brazil,≥$43M (IQdoc),,,todo,,
+2,Epiq,Longlist §4,§4: Technology-enabled legal services,United States,,,,todo,,
+2,Exterro,Longlist §4,"§4: E-discovery, privacy, and legal governance",United States,,,,todo,,
+2,Finch,IQdoc Appendix A; Longlist §8b,Litigation & PI,USA,~$23.8M (IQdoc),,,todo,,
+2,HaystackID,Longlist §4,§4: E-discovery and forensics,United States,,,,todo,,
+2,Hona,IQdoc Appendix A; Longlist §8b,Litigation & PI,USA,~$13M (IQdoc),,,todo,,
+2,iManage,Longlist §5,§5: Document and knowledge management,United States,,reasoning-adjacent,,todo,,
+2,IPRally,IQdoc Appendix A; Longlist §8b,IP & patents,Finland,~€12M (IQdoc),,,todo,,
+2,Juro,IQdoc Appendix A; Longlist §3,Contracts & in-house,UK,~$38M (IQdoc),UK,,todo,,
+2,Justpoint,IQdoc Appendix A; Longlist §4,Litigation & PI,USA,~$6.9M (IQdoc),,Restructured: split into a non-legal entity and an Arizona ABS law firm,todo,,
+2,Keith,IQdoc Appendix A; Longlist §8b,Real estate,UK,~£2M (IQdoc),UK,,todo,,
+2,Laurel,IQdoc Appendix A; Longlist §5,Practice ops & billing,USA,~$100M (IQdoc),well funded (≥$50M),,todo,,
+2,LegalMation,IQdoc Appendix A; Longlist §8b,Litigation & PI,USA,~$15M (IQdoc),,,todo,,
+2,Manifest OS,IQdoc Appendix A; Longlist §8b,AI-native law firm,USA,$60M (IQdoc),well funded (≥$50M),,todo,,
+2,Mitratech,Longlist §5,§5: Legal and compliance management,United States,,reasoning-adjacent,,todo,,
+2,NLPatent,IQdoc Appendix A; Longlist §8b,IP & patents,Canada,$3M (IQdoc),,Renamed Clerq per IQdoc,todo,,
+2,Ordalie,Longlist §1,§1: French legal AI assistant,France,,,,todo,,
+2,Parrot,Longlist §4,§4: Remote depositions and medical-record chronologies; acquired by Filevine (May 2025),United States,,,,todo,,
+2,Purpose Legal,Longlist §4,§4: Litigation support and legal services,United States,,,,todo,,
+2,Reveal,Longlist §4,§4: AI e-discovery and investigations,United States,,,,todo,,
+2,Skribe.ai,IQdoc Appendix A; Longlist §8b,Litigation & PI,USA,$3.5M (IQdoc),,,todo,,
+2,ThoughtRiver,Longlist §3,§3: Contract risk analysis,United Kingdom,,UK,,todo,,
+2,Tradespace,IQdoc Appendix A; Longlist §8b,IP & patents,USA,~$19.5M (IQdoc),,,todo,,
+2,Turbo Law,IQdoc Appendix A; Longlist §8b,Litigation & PI,USA,$3.8M (IQdoc),,,todo,,
+1,Actionstep,Longlist §5,§5: Law-firm management,New Zealand,,,,todo,,
+1,Aderant,Longlist §5,§5: Law-firm business management,United States,,,,todo,,
+1,Agiloft,Longlist §3,§3: Contract lifecycle management,United States,,,,todo,,
+1,BlackBoiler,Longlist §3,§3: Automated contract redlining,United States,,,,todo,,
+1,Boundless,IQdoc Appendix A; Longlist §8b,Immigration,USA,~$33M (IQdoc),,,todo,,
+1,Casium,IQdoc Appendix A; Longlist §8b,Immigration,USA,$5M (IQdoc),,,todo,,
+1,Centari,IQdoc Appendix A; Longlist §8b,Contracts & in-house,USA,~$14M (IQdoc),,,todo,,
+1,Chamelio,IQdoc Appendix A; Longlist §8b,Contracts & in-house,USA,$10M (IQdoc),,,todo,,
+1,DiliTrust,Longlist §5,§5: Corporate governance and legal management,France,,,,todo,,
+1,Dioptra,Longlist §3,§3: AI contract redlining; acquired by Icertis (November 2025),United States,,,,todo,,
+1,Docusign / IAM,Longlist §3,§3: Intelligent agreement management,United States,,,,todo,,
+1,DoNotPay,IQdoc Appendix A; Longlist §8b,Consumer & small law,USA,~$27.5M (IQdoc),,,todo,,
+1,Elevate,Longlist §5,§5: Legal operations and technology-enabled services,United States,,,,todo,,
+1,Empathy,Longlist §6,§6: Estate administration and support,United States,,,,todo,,
+1,Evisort / Workday,Longlist §3,§3: Contract intelligence; acquired by Workday,United States,,,Acquired by Workday (2024); record as acquired,todo,,
+1,Flank,IQdoc Appendix A; Longlist §8b,Contracts & in-house,Germany,$10M (IQdoc),,Renamed per IQdoc; check current name,todo,,
+1,Gavel,Longlist §3,§3: Document automation and legal workflows,United States,,,,todo,,
+1,General Legal,IQdoc Appendix A; Longlist §8b,AI-native law firm,USA,$11.5M (IQdoc),,,todo,,
+1,Hello Divorce,IQdoc Appendix A; Longlist §8b,Consumer & small law,USA,~$5.8M (IQdoc),,,todo,,
+1,Lawmatics,Longlist §5,§5: Legal CRM and intake,United States,,,,todo,,
+1,Lawpath,Longlist §6,§6: Online legal services for businesses,Australia,,,,todo,,
+1,LawVu,Longlist §3,§3: In-house legal workspace,New Zealand,,,,todo,,
+1,LEAP Legal Software,Longlist §5,§5: Law-firm practice management,Australia,,,,todo,,
+1,LegalFly,IQdoc Appendix A; Longlist §8b,Contracts & in-house,Belgium,~€15M (IQdoc),,,todo,,
+1,LegalZoom,Longlist §6,§6: Online legal services and business formation,United States,,,,todo,,
+1,LinkSquares,Longlist §3,§3: Contract intelligence and CLM,United States,,,,todo,,
+1,Litify,Longlist §5,§5: Legal matter and case management,United States,,,,todo,,
+1,Marveri,IQdoc Appendix A; Longlist §8b,Contracts & in-house,USA,$3.5M (IQdoc),,,todo,,
+1,Moritz,IQdoc Appendix A; Longlist §8b,AI-native law firm,USA,$9M (IQdoc),,,todo,,
+1,MyCase,Longlist §5,§5: Practice management,United States,,,,todo,,
+1,NetDocuments,Longlist §5,§5: Cloud document management and AI,United States,,,,todo,,
+1,Nexl,IQdoc Appendix A; Longlist §5,Practice ops & billing,Australia,~$23M (IQdoc),,,todo,,
+1,Onit,Longlist §5,§5: Enterprise legal operations,United States,,,,todo,,
+1,Pincites,Longlist §3,§3: Contract redlining in Word; acquired by Filevine (December 2025),United States,,,,todo,,
+1,Pocketlaw,IQdoc Appendix A; Longlist §8b,Contracts & in-house,Sweden,~$17M (IQdoc),,Renamed Miramis per IQdoc,todo,,
+1,PointOne,IQdoc Appendix A; Longlist §8b,Practice ops & billing,USA,$16M (IQdoc),,,todo,,
+1,Priori,Longlist §6,§6: Legal talent marketplace,United States,,,,todo,,
+1,Rocket Lawyer,Longlist §6,§6: Digital legal services,United States,,,,todo,,
+1,Sandstone,IQdoc Appendix A; Longlist §8b,Contracts & in-house,USA,$40M (IQdoc),,,todo,,
+1,Sirion,Longlist §3,§3: Enterprise contract management,United States,,,,todo,,
+1,Smokeball,Longlist §5,§5: Practice management and automation,Australia / United States,,,,todo,,
+1,Streamline AI,IQdoc Appendix A; Longlist §8b,Contracts & in-house,USA,$14M (IQdoc),,,todo,,
+1,Syntracts,IQdoc Appendix A; Longlist §8b,Contracts & in-house,USA,$5.3M (IQdoc),,,todo,,
+1,TermScout,IQdoc Appendix A; Longlist §8b,Contracts & in-house,USA,~$6.3M (IQdoc),,,todo,,
+1,Tomorro,IQdoc Appendix A; Longlist §8b,Contracts & in-house,France,~€25M+ (IQdoc),,Renamed per IQdoc; check current name,todo,,
+1,Trust & Will,Longlist §6,§6: Estate-planning technology,United States,,,,todo,,
+1,UpCounsel,Longlist §6,§6: Business legal services marketplace,United States,,,,todo,,
+1,Zuva,IQdoc Appendix A; Longlist §8b,Contracts & in-house,Canada,~$15.8M (IQdoc),,,todo,,
+0,Della AI,IQdoc Appendix A; Longlist §8b,Contracts & in-house,France / UK,$2.5M (IQdoc),UK,Acquired; domain parked per IQdoc,todo,,
+0,Fileread,IQdoc Appendix A; Longlist §8b,Litigation & PI,USA,$6M (IQdoc),,Quiet / low visibility per IQdoc,todo,,
+0,Klarity,IQdoc Appendix A; Longlist §8b,Contracts & in-house,USA,~$90M (IQdoc),well funded (≥$50M),Renamed Within; left the legal market per IQdoc,todo,,
+0,LawGeex,IQdoc Appendix A; Longlist §1; Longlist §3,Contracts & in-house,Israel,~$42M (IQdoc),,Defunct brand per IQdoc,todo,,
+0,Soxton,IQdoc Appendix A; Longlist §8b,AI-native law firm,UK,$2.5M (IQdoc),UK,Quiet / low visibility per IQdoc,todo,,
+5,CUBE,Acquirer of 4CRisk.ai (source fourc-cube),Automated regulatory intelligence (RegPlatform),United Kingdom,,"research / tax / compliance focus, reasoning-adjacent, UK",Backed by Hg; acquired 4CRisk.ai in Feb 2026,done,legal-ai-landscape-bb,Added as data/companies/cube.yaml
+4,4CRisk.ai,Longlist §7,§7: Regulatory intelligence and compliance AI,United States,,"research / tax / compliance focus, reasoning-adjacent",,done,legal-ai-landscape-bb,Added as data/companies/4crisk.yaml
+4,Accordance,Longlist §8a,§8a: AI accounting and tax workflows,United States,,"research / tax / compliance focus, reasoning-adjacent",,done,legal-ai-landscape-bb,Added as data/companies/accordance.yaml
+4,Bloomberg Tax,Longlist §8a,§8a: Tax research with AI Assistant (US-focused),United States,,"research / tax / compliance focus, reasoning-adjacent",,done,legal-ai-landscape-bb,Added as data/companies/bloomberg-tax.yaml
+4,CaseMine,Longlist §2,§2: AI legal research,India,,"research / tax / compliance focus, reasoning-adjacent",,done,legal-ai-landscape-bb,Added as data/companies/casemine.yaml
+4,Clarivate,Longlist §7,§7: IP intelligence and legal information,United Kingdom / United States,,"research / tax / compliance focus, UK",,done,legal-ai-landscape-bb,Added as data/companies/clarivate.yaml
+4,CourtListener / Free Law Project,Longlist §2,§2: Nonprofit open legal data and research infrastructure,United States,,"research / tax / compliance focus, reasoning-adjacent",,done,legal-ai-landscape-bb,Added as data/companies/free-law-project.yaml
+4,Descrybe.ai,Longlist §2,§2: AI legal research,United States,,"research / tax / compliance focus, reasoning-adjacent",,done,legal-ai-landscape-bb,Added as data/companies/descrybe.yaml
+4,Docket Alarm,Longlist §7,§7: Litigation analytics and court data,United States,,"research / tax / compliance focus, reasoning-adjacent",,done,legal-ai-landscape-bb,Added as data/companies/docket-alarm.yaml
+4,Formalize,Longlist §7,§7: Compliance management,Denmark,,"research / tax / compliance focus, reasoning-adjacent",,done,legal-ai-landscape-bb,Added as data/companies/formalize.yaml
+4,Judicata,Longlist §2,§2: Legal analytics; acquired by Fastcase,United States,,"research / tax / compliance focus, reasoning-adjacent",Acquired by Fastcase; record as acquired,done,legal-ai-landscape-bb,Added as data/companies/judicata.yaml
+4,Juno,Longlist §8a,§8a: AI tax-return preparation and review,United States,,"research / tax / compliance focus, reasoning-adjacent",,done,legal-ai-landscape-bb,Added as data/companies/juno.yaml
+4,Lefebvre Dalloz / GenIA-L,Longlist §2,§2: Legal publishing and AI research,France,,"research / tax / compliance focus, reasoning-adjacent",,done,legal-ai-landscape-bb,Added as data/companies/lefebvre-dalloz.yaml
+4,Manupatra,Longlist §2,§2: Legal research and analytics,India,,"research / tax / compliance focus, reasoning-adjacent",,done,legal-ai-landscape-bb,Added as data/companies/manupatra.yaml
+4,MarqVision,IQdoc Appendix A; Longlist §7,IP & patents,USA / Korea,~$85M (IQdoc),"research / tax / compliance focus, well funded (≥$50M)",,done,legal-ai-landscape-bb,Added as data/companies/marqvision.yaml
+4,PatSnap,Longlist §7,§7: Patent intelligence and R&D analytics,Singapore,,"research / tax / compliance focus, reasoning-adjacent",,done,legal-ai-landscape-bb,Added as data/companies/patsnap.yaml
+4,Predictice,Longlist §2,§2: Legal analytics and research,France,,"research / tax / compliance focus, reasoning-adjacent",,done,legal-ai-landscape-bb,Added as data/companies/predictice.yaml
+4,TaxGPT,Longlist §8a,§8a: AI tax assistant for accounting firms,United States,,"research / tax / compliance focus, reasoning-adjacent",,done,legal-ai-landscape-bb,Added as data/companies/taxgpt.yaml
+4,Wolters Kluwer,Longlist §2; Longlist §8a,§2: Legal and regulatory information | §8a: Tax and accounting information; check current UK tax-AI presence,Netherlands,,"research / tax / compliance focus, reasoning-adjacent",,done,legal-ai-landscape-bb,Added as data/companies/wolters-kluwer.yaml
+4,Xapien,Longlist §7,§7: AI due diligence and investigations,United Kingdom,,"research / tax / compliance focus, UK",,done,legal-ai-landscape-bb,Added as data/companies/xapien.yaml
+3,Aavalynx,IQdoc Appendix A; Longlist §8b,Litigation & PI,UK,~£1.5M (IQdoc),UK,,done,legal-ai-landscape-bb,Added as data/companies/aavalynx.yaml
+3,Alt Legal,Longlist §7,§7: Trademark management,United States,,research / tax / compliance focus,,done,legal-ai-landscape-bb,Added as data/companies/alt-legal.yaml
+3,Anaqua,Longlist §7,§7: Intellectual-property management,United States,,research / tax / compliance focus,,done,legal-ai-landscape-bb,Added as data/companies/anaqua.yaml
+3,Athennian,IQdoc Appendix A; Longlist §7,Practice ops & billing,Canada,~$41M (IQdoc),research / tax / compliance focus,,done,legal-ai-landscape-bb,Added as data/companies/athennian.yaml
+3,Courtroom5,Longlist §7,§7: Tools for self-represented litigants,United States,,research / tax / compliance focus,,done,legal-ai-landscape-bb,Added as data/companies/courtroom5.yaml
+3,Docketwise,Longlist §7,§7: Immigration-law software,United States,,research / tax / compliance focus,,done,legal-ai-landscape-bb,Added as data/companies/docketwise.yaml
+3,Genie AI,IQdoc Appendix A; Longlist §1; Longlist §3,Contracts & in-house,UK,~$22M (IQdoc),UK,,done,legal-ai-landscape-bb,Added as data/companies/genie-ai.yaml
+3,Glean,Longlist §8,§8: Enterprise search and knowledge assistants,United States,,reasoning-adjacent,,done,legal-ai-landscape-bb,Added as data/companies/glean.yaml
+3,Hebbia,Longlist §8,§8: AI research and document analysis for knowledge workers,United States,,reasoning-adjacent,,done,legal-ai-landscape-bb,Added as data/companies/hebbia.yaml
+3,Indian Kanoon,Longlist §2,§2: Indian legal search,India,,research / tax / compliance focus,,done,legal-ai-landscape-bb,Added as data/companies/indian-kanoon.yaml
+3,LawDroid,Longlist §2,§2: Legal AI assistants and automation,United States,,research / tax / compliance focus,,done,legal-ai-landscape-bb,Added as data/companies/lawdroid.yaml
+3,Nuix,Longlist §4,§4: Investigations and unstructured-data analytics,Australia,,reasoning-adjacent,,done,legal-ai-landscape-bb,Added as data/companies/nuix.yaml
+3,Orbital,IQdoc Appendix A; Longlist §3,Real estate | §3: Real-estate legal due diligence,UK,$75M (IQdoc),"UK, well funded (≥$50M)",Formerly Orbital Witness; renamed Orbital per IQdoc,done,legal-ai-landscape-bb,Added as data/companies/orbital.yaml
+3,Summize,IQdoc Appendix A; Longlist §3,Contracts & in-house,UK,$50M+ (IQdoc),"UK, well funded (≥$50M)",,done,legal-ai-landscape-bb,Added as data/companies/summize.yaml
+2,Newcode,IQdoc Appendix A; Longlist §8b,Firm platform,Norway,~$20M (IQdoc),,,done,legal-ai-landscape-bb,Added as data/companies/newcode.yaml

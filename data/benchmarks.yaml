@@ -1,0 +1,1032 @@
+# Legal AI benchmarks: what each tests, who builds and marks it, how it is scored, and
+# where to find its paper, dataset, code and leaderboard. Facts only, from each
+# benchmark's own paper or page (October 2026); every link was checked to resolve to
+# the named benchmark. Popularity counts are written by scripts/benchmark_popularity.py.
+#
+# category:    reasoning_qa | statutes_tax | contracts | classification | retrieval_citation | practice_agents
+# run_by_type: vendor (a company selling legal AI) | independent (third-party evaluator) | academic
+# measures:    models (base LLMs or agents) | products (tools you can buy)
+# finding_from: iqdoc (IQdoc's review, source iqdoc-benchmarks) | paper | leaderboard | announcement
+# evaluation.methods: ids from evaluation_methods below
+# evaluation.scores_reasoning: true if the reasoning, evidence or intermediate steps are graded,
+#              not only the final answer
+# company_id:  the builder's record in data/companies/, if it has one
+
+benchmarks:
+  # ---------------- Reasoning and question answering ----------------
+  - id: legalbench
+    name: LegalBench
+    category: reasoning_qa
+    run_by: Stanford and collaborators (Guha et al.)
+    run_by_type: academic
+    measures: models
+    year: 2023
+    jurisdictions: [United States]
+    languages: [English]
+    size: "162 tasks"
+    scope: "Six types of legal reasoning (issue-spotting, rule-recall, rule-application, rule-conclusion, interpretation, rhetorical understanding), built by legal professionals"
+    finding: "Top model 88.6%, with the top eight within about 2.5 points; IQdoc calls it saturating"
+    finding_from: iqdoc
+    in_iqdoc: true
+    evaluation:
+      methods: [exact_match, f1, expert_human, reasoning_scored]
+      grader: "Automatic for classification; a law-trained person for rule-application and rule_qa"
+      unit: item
+      scores_reasoning: true
+      notes: "Classification is scored by exact match with balanced accuracy, multi-answer tasks by F1. Rule-application answers are graded by hand for both correctness and analysis, against a published grading guide."
+    popularity: {citations: 554, hf_downloads: 25940, hf_likes: 197, github_stars: 649, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2308.11462
+      dataset: https://huggingface.co/datasets/nguha/legalbench
+      code: https://github.com/HazyResearch/legalbench
+      leaderboard: https://www.vals.ai/benchmarks/legal_bench
+      site: https://hazyresearch.stanford.edu/legalbench
+
+  - id: lexam
+    name: LEXam
+    category: reasoning_qa
+    run_by: Academic group (ICLR 2026)
+    run_by_type: academic
+    measures: models
+    year: 2025
+    jurisdictions: [Switzerland, International]
+    languages: [English, German]
+    size: "7,537 questions from 340 law exams"
+    scope: "Law-school exam questions across 116 courses; open questions come with guidance on the expected reasoning (issue spotting, rule recall, rule application)"
+    finding: "Models struggle most with open questions that need structured, multi-step legal reasoning"
+    finding_from: paper
+    in_iqdoc: true
+    evaluation:
+      methods: [exact_match, llm_judge, reasoning_scored]
+      grader: "LLM-judge ensemble (minimum of GPT-4o, Qwen3-32B and DeepSeek-V3), validated against three legal experts"
+      unit: item
+      scores_reasoning: true
+      notes: "Open answers are graded on adherence to the doctrinal structure of the professor's model answer and penalised for fabricated or incorrect citations. Multiple-choice questions are scored by accuracy."
+    popularity: {citations: 58, hf_downloads: 1575, hf_likes: 72, github_stars: 38, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2505.12864
+      dataset: https://huggingface.co/datasets/LEXam-Benchmark/LEXam
+      code: https://github.com/LEXam-Benchmark/LEXam
+
+  - id: jec-qa
+    name: JEC-QA
+    category: reasoning_qa
+    run_by: Tsinghua University (Zhong et al.)
+    run_by_type: academic
+    measures: models
+    year: 2019
+    jurisdictions: [China]
+    languages: [Chinese]
+    size: "Questions from China's National Judicial Examination"
+    scope: "Multiple-choice questions from the exam lawyers and judges must pass; answering needs retrieval and logical reasoning"
+    finding: "Best models about 28% accuracy, against 81% for skilled humans and 64% for unskilled humans"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [exact_match]
+      grader: Automatic
+      unit: item
+      scores_reasoning: false
+    popularity: {citations: 242, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/1911.12011
+      site: http://jecqa.thunlp.org/
+
+  - id: casehold
+    name: CaseHOLD
+    category: reasoning_qa
+    run_by: Stanford (Zheng, Guha et al.)
+    run_by_type: academic
+    measures: models
+    year: 2021
+    jurisdictions: [United States]
+    languages: [English]
+    size: "53,000+ multiple-choice questions"
+    scope: "Pick the holding of a cited case from five choices"
+    finding: "A BiLSTM baseline reaches only 0.4 F1; built to be hard enough that legal pretraining measurably helps"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [f1]
+      grader: Automatic
+      unit: item
+      scores_reasoning: false
+      notes: "Macro-F1, averaged over 10 folds."
+    popularity: {citations: 404, hf_downloads: 2974, hf_likes: 26, github_stars: 98, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2104.08671
+      dataset: https://huggingface.co/datasets/casehold/casehold
+      code: https://github.com/reglab/casehold
+
+  - id: coliee
+    name: COLIEE
+    category: reasoning_qa
+    run_by: COLIEE organisers (annual competition)
+    run_by_type: academic
+    measures: models
+    year: 2026
+    jurisdictions: [Canada, Japan]
+    languages: [English, Japanese]
+    size: "Five tasks in the 2026 edition"
+    scope: "Case-law retrieval and entailment (Federal Court of Canada) and statute retrieval and entailment (Japanese Civil Code), plus a tort-law task"
+    finding: "Long-running shared task; the 2026 edition is the 13th"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [f1, exact_match]
+      grader: Automatic
+      unit: query
+      scores_reasoning: false
+      notes: "Retrieval is scored with F2 (weighting recall); entailment by the share of correct answers."
+    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    links:
+      site: https://coliee.org
+      paper: https://link.springer.com/article/10.1007/s12626-023-00152-0
+
+  - id: lawbench
+    name: LawBench
+    category: reasoning_qa
+    run_by: Fei et al. (OpenCompass)
+    run_by_type: academic
+    measures: models
+    year: 2023
+    jurisdictions: [China]
+    languages: [Chinese]
+    size: "20 tasks"
+    scope: "Legal knowledge at three levels: memorisation, understanding and application"
+    finding: "Of 51 LLMs tested, GPT-4 led by a significant margin; legal fine-tuning helped only somewhat"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [exact_match, f1, text_overlap]
+      grader: Automatic
+      unit: item
+      scores_reasoning: false
+      notes: "A metric per task: accuracy, F1, soft-F1, ROUGE-L or normalised log-distance for sentence length. Also reports an abstention rate: how often no answer can be extracted."
+    popularity: {citations: 173, hf_downloads: null, hf_likes: null, github_stars: 456, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2309.16289
+      code: https://github.com/open-compass/LawBench
+
+  - id: lexeval
+    name: LexEval
+    category: reasoning_qa
+    run_by: Tsinghua University (Li et al., NeurIPS 2024)
+    run_by_type: academic
+    measures: models
+    year: 2024
+    jurisdictions: [China]
+    languages: [Chinese]
+    size: "23 tasks, 14,150 questions"
+    scope: "Legal cognitive abilities from existing datasets, exams and expert-annotated data, including legal ethics"
+    finding: "38 open-source and commercial LLMs evaluated"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [exact_match, text_overlap]
+      grader: Automatic
+      unit: item
+      scores_reasoning: false
+      notes: "Accuracy for multiple choice (most tasks are converted to it); ROUGE-L for generation. The authors note ROUGE-L may not fully capture legal performance."
+    popularity: {citations: 51, hf_downloads: null, hf_likes: null, github_stars: 108, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2409.20288
+      code: https://github.com/CSHaitao/LexEval
+
+  - id: laiw
+    name: LAiW
+    category: reasoning_qa
+    run_by: Academic group (Dai et al.)
+    run_by_type: academic
+    measures: models
+    year: 2023
+    jurisdictions: [China]
+    languages: [Chinese]
+    size: "14 tasks in three levels"
+    scope: "Organised by the syllogism of legal practice: basic information retrieval, legal foundation inference, complex legal application"
+    finding: "LLMs seem to handle complex legal application yet do poorly on some basic tasks"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [exact_match, f1, text_overlap, expert_human]
+      grader: "Automatic, plus legal experts on two generation tasks"
+      unit: item
+      scores_reasoning: false
+      notes: "Accuracy, F1 and MCC for classification; ROUGE for generation. Experts compare model outputs with reference answers (win rate) for judicial reasoning generation and consultation."
+    popularity: {citations: 24, hf_downloads: null, hf_likes: null, github_stars: 91, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2310.05620
+      code: https://github.com/Dai-shen/LAiW
+
+  - id: plawbench
+    name: PLawBench
+    category: reasoning_qa
+    run_by: Academic group (ACL 2026)
+    run_by_type: academic
+    measures: models
+    year: 2026
+    jurisdictions: [China]
+    languages: [Chinese]
+    size: "850 questions, ~12,500 rubric items"
+    scope: "Real legal practice: public consultation, case analysis and document generation"
+    finding: "Built to test the ambiguity and reasoning of real practice that standardised benchmarks miss"
+    finding_from: paper
+    in_iqdoc: true
+    evaluation:
+      methods: [rubric_partial, llm_judge, reasoning_scored]
+      grader: "LLM judge (chosen for the highest agreement with three human experts)"
+      unit: rubric criterion
+      scores_reasoning: true
+      notes: "Case analysis is scored on conclusion, facts, reasoning and statutes; credit for reasoning is given only when the response follows a correct logical sequence. Score = points earned / points available."
+    popularity: {citations: 18, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2601.16669
+
+  - id: il-tur
+    name: IL-TUR
+    category: reasoning_qa
+    run_by: IIT Kanpur Exploration Lab (Joshi et al., ACL 2024)
+    run_by_type: academic
+    measures: models
+    year: 2024
+    jurisdictions: [India]
+    languages: [English, Hindi, "9 Indian languages"]
+    size: "8 tasks"
+    scope: "Indian legal text: entity recognition, rhetorical roles, judgment prediction with explanation, bail prediction, statute identification, prior case retrieval, summarisation, translation"
+    finding: "Baselines, including LLMs, leave a clear gap to the ground truth"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [f1, text_overlap]
+      grader: Automatic
+      unit: item
+      scores_reasoning: false
+      notes: "Macro-F1 for most tasks; ROUGE-L and BERTScore for summaries; BLEU, GLEU and chrF++ for translation."
+    popularity: {citations: 51, hf_downloads: 522, hf_likes: 31, github_stars: null, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2407.05399
+      dataset: https://huggingface.co/datasets/Exploration-Lab/IL-TUR
+      leaderboard: https://exploration-lab.github.io/IL-TUR/
+
+  # ---------------- Statutes and tax ----------------
+  - id: sara
+    name: SARA (StAtutory Reasoning Assessment)
+    category: statutes_tax
+    run_by: Johns Hopkins University (Holzenberger, Blair-Stanek, Van Durme)
+    run_by_type: academic
+    measures: models
+    year: 2020
+    jurisdictions: [United States]
+    languages: [English]
+    size: "Hand-written cases on rules from the US tax code"
+    scope: "Apply rules from the Internal Revenue Code to facts: entailment questions and numeric questions (how much tax is owed)"
+    finding: "Machine reading models perform poorly out of the box; a hand-built Prolog system solves the task fully"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [exact_match]
+      grader: Automatic
+      unit: item
+      scores_reasoning: false
+      notes: "Ships a Prolog encoding of the statutes. LegalBench includes SARA as sara_entailment and sara_numeric."
+    popularity: {citations: 102, hf_downloads: null, hf_likes: null, github_stars: 17, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2005.05257
+      code: https://github.com/SgfdDttt/sara
+      site: https://nlp.jhu.edu/law/sara
+
+  - id: taxcalcbench
+    name: TaxCalcBench
+    category: statutes_tax
+    run_by: Column Tax
+    run_by_type: vendor
+    measures: models
+    year: 2025
+    jurisdictions: [United States]
+    languages: [English]
+    size: "51 federal returns (Tax Year 2024)"
+    scope: "Calculate a US federal personal income tax return from complete inputs"
+    finding: "Best model (Gemini 2.5 Pro) gets 32.35% of returns exactly right; models misuse tax tables, miscalculate and misjudge eligibility"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [all_pass, exact_match]
+      grader: Automatic
+      unit: whole task
+      scores_reasoning: false
+      notes: "Strict: a return counts only if every evaluated line matches to the dollar. Also reports a lenient ±$5 score and per-line accuracy."
+    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: 138, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2507.16126
+      code: https://github.com/column-tax/tax-calc-bench
+      leaderboard: https://taxcalcbench.ai
+
+  - id: stanford-statutory-surveys
+    name: "Benchmarking Legal RAG: AI statutory surveys"
+    category: statutes_tax
+    run_by: Stanford (Afane, Hariri, Ouyang and Ho)
+    run_by_type: academic
+    measures: products
+    year: 2026
+    jurisdictions: [United States]
+    languages: [English]
+    size: "State unemployment-insurance statutes"
+    scope: "Commercial legal research tools against the authors' STARA system on a Department of Labor survey of state law (ACM CS&Law 2026)"
+    finding: "Westlaw AI 58% and Lexis+ AI 64%; STARA 83% (92% after correcting errors in the reference survey)"
+    finding_from: paper
+    in_iqdoc: true
+    note: "IQdoc compares Westlaw and Lexis with a '70% generic retrieval baseline'. In the paper, 70% is standard RAG on Boolean tasks from prior work, not a baseline measured in this study."
+    evaluation:
+      methods: [exact_match, f1, expert_human]
+      grader: "Automatic against the DOL survey; authors manually checked disagreements"
+      unit: item
+      scores_reasoning: false
+      notes: "Binary True/False labels scored by accuracy, precision, recall and F1. Manual review found most of STARA's flagged errors were gaps in the expert survey itself."
+    popularity: {citations: 3, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2603.03300
+
+  # ---------------- Classification and language understanding ----------------
+  - id: lexglue
+    name: LexGLUE
+    category: classification
+    run_by: Chalkidis et al.
+    run_by_type: academic
+    measures: models
+    year: 2021
+    jurisdictions: [European Union, United States, International]
+    languages: [English]
+    size: "7 datasets"
+    scope: "ECtHR (two tasks), SCOTUS, EUR-LEX, LEDGAR, UNFAIR-ToS and CaseHOLD, evaluated in one standard way"
+    finding: "Legal-oriented models consistently improve on generic ones across multiple tasks"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [f1]
+      grader: Automatic
+      unit: item
+      scores_reasoning: false
+      notes: "Micro-F1 and macro-F1 per task."
+    popularity: {citations: 644, hf_downloads: 36102, hf_likes: 85, github_stars: 273, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2110.00976
+      dataset: https://huggingface.co/datasets/coastalcph/lex_glue
+      code: https://github.com/coastalcph/lex-glue
+
+  - id: lextreme
+    name: LEXTREME
+    category: classification
+    run_by: University of Bern and collaborators (Niklaus et al.)
+    run_by_type: academic
+    measures: models
+    year: 2023
+    jurisdictions: [Europe, Brazil, Ukraine]
+    languages: ["24 languages"]
+    size: "11 datasets"
+    scope: "Multilingual legal classification and named-entity tasks, including judgment prediction, topic classification and unfair terms"
+    finding: "Best baseline (XLM-R large) scores 61.3, leaving ample room for improvement"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [f1]
+      grader: Automatic
+      unit: item
+      scores_reasoning: false
+      notes: "Macro-F1 on every dataset; the LEXTREME score is the harmonic mean of a dataset aggregate and a language aggregate."
+    popularity: {citations: 130, hf_downloads: 540, hf_likes: 23, github_stars: 24, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2301.13126
+      dataset: https://huggingface.co/datasets/joelniklaus/lextreme
+      code: https://github.com/JoelNiklaus/LEXTREME
+
+  - id: multieurlex
+    name: MultiEURLEX
+    category: classification
+    run_by: Chalkidis, Fergadiotis and Androutsopoulos
+    run_by_type: academic
+    measures: models
+    year: 2021
+    jurisdictions: [European Union]
+    languages: ["23 EU languages"]
+    size: "65,000 EU laws"
+    scope: "Multi-label topic classification of EU laws with EUROVOC labels; a testbed for zero-shot cross-lingual transfer"
+    finding: "Fine-tuning in one language causes catastrophic forgetting of multilingual knowledge; adapters and partial fine-tuning help"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [ranking]
+      grader: Automatic
+      unit: item
+      scores_reasoning: false
+      notes: "Mean R-Precision (mRP)."
+    popularity: {citations: 171, hf_downloads: 2044, hf_likes: 46, github_stars: null, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2109.00904
+      dataset: https://huggingface.co/datasets/coastalcph/multi_eurlex
+
+  - id: swiss-judgment-prediction
+    name: Swiss-Judgment-Prediction
+    category: classification
+    run_by: University of Bern and collaborators (Niklaus, Chalkidis, Stürmer)
+    run_by_type: academic
+    measures: models
+    year: 2021
+    jurisdictions: [Switzerland]
+    languages: [German, French, Italian]
+    size: "85,000 cases (2000–2020)"
+    scope: "Predict the outcome of Federal Supreme Court of Switzerland cases"
+    finding: "Hierarchical BERT is best, at about 68–70% macro-F1 in German and French"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [f1]
+      grader: Automatic
+      unit: item
+      scores_reasoning: false
+      notes: "Macro-F1."
+    popularity: {citations: 114, hf_downloads: 471, hf_likes: 18, github_stars: null, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2110.00806
+      dataset: https://huggingface.co/datasets/rcds/swiss_judgment_prediction
+
+  - id: fairlex
+    name: FairLex
+    category: classification
+    run_by: Chalkidis et al.
+    run_by_type: academic
+    measures: models
+    year: 2022
+    jurisdictions: [Council of Europe, United States, Switzerland, China]
+    languages: [English, German, French, Italian, Chinese]
+    size: "4 datasets"
+    scope: "Fairness of legal models across gender, age, region, language and legal area"
+    finding: "Group disparities are common, and no fine-tuning technique reliably removes them"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [f1]
+      grader: Automatic
+      unit: item
+      scores_reasoning: false
+      notes: "Average macro-F1 across groups, group disparity, and worst-group macro-F1."
+    popularity: {citations: 78, hf_downloads: 313, hf_likes: 9, github_stars: 16, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2203.07228
+      dataset: https://huggingface.co/datasets/coastalcph/fairlex
+      code: https://github.com/coastalcph/fairlex
+
+  - id: multi-legal-bench
+    name: Multi-Legal-Bench
+    category: classification
+    run_by: Academic group
+    run_by_type: academic
+    measures: models
+    year: 2026
+    jurisdictions: [France, Netherlands, Poland, Czech Republic, Lithuania, Ukraine]
+    languages: [French, Dutch, Polish, Czech, Lithuanian, Ukrainian]
+    size: "Identical tasks over five national court registries"
+    scope: "Court-type, judgment-form and outcome classification built from court-registry metadata"
+    finding: "Label leakage: a keyword scan with no model scores 96% on Dutch judgment-form classification against a 50% majority baseline"
+    finding_from: paper
+    in_iqdoc: true
+    evaluation:
+      methods: [exact_match]
+      grader: Automatic
+      unit: item
+      scores_reasoning: false
+      notes: "Cohen's κ (chance-corrected) as the primary measure, with accuracy beside it; nine models in the main evaluation."
+    popularity: {citations: 0, hf_downloads: 518, hf_likes: 0, github_stars: null, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2605.29738
+      dataset: https://huggingface.co/datasets/overthelex/multi-legal-bench
+
+  - id: cail2018
+    name: CAIL2018
+    category: classification
+    run_by: Chinese AI and Law Challenge (Xiao, Zhong et al.)
+    run_by_type: academic
+    measures: models
+    year: 2018
+    jurisdictions: [China]
+    languages: [Chinese]
+    size: "2.6 million criminal cases"
+    scope: "Predict applicable law articles, charges and prison terms from case facts (Supreme People's Court)"
+    finding: "Prison-term prediction remains the hardest part"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [exact_match, f1]
+      grader: Automatic
+      unit: item
+      scores_reasoning: false
+    popularity: {citations: 399, hf_downloads: null, hf_likes: null, github_stars: 90, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/1807.02478
+      code: https://github.com/china-ai-law-challenge/CAIL2018
+
+  # ---------------- Contracts ----------------
+  - id: cuad
+    name: CUAD (Contract Understanding Atticus Dataset)
+    category: contracts
+    run_by: The Atticus Project
+    run_by_type: academic
+    measures: models
+    year: 2021
+    jurisdictions: [United States]
+    languages: [English]
+    size: "500+ contracts, 41 clause types, 13,000+ annotations"
+    scope: "Contract review: find the clauses a lawyer needs to see"
+    finding: "Transformer models show nascent performance, strongly affected by model design and training data size"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [ranking]
+      grader: Automatic
+      unit: item
+      scores_reasoning: false
+      notes: "Area under the precision-recall curve (AUPR), and precision at 80% and 90% recall."
+    popularity: {citations: 416, hf_downloads: 14369, hf_likes: 50, github_stars: 574, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2103.06268
+      dataset: https://huggingface.co/datasets/theatticusproject/cuad
+      code: https://github.com/TheAtticusProject/cuad
+      site: https://www.atticusprojectai.org/cuad
+
+  - id: maud
+    name: MAUD (Merger Agreement Understanding Dataset)
+    category: contracts
+    run_by: The Atticus Project and collaborators (Wang et al., EMNLP 2023)
+    run_by_type: academic
+    measures: models
+    year: 2023
+    jurisdictions: [United States]
+    languages: [English]
+    size: "39,000+ examples, 47,000+ annotations"
+    scope: "Reading comprehension of merger agreements, based on the American Bar Association's 2021 deal points study"
+    finding: "Fine-tuned models do well above random on most questions, but a large subset leaves room for improvement"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [ranking]
+      grader: Automatic
+      unit: item
+      scores_reasoning: false
+      notes: "Mean minority-class AUPR per deal-point category, over three runs."
+    popularity: {citations: 64, hf_downloads: 3682, hf_likes: 4, github_stars: 105, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2301.00876
+      dataset: https://huggingface.co/datasets/theatticusproject/maud
+      code: https://github.com/TheAtticusProject/maud
+
+  - id: contractnli
+    name: ContractNLI
+    category: contracts
+    run_by: Hitachi and Stanford (Koreeda and Manning)
+    run_by_type: academic
+    measures: models
+    year: 2021
+    jurisdictions: [United States]
+    languages: [English]
+    size: "607 annotated contracts"
+    scope: "Document-level inference: is each hypothesis entailed, contradicted or not mentioned by a contract, and which spans are the evidence"
+    finding: "Existing models fail badly; negations by exception make contracts hard"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [exact_match, f1, ranking, reasoning_scored]
+      grader: Automatic
+      unit: item
+      scores_reasoning: true
+      notes: "Accuracy and F1 for entailment and contradiction; the supporting evidence spans are scored separately (mean average precision, precision at 80% recall)."
+    popularity: {citations: 247, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2110.01799
+      site: https://stanfordnlp.github.io/contract-nli/
+
+  - id: contractscrub
+    name: ContractScrub
+    category: contracts
+    run_by: Thomson Reuters Foundational Research and Imperial College London (ICML 2026)
+    company_id: thomson-reuters
+    run_by_type: vendor
+    measures: models
+    year: 2026
+    jurisdictions: []
+    languages: [English]
+    size: "Lawyer-crafted contracts with planted errors in nine categories"
+    scope: "Final review ('scrubbing') of transactional contracts: misused defined terms, wrong references, inconsistent language"
+    finding: "Only one model (GPT-5.5) reaches 0.75 macro-average recall"
+    finding_from: paper
+    in_iqdoc: true
+    evaluation:
+      methods: [ranking]
+      grader: Automatic
+      unit: item
+      scores_reasoning: false
+      notes: "Predicted errors are matched to gold errors after normalisation; recall is the primary metric, macro-averaged over the nine categories."
+    popularity: {citations: 0, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2608.20204
+      conference: https://icml.cc/virtual/2026/80622
+
+  - id: legalon-contract-review
+    name: Contract Review Benchmark
+    category: contracts
+    run_by: LegalOn
+    company_id: legalon
+    run_by_type: vendor
+    measures: products
+    year: 2026
+    jurisdictions: []
+    languages: [English]
+    size: "3,282 pairwise reviews, 21 guidelines, 11 models"
+    scope: "LegalOn against AI models on contract review against guidelines"
+    finding: "LegalOn 87 Elo above the next model and 400 above the best GPT"
+    finding_from: announcement
+    in_iqdoc: true
+    evaluation:
+      methods: [pairwise, llm_judge]
+      grader: "LLM judge, blind to authorship; legal experts validated a sample"
+      unit: item
+      scores_reasoning: false
+      notes: "Each pair is judged twice with the order reversed; a win counts only if the same review is preferred both times. Ratings are Elo."
+    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    links:
+      announcement: https://www.legalontech.com/post/the-contract-review-benchmark-2026
+
+  - id: ivo-study
+    name: Ivo contract review study
+    category: contracts
+    run_by: Ivo
+    company_id: ivo
+    run_by_type: vendor
+    measures: products
+    year: 2026
+    jurisdictions: [United States]
+    languages: [English]
+    size: "19 contracts (NDAs, MSAs, DPAs)"
+    scope: "Ivo, Claude for Word and an Am Law 25 Special Counsel reviewed the same contracts"
+    finding: "Ivo 4.52 against the human attorney's 4.56 (Claude for Word 3.50), on a 1–10 scale"
+    finding_from: announcement
+    in_iqdoc: true
+    note: "The methodology names three judges; the FAQ says scores are averaged across five."
+    evaluation:
+      methods: [expert_human, lawyer_baseline]
+      grader: "Attorneys, scoring blind"
+      unit: whole task
+      scores_reasoning: false
+    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    links:
+      report: https://ivo.ai/contract-review-comparison
+
+  - id: gc-ai-study
+    name: GC AI accuracy study
+    category: contracts
+    run_by: GC AI
+    company_id: gc-ai
+    run_by_type: vendor
+    measures: products
+    year: 2026
+    jurisdictions: [United States]
+    languages: [English]
+    size: null
+    scope: "Vendor-run comparison against ChatGPT"
+    finding: "GC AI 86.8% against ChatGPT's 79.8%"
+    finding_from: iqdoc
+    in_iqdoc: true
+    note: "No public study found beyond IQdoc's mention; method unknown."
+    evaluation:
+      methods: []
+      grader: null
+      unit: null
+      scores_reasoning: false
+    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    links: {}
+
+  # ---------------- Retrieval, citation and hallucination ----------------
+  - id: legalbench-rag
+    name: LegalBench-RAG
+    category: retrieval_citation
+    run_by: Pipitone and Houir Alami (ZeroEntropy)
+    run_by_type: independent
+    measures: models
+    year: 2024
+    jurisdictions: [United States]
+    languages: [English]
+    size: "6,858 query-answer pairs"
+    scope: "The retrieval step of legal RAG, over PrivacyQA, ContractNLI, MAUD and CUAD; human-annotated by legal experts"
+    finding: "First benchmark aimed at retrieval rather than generation in legal RAG"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [ranking]
+      grader: Automatic
+      unit: query
+      scores_reasoning: false
+      notes: "Precision@k and recall@k for k from 1 to 64."
+    popularity: {citations: 194, hf_downloads: null, hf_likes: null, github_stars: 214, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2408.10343
+      code: https://github.com/zeroentropy-ai/legalbenchrag
+
+  - id: clerc
+    name: CLERC
+    category: retrieval_citation
+    run_by: Johns Hopkins University (Hou et al.)
+    run_by_type: academic
+    measures: models
+    year: 2024
+    jurisdictions: [United States]
+    languages: [English]
+    size: "Built from the Caselaw Access Project"
+    scope: "Find the cases a legal analysis cites, then write the analysis from them (retrieval and RAG)"
+    finding: "Zero-shot retrieval reaches only 48.3% recall@1000; GPT-4o writes the analyses with the highest ROUGE but hallucinates the most"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [ranking, text_overlap, hallucination]
+      grader: Automatic
+      unit: query
+      scores_reasoning: false
+    popularity: {citations: 31, hf_downloads: 785, hf_likes: 11, github_stars: null, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2406.17186
+      dataset: https://huggingface.co/datasets/jhu-clsp/CLERC
+
+  - id: lepard
+    name: LePaRD
+    category: retrieval_citation
+    run_by: MIT, Princeton and ETH Zurich (Mahari, Stammbach, Ash, Pentland)
+    run_by_type: academic
+    measures: models
+    year: 2023
+    jurisdictions: [United States]
+    languages: [English]
+    size: "3.9 million precedent passages in ~14 million contexts"
+    scope: "Predict which passage of precedent a federal judge cites, from the surrounding argument"
+    finding: "Best models reach 38% recall when trained on the 10,000 most-cited passages"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [ranking]
+      grader: Automatic
+      unit: query
+      scores_reasoning: false
+      notes: "Recall@1 and @10, NDCG@10 and MAP."
+    popularity: {citations: 3, hf_downloads: 782, hf_likes: 6, github_stars: 11, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2311.09356
+      dataset: https://huggingface.co/datasets/rmahari/LePaRD
+      code: https://github.com/rmahari/LePaRD
+
+  - id: stanford-reglab-hallucination
+    name: "Hallucination-Free? (Stanford RegLab)"
+    category: retrieval_citation
+    run_by: Stanford RegLab (Magesh et al.)
+    run_by_type: academic
+    measures: products
+    year: 2024
+    jurisdictions: [United States]
+    languages: [English]
+    size: "202 queries"
+    scope: "Preregistered test of commercial AI legal research tools; Journal of Empirical Legal Studies (2025)"
+    finding: "Lexis+ AI hallucinated 17% of the time and Westlaw AI-Assisted Research 33%"
+    finding_from: paper
+    in_iqdoc: true
+    evaluation:
+      methods: [expert_human, hallucination, reasoning_scored]
+      grader: "Responses hand-coded for correctness and groundedness"
+      unit: item
+      scores_reasoning: true
+      notes: "A hallucination is a response with incorrect information or a false assertion that a source supports a proposition, so citations are checked, not just answers."
+    popularity: {citations: 441, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2405.20362
+      journal: https://doi.org/10.1111/jels.12413
+
+  - id: large-legal-fictions
+    name: Large Legal Fictions
+    category: retrieval_citation
+    run_by: Stanford RegLab and Yale (Dahl, Magesh, Suzgun, Ho)
+    run_by_type: academic
+    measures: models
+    year: 2024
+    jurisdictions: [United States]
+    languages: [English]
+    size: "14 tasks about real federal court cases"
+    scope: "How often LLMs hallucinate facts about cases: existence, court, citation, author, holding and more"
+    finding: "Legal hallucinations occur 58% of the time with ChatGPT 4 and 88% with Llama 2 on verifiable questions about federal cases"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [hallucination]
+      grader: "Automatic against case metadata; GPT-4 checks self-contradiction where no reference exists"
+      unit: item
+      scores_reasoning: false
+      notes: "Nine tasks are compared with court databases and Shepard's; five reference-free tasks detect contradictions between two sampled answers, which gives only a lower bound."
+    popularity: {citations: 391, hf_downloads: null, hf_likes: null, github_stars: 14, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2401.01301
+      code: https://github.com/reglab/legal_hallucinations
+
+  # ---------------- Practice tasks and agents ----------------
+  - id: vals-legal-research-bench
+    name: Vals Legal Research Bench
+    category: practice_agents
+    run_by: Vals AI with practising lawyers
+    run_by_type: independent
+    measures: models
+    year: 2026
+    jurisdictions: [United States]
+    languages: [English]
+    size: "Eight practice areas; private test set"
+    scope: "AI agents on US legal research questions written and peer-reviewed by practising lawyers"
+    finding: "Leading model 90.6% with partial credit but 55.3% all-pass; reconciliation tasks 20.7% all-pass"
+    finding_from: iqdoc
+    in_iqdoc: true
+    evaluation:
+      methods: [all_pass, rubric_partial, llm_judge]
+      grader: "LLM judge against lawyer-written rubrics (1–31 items, mean 9.35)"
+      unit: whole task
+      scores_reasoning: false
+      notes: "All-pass (primary): correct only if every rubric item passes. Weighted partial credit is reported as secondary."
+    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    links:
+      leaderboard: https://www.vals.ai/benchmarks/legal_research
+
+  - id: harvey-lab
+    name: Harvey LAB (Legal Agent Benchmark)
+    category: practice_agents
+    run_by: Harvey
+    company_id: harvey
+    run_by_type: vendor
+    measures: models
+    year: 2026
+    jurisdictions: []
+    languages: [English]
+    size: "2,010 tasks (1,200+ at launch), 24 practice areas"
+    scope: "Long-horizon legal agent work with documents and deliverables, graded against expert rubric criteria"
+    finding: "Models meet ~90% of rubric criteria but complete ~20% of whole tasks. Harvey open-sourced it but published no score for its own product"
+    finding_from: iqdoc
+    in_iqdoc: true
+    evaluation:
+      methods: [all_pass, llm_judge]
+      grader: "Two LLM judges (Claude Sonnet 4.6 and GPT-5.5 by default)"
+      unit: whole task
+      scores_reasoning: false
+      notes: "Equally weighted pass/fail criteria, judged semantically; a task scores 1 only if every criterion passes."
+    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: 1510, as_of: 2026-10-23}
+    links:
+      code: https://github.com/harveyai/harvey-labs
+      leaderboard: https://www.vals.ai/benchmarks/hlab
+
+  - id: biglaw-bench
+    name: BigLaw Bench
+    category: practice_agents
+    run_by: Harvey
+    company_id: harvey
+    run_by_type: vendor
+    measures: products
+    year: 2024
+    jurisdictions: [United States, United Kingdom, Australia, Spain]
+    languages: [English]
+    size: "Tasks modelled on billable law-firm work; Global and Research variants"
+    scope: "Lawyer-quality work product, with a separate score for whether claims are backed by sources"
+    finding: "Harvey ~74%, ahead of the models it tested. Harvey wrote the tasks and rubrics, ran the evaluation and reported the result"
+    finding_from: iqdoc
+    in_iqdoc: true
+    evaluation:
+      methods: [rubric_partial, reasoning_scored]
+      grader: "Not stated; rubrics written by Harvey's attorneys"
+      unit: rubric criterion
+      scores_reasoning: true
+      notes: "Answer score = positive minus penalty points over total positive points (hallucinations are penalised). Source score = share of correct statements backed by an accurate source."
+    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: 190, as_of: 2026-10-23}
+    links:
+      code: https://github.com/harveyai/biglaw-bench
+      announcement: https://www.harvey.ai/blog/introducing-biglaw-bench
+
+  - id: vlair
+    name: VLAIR (Vals Legal AI Report)
+    category: practice_agents
+    run_by: Vals AI with law firms
+    run_by_type: independent
+    measures: products
+    year: 2025
+    jurisdictions: [United States]
+    languages: [English]
+    size: "Seven law-firm tasks, four products plus a lawyer baseline"
+    scope: "Data extraction, document Q&A, summarisation, redlining, transcript analysis, chronology and EDGAR research on real firm data"
+    finding: "Harvey 94.8% on document Q&A against a 70.1% lawyer baseline; lawyers beat every tool on redlining. Lexis+ AI withdrew from most tasks"
+    finding_from: iqdoc
+    in_iqdoc: true
+    evaluation:
+      methods: [llm_judge, lawyer_baseline, rubric_partial]
+      grader: "Automated LLM evaluation of per-answer checks, with a second review of failing scores"
+      unit: rubric criterion
+      scores_reasoning: false
+      notes: "Accuracy = share of checks passed. Lawyers sourced by Cognia Law answered unaided as the baseline. The report says automated grading is 'not sufficient to replace an expert human grader'."
+    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    links:
+      report: https://www.vals.ai/vlair
+
+  - id: legalagentbench
+    name: LegalAgentBench
+    category: practice_agents
+    run_by: Tsinghua University (Li et al.)
+    run_by_type: academic
+    measures: models
+    year: 2024
+    jurisdictions: [China]
+    languages: [Chinese]
+    size: "300 tasks, 17 corpora, 37 tools"
+    scope: "LLM agents on real legal scenarios, including multi-hop reasoning and writing"
+    finding: "Eight popular LLMs evaluated on success and on progress through intermediate steps"
+    finding_from: paper
+    in_iqdoc: false
+    evaluation:
+      methods: [all_pass, reasoning_scored]
+      grader: Automatic
+      unit: whole task
+      scores_reasoning: true
+      notes: "Final success rate plus a progress rate computed from keywords found in the intermediate steps."
+    popularity: {citations: 90, hf_downloads: null, hf_likes: null, github_stars: 52, as_of: 2026-10-23}
+    links:
+      paper: https://arxiv.org/abs/2412.17259
+      code: https://github.com/CSHaitao/LegalAgentBench
+
+# How benchmarks score answers. `limitation` is evidence from a benchmark above
+# (limitation_from: its id) or from IQdoc (limitation_cite: a citation key in
+# data/market/iqdoc-2026-08.yaml).
+evaluation_methods:
+  - id: exact_match
+    name: Exact match / accuracy
+    what: "Share of items answered exactly right: multiple choice, labels, numbers."
+    limitation: "Cheap and reproducible, but scores can saturate, and labels can leak into the input: a keyword scan with no model scores 96% on one Multi-Legal-Bench task."
+    limitation_from: multi-legal-bench
+
+  - id: f1
+    name: F1 (micro / macro)
+    what: "Balances precision and recall for multi-label classification and extraction; macro-F1 counts rare labels as much as common ones."
+    limitation: "Scores the label, not the reasoning that produced it; LEXTREME and FairLex both rest on it."
+    limitation_from: lextreme
+
+  - id: ranking
+    name: Retrieval and ranking (recall@k, precision@k, NDCG, MAP, AUPR)
+    what: "Whether the right passages, cases or clauses are found, and how high they rank."
+    limitation: "Finding the right source is not using it correctly: CLERC's retrieval reaches only 48.3% recall@1000, and generation over it hallucinates."
+    limitation_from: clerc
+
+  - id: text_overlap
+    name: Text overlap (ROUGE, BLEU, BERTScore)
+    what: "Word or embedding overlap between a generated text and a reference."
+    limitation: "Overlap is not legal correctness: on CLERC, GPT-4o has the highest ROUGE but hallucinates the most."
+    limitation_from: clerc
+
+  - id: rubric_partial
+    name: Rubric points (partial credit)
+    what: "Experts list what a good answer must contain; the score is the share of rubric points earned."
+    limitation: "Partial credit hides whole-task failure."
+    limitation_cite: partial_vs_allpass
+
+  - id: all_pass
+    name: All-pass (every criterion must pass)
+    what: "A task counts only if every rubric item is satisfied; the strict number."
+    limitation: "Much lower than partial credit on the same answers, which is the point; IQdoc tells buyers to ask for it."
+    limitation_cite: bm_strict
+
+  - id: llm_judge
+    name: LLM-as-judge
+    what: "An LLM grades each answer or rubric item; makes rubric grading cheap at scale."
+    limitation: "Only as good as its agreement with experts. LEXam and PLawBench validate their judges against legal experts; the VLAIR report says automated grading is not enough to replace an expert human grader."
+    limitation_from: vlair
+
+  - id: expert_human
+    name: Expert human grading
+    what: "Lawyers or legal researchers grade answers, often against a guide."
+    limitation: "Credible but slow and small: the Stanford RegLab study's 202 queries are described by its authors as a small sample."
+    limitation_from: stanford-reglab-hallucination
+
+  - id: pairwise
+    name: Pairwise preference and Elo
+    what: "A judge picks the better of two answers; wins become an Elo rating."
+    limitation: "Relative, not absolute, and sensitive to answer order; LegalOn judges each pair twice in reversed order to control for it."
+    limitation_from: legalon-contract-review
+
+  - id: lawyer_baseline
+    name: Lawyer baseline
+    what: "The same tasks are given to practising lawyers, so tools are compared with people, not only with each other."
+    limitation: "Depends on how the lawyers are chosen and briefed; VLAIR used 'average' lawyers working unaided for two weeks."
+    limitation_from: vlair
+
+  - id: hallucination
+    name: Hallucination rate
+    what: "Share of answers with false facts or citations that don't support the claim."
+    limitation: "Where no reference answer exists, checking self-contradiction gives only a lower bound."
+    limitation_from: large-legal-fictions
+
+  - id: reasoning_scored
+    name: Scoring the reasoning, not just the answer
+    what: "Grades the explanation, evidence or intermediate steps: LegalBench's rule-application grading, LEXam's doctrinal structure, PLawBench's reasoning dimension, ContractNLI's evidence spans, BigLaw Bench's source score, LegalAgentBench's progress rate."
+    limitation: "Only 7 of the 37 benchmarks here do it, each in its own way; PLawBench, for example, gives credit for reasoning only when the response follows a correct logical sequence."
+    limitation_from: plawbench

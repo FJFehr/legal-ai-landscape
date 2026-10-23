@@ -1,0 +1,154 @@
+id: ironclad
+name: Ironclad
+legal_name: null
+aliases: []
+website: https://ironcladapp.com
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2014
+headquarters:
+  city: San Francisco
+  country: United States
+founders:
+  - Jason Boehmig
+  - Cai GoGwilt
+
+what_they_do: >-
+  Contract lifecycle management software for corporate legal teams and the
+  sales, procurement and finance teams they work with. It handles contract
+  creation, review, approval, signature, storage and reporting. Jurist, its AI
+  assistant, drafts and reviews contracts against a company's own templates
+  and playbooks.
+what_sets_them_apart: >-
+  An established CLM platform that has added AI agents on top of its own
+  contract repository and workflow engine, rather than an AI-first tool. It
+  builds its AI on Rivet, its own open-source visual programming platform.
+what_sets_them_apart_source_ids: [ironclad-jurist-2024, ironclad-arr-2026]
+description: >-
+  Founded by a former Fenwick & West lawyer and a former Palantir engineer, and
+  went through Y Combinator in 2015. Dan Springer, formerly CEO of Docusign,
+  became CEO in April 2025. Customers include OpenAI, Salesforce and L'Oréal.
+  Ironclad announced a partnership with Harvey in August 2025.
+
+classification:
+  primary_category: contract_ai
+  secondary_categories: []
+  customer_segments:
+    - in_house_legal
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [commercial]
+  source_ids: [ironclad-home]
+
+product:
+  product_names:
+    - name: Ironclad CLM
+      does: Contract lifecycle management platform
+    - name: Jurist
+      does: AI legal assistant for drafting, review and research
+    - Ironclad Agent
+    - Clickwrap API
+    - Rivet
+  capabilities:
+    - contract_review
+    - drafting
+    - workflow_automation
+    - question_answering
+    - legal_research
+  integrations:
+    - Salesforce
+    - Microsoft Word
+    - Microsoft Teams
+    - Slack
+    - Docusign
+    - Adobe Acrobat Sign
+    - Box
+    - Google Drive
+    - HubSpot
+    - Coupa
+    - SAP
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [ironclad-home, ironclad-jurist-2024, ironclad-arr-2026]
+
+approach:
+  grounding: [retrieval_citations]
+  verification: []
+  reasoning_trace: cited_answer
+  owns_legal_content: false
+  own_models: null
+  model_partners: []
+  source_ids: [ironclad-jurist-2024]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: 200000000
+    metric: arr
+    period_end: 2026-02-12
+    basis: company_reported
+    source_ids: [ironclad-arr-2026, ironclad-lit-2026]
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: 333000000
+  total_funding_as_of: 2022-01-18
+  total_funding_basis: independently_reported
+  total_funding_source_ids: [ironclad-ltm-2022, ironclad-sacra]
+  latest_round:
+    date: 2022-01-18
+    round_type: series_e
+    amount_usd: 150000000
+    lead_investors: [Franklin Templeton]
+    source_ids: [ironclad-ltm-2022]
+  latest_valuation:
+    amount_usd: 3200000000
+    date: 2022-01-18
+    valuation_type: post_money
+    basis: independently_reported
+    source_ids: [ironclad-ltm-2022, ironclad-lit-2026]
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: [icertis]
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    ARR is a lower bound ("surpassed $200 million"); Legal IT Insider reports
+    growth of just under 40% from $150M a year earlier, and Sacra estimates
+    34%. No new equity round since the 2022 Series E, so the $3.2B valuation is
+    four years old. Series A-D amounts and leads come from Sacra; the Series D
+    is dated December 2020 or January 2021 depending on the source. Jurist
+    combines several unnamed LLMs with retrieval and cites public legal sources
+    (FindLaw, EUR-Lex, Oyez). Ironclad says users can review the agents'
+    actions and reasoning in plain language, which is not documented in enough
+    detail for step_level_citations. owns_legal_content is false because the
+    legal sources Jurist cites are public websites. An analyst report that the
+    stack uses GPT-4 is unverified. Headcount is unverified: Wikipedia cites
+    700 from an older About page. Legal name not yet checked.
+
+sources: []

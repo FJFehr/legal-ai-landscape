@@ -1,0 +1,117 @@
+id: anaqua
+name: Anaqua
+website: https://www.anaqua.com
+headquarters:
+  city: Boston
+  country: United States
+what_they_do: 'Intellectual property management software and services for corporate IP departments
+  and law firms: patent and trademark portfolio workflows, analytics, foreign filings and
+  renewal payments, on its AQX and PATTSY WAVE platforms.'
+what_sets_them_apart: An IP management platform consolidating the market through acquisitions
+  (RightHub in 2025, Patrix in 2026), now majority-owned by private equity firm Nordic Capital.
+what_sets_them_apart_source_ids:
+- anaqua-nordic
+- anaqua-patrix
+classification:
+  primary_category: compliance_ip
+  secondary_categories: []
+  customer_segments:
+  - in_house_legal
+  - law_firms
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Private-equity owned (Nordic Capital majority since Feb 2025, from Astorg since 2019);
+    deal value undisclosed, so status kept active. Founding year not yet sourced. AI capabilities
+    beyond the 'AI-native' claim are undocumented here.
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: false
+founded_year: null
+founded_source_ids: []
+founders: []
+description: Nordic Capital took a controlling interest from Astorg, completed in February
+  2025; Justin Crotty succeeded Bob Romeo as CEO. Describes its platform as AI-native, though
+  specific AI features aren't detailed in the cited sources.
+market:
+  jurisdictions: []
+  geographic_markets:
+  - United States
+  - Europe
+  practice_areas:
+  - ip
+  source_ids:
+  - anaqua-nordic
+product:
+  product_names:
+  - name: AQX
+    does: IP management platform for corporations and law firms
+  - PATTSY WAVE
+  capabilities:
+  - workflow_automation
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - anaqua-nordic
+  - anaqua-patrix
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2025-02-25'
+    round_type: other
+    amount_usd: null
+    lead_investors:
+    - Nordic Capital
+    source_ids:
+    - anaqua-nordic
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

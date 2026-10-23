@@ -1,0 +1,121 @@
+id: clearbrief
+name: Clearbrief
+legal_name: null
+aliases: []
+website: https://clearbrief.com
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2020
+founded_source_ids: [clearbrief-lit-2024]
+headquarters:
+  city: null
+  country: United States
+founders: []
+
+what_they_do: >-
+  Microsoft Word add-in for litigators that checks every legal and factual
+  citation in a draft: missing or wrong sources, quotation accuracy, and
+  whether each source supports the point it is cited for. Its Cite Check
+  Report records how each flag was resolved.
+what_sets_them_apart: >-
+  Produces a cite-check report that is kept in the case file as an audit trail
+  of who verified what before filing. Uses non-generative AI for the checks,
+  so the checker itself does not hallucinate.
+what_sets_them_apart_source_ids: [clearbrief-citecheck-lawnext]
+description: null
+
+classification:
+  primary_category: litigation
+  secondary_categories: []
+  customer_segments:
+    - law_firms
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [litigation]
+  source_ids: [clearbrief-citecheck-lawnext]
+
+product:
+  product_names:
+    - name: Cite Check Report
+      does: Flags citation problems and records how each was resolved
+  capabilities:
+    - citation_verification
+    - drafting
+  integrations: [Microsoft Word, vLex, LexisNexis]
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [clearbrief-citecheck-lawnext]
+
+approach:
+  grounding: []
+  verification: [citation_check, quote_check, support_check, human_review]
+  reasoning_trace: exportable_audit_log
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: [clearbrief-citecheck-lawnext]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    CEO Jacqueline Schafer. HQ city and funding not yet sourced (Dealroom
+    lists no known external funding). Proposition support is a semantic
+    similarity score, not a legal judgment.
+    Founded 2020 per Legal IT Insider (June 2024).
+
+sources: []

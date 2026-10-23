@@ -1,0 +1,125 @@
+id: qura
+name: Qura
+website: https://www.quradata.com
+headquarters:
+  city: Stockholm
+  country: Sweden
+what_they_do: 'AI legal research search engine for Swedish and EU law: semantic search across
+  millions of legal documents, with summaries and analyses of legal questions.'
+what_sets_them_apart: Focused on European law across 27 jurisdictions, with its strongest traction
+  in competition law. Legora bought it in April 2026 to build its legal research platform.
+what_sets_them_apart_source_ids:
+- qura-legora-al
+- qura-legora-press
+classification:
+  primary_category: legal_research
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: 'Ten-person team at acquisition; price undisclosed. Raised EUR 2.1M led by Cherry Ventures
+    in 2025. Its website moved to quradata.com. Founders per Artificial Lawyer (April 2026);
+    Winterfeldt is CEO. grounding: structured databases plus source passages shown with answers;
+    no verification step documented.'
+legal_name: null
+aliases: []
+status: acquired
+parent_company: Legora
+ai_native: true
+founded_year: 2023
+founders:
+- Erik Nordmark
+- Kevin Kastberg
+- Arvid Winterfeldt
+- Elisabet Dahlman Löfgren
+description: Builds structured legal databases (Swedish sources such as SFS, SOU and NJA; EU
+  sources such as EUR-Lex, ESMA and EDPB) and shows the most relevant source passages with each
+  answer. Live in 27 jurisdictions, strongest in competition law. Legora bought it in April
+  2026, saying legal research will be "a cornerstone of the legal AI stack".
+market:
+  jurisdictions:
+  - Sweden
+  - European Union
+  geographic_markets:
+  - Europe
+  practice_areas:
+  - competition
+  - general
+  source_ids:
+  - qura-legora-al
+product:
+  product_names: []
+  capabilities:
+  - legal_research
+  - case_law_search
+  - question_answering
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - qura-legora-al
+approach:
+  grounding:
+  - curated_corpus
+  - retrieval_citations
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids:
+  - qura-legora-al
+  - qura-legora-press
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2026-04-23'
+    round_type: acquisition
+    amount_usd: null
+    lead_investors:
+    - Legora
+    source_ids:
+    - qura-legora-press
+    - qura-legora-al
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

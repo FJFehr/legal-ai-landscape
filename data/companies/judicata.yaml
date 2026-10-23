@@ -1,0 +1,114 @@
+id: judicata
+name: Judicata
+website: https://www.judicata.com
+headquarters:
+  city: null
+  country: United States
+what_they_do: Legal research and analytics that mapped California case law in fine detail,
+  including citator and brief-analysis tools. Fastcase acquired its technology and team in
+  2020 to extend them nationwide.
+what_sets_them_apart: Its structured map of case law now powers motion analytics in Fastcase
+  and Docket Alarm, such as how often federal motions are granted and how long judges take
+  to rule.
+what_sets_them_apart_source_ids:
+- judicata-fastcase
+- fastcase-analytics-2022
+classification:
+  primary_category: legal_research
+  secondary_categories:
+  - litigation
+  customer_segments:
+  - law_firms
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Fastcase merged with vLex in 2023; Clio completed its acquisition of vLex in November
+    2025. Judicata's CEO and CTO joined Fastcase (Itai Gurari became VP of R&D). Founding
+    year and HQ city not yet sourced; kept as a record because its tech lives on in vLex products.
+legal_name: null
+aliases: []
+status: acquired
+parent_company: vLex (Clio)
+ai_native: false
+founded_year: null
+founded_source_ids: []
+founders: []
+description: null
+market:
+  jurisdictions:
+  - United States
+  geographic_markets: []
+  practice_areas:
+  - litigation
+  - general
+  source_ids:
+  - judicata-fastcase
+product:
+  product_names: []
+  capabilities:
+  - legal_research
+  - citator
+  - litigation_analytics
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - judicata-fastcase
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2020-09-03'
+    round_type: acquisition
+    amount_usd: null
+    lead_investors:
+    - Fastcase
+    source_ids:
+    - judicata-fastcase
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

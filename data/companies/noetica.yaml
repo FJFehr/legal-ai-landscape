@@ -1,0 +1,107 @@
+id: noetica
+name: Noetica
+legal_name: null
+aliases: []
+website: https://noetica.ai
+status: acquired
+parent_company: Thomson Reuters
+ai_native: true
+founded_year: null
+founded_source_ids: []
+headquarters:
+  city: New York
+  country: United States
+founders: []
+what_they_do: 'Deal-term intelligence for transactional lawyers: benchmarks proposed terms against market
+  practice using a knowledge graph of more than 1.5 billion provisions across 60+ transaction types, updated
+  daily.'
+what_sets_them_apart: null
+what_sets_them_apart_source_ids: []
+description: null
+classification:
+  primary_category: contract_ai
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas:
+  - corporate
+  - finance
+  source_ids:
+  - noetica-tr-6k
+product:
+  product_names: []
+  capabilities:
+  - contract_review
+  - knowledge_graph
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: &id001
+  - noetica-tr-6k
+  - noetica-tr-blog
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2026-02
+    round_type: acquisition
+    amount_usd: null
+    lead_investors:
+    - Thomson Reuters
+    source_ids: *id001
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Thomson Reuters Ventures invested in its 2024 Series A (reported $22M) before the acquisition.
+    Founded 2022 per press (search excerpts); left null until a primary source confirms. CEO Dan Wertman.
+    Price undisclosed.
+sources: []

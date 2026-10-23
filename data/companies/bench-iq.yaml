@@ -1,0 +1,114 @@
+id: bench-iq
+name: Bench IQ
+website: https://benchiq.com
+headquarters:
+  city: Toronto
+  country: Canada
+what_they_do: 'Judicial intelligence for litigators: analyses how US federal judges reason
+  and rule, including the many rulings that never produce a written opinion.'
+what_sets_them_apart: Models the reasoning of individual judges rather than the text of published
+  opinions, which it says cover only about 3% of US rulings.
+what_sets_them_apart_source_ids:
+- bench-iq-seed
+classification:
+  primary_category: litigation
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Data sources undisclosed ('secret formula'). Seed includes $1M of venture debt; a
+    US$2.1M pre-seed (2024) is reported but not yet sourced here. IQdoc gives it an evidence
+    score of 0.
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2023
+founded_source_ids: [bench-iq-lthub]
+founders:
+- Jimoh Ovbiagele
+- Maxim Isakov
+- Jeffrey Gettleman
+description: null
+market:
+  jurisdictions:
+  - United States
+  geographic_markets: []
+  practice_areas:
+  - litigation
+  source_ids:
+  - bench-iq-seed
+product:
+  product_names: []
+  capabilities:
+  - case_law_search
+  - legal_research
+  - litigation_analytics
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - bench-iq-seed
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 7400000
+  total_funding_as_of: 2025-08
+  total_funding_basis: third_party_estimate
+  total_funding_source_ids:
+  - iqdoc-state-2026
+  latest_round:
+    date: '2025-08-27'
+    round_type: seed
+    amount_usd: 5300000
+    lead_investors:
+    - Battery Ventures
+    - Inovia Capital
+    source_ids:
+    - bench-iq-seed
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

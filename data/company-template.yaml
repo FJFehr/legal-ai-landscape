@@ -1,0 +1,136 @@
+# Copy to data/companies/<id>.yaml. The id is lowercase-with-hyphens and must match
+# the filename (paxton-ai.yaml → id: paxton-ai).
+#
+# Rules: leave anything you can't verify as null or []; never estimate without
+# setting basis: estimate. Dates are YYYY-MM-DD (YYYY-MM or YYYY if that's all the
+# source gives). Money is a plain US-dollar number: 15500000000, not "15.5B".
+# Labels (categories, capabilities, basis, …) must come from data/vocabulary.yaml.
+# source_ids refer to entries in data/sources.yaml.
+
+# ============================== REQUIRED ==============================
+
+id: example-co
+name: Example Co
+website: https://example.com
+headquarters:
+  city: null
+  country: United Kingdom
+
+# The key field: 1-3 neutral, plain-English sentences on what the product does
+# and for whom. No marketing superlatives.
+what_they_do: >-
+  ...
+
+# Shown first when a company is opened: 1-2 factual sentences on what makes it
+# different from others in its segment (its approach, content, focus or
+# customers). Facts only, with sources; opinion goes in `competitive`.
+what_sets_them_apart: null
+what_sets_them_apart_source_ids: []
+
+classification:
+  primary_category: general_legal_ai   # One market segment from vocabulary.yaml → categories
+  secondary_categories: []             # Other segments it also competes in
+  customer_segments: []                # law_firms | in_house_legal | professional_services | in_house_tax | government | consumers | smb
+
+research:
+  priority: 2                   # 1 = deep research; 2 = standard; 3 = watchlist
+  status: not_started           # not_started | in_progress | partially_verified | verified
+  owner: null
+  last_reviewed: null
+  next_review_due: null
+  notes: null                   # Caveats, conflicting sources, open questions
+
+# ============================== OPTIONAL ==============================
+
+legal_name: null
+aliases: []                     # Former names, product brands
+status: active                  # active | acquired | closed
+parent_company: null            # If acquired
+ai_native: null                 # true if built around generative AI from the start
+founded_year: null
+founded_source_ids: []           # Where the founding year comes from
+founders: []
+description: null               # Longer neutral detail: history, notable customers
+
+market:
+  jurisdictions: []             # Legal jurisdictions served, not office locations
+  geographic_markets: []
+  practice_areas: []            # Areas of law covered, from vocabulary.yaml → practice_areas
+  source_ids: []
+
+product:
+  product_names: []             # Plain names, or {name, does: "one line"}, e.g.
+                                #   - name: Citator
+                                #     does: Checks whether cases are still good law
+  capabilities: []              # From vocabulary.yaml → capabilities
+  integrations: []
+  deployment: null              # saas | private_cloud | on_premise | hybrid | unknown
+  pricing_model: null           # per_user | usage | enterprise_quote | other | unknown
+  public_pricing_url: null
+  source_ids: []
+
+# How the product reasons. Facts only, each backed by source_ids; opinion goes in competitive.
+approach:
+  grounding: []                 # From vocabulary.yaml → grounding (list all that apply)
+  verification: []              # From vocabulary.yaml → verification (how conclusions are checked)
+  reasoning_trace: null         # From vocabulary.yaml → reasoning_trace (highest documented level)
+  owns_legal_content: null      # true if it owns or edits the legal content it reasons over
+  own_models: null              # true if it trains its own models
+  model_partners: []            # Foundation-model providers it documents using
+  source_ids: []
+
+# Every number has a date, a basis and sources.
+# basis: company_reported | independently_reported | third_party_estimate | estimate
+metrics:
+  employees:
+    count: null                 # Exact figure, if supported
+    min: null                   # For ranges or lower bounds ("1,000+" → min: 1000)
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null                # arr | annual_revenue | other
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null            # organizations | law_firms | users | other
+    source_ids: []
+
+# Headline figures. The full history goes in data/funding_rounds.csv (add a row,
+# never overwrite one); latest_round must match the newest row there.
+capital:
+  total_funding_usd: null       # Cumulative funding as of the date below
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null            # From vocabulary.yaml → round_types
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:             # A dated, reported valuation, not a live price
+    amount_usd: null
+    date: null
+    valuation_type: null        # post_money | pre_money | estimate | unknown
+    basis: null
+    source_ids: []
+
+# Analyst opinion, kept apart from facts. Shown on the site as "Analyst view".
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null   # Explain the evidence
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+# Sources normally go in data/sources.yaml. A company-only source may go here
+# with the same fields (id, title, url, publisher, source_type, published_date,
+# accessed_date, notes).
+sources: []

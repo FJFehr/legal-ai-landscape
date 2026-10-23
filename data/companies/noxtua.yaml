@@ -1,0 +1,123 @@
+id: noxtua
+name: Noxtua
+legal_name: Noxtua SE
+aliases: [Xayn, Beck-Noxtua]
+website: https://www.noxtua.com
+status: active
+parent_company: null
+ai_native: true
+founded_year: null
+headquarters:
+  city: Berlin
+  country: Germany
+founders: []
+
+what_they_do: >-
+  Legal AI for European lawyers that is hosted in Germany. As Beck-Noxtua it
+  combines Noxtua's AI with the legal database of C.H.Beck, Germany's leading
+  legal publisher.
+what_sets_them_apart: >-
+  Positions itself as sovereign European legal AI: it runs on German
+  infrastructure (Northern Data) to meet German and EU data rules, and is
+  backed by C.H.Beck, whose content it uses, and by law firms CMS and Dentons.
+what_sets_them_apart_source_ids: [noxtua-series-b-techeu]
+description: null
+
+classification:
+  primary_category: general_legal_ai
+  secondary_categories:
+    - legal_research
+  customer_segments:
+    - law_firms
+    - in_house_legal
+
+market:
+  jurisdictions: [Germany]
+  geographic_markets: [Germany]
+  practice_areas: [general]
+  source_ids: [noxtua-series-b-techeu]
+
+product:
+  product_names:
+    - name: Beck-Noxtua
+      does: AI workspace combining Noxtua's AI with C.H.Beck's legal database
+  capabilities:
+    - legal_research
+    - drafting
+    - question_answering
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [noxtua-series-b-techeu]
+
+approach:
+  grounding: [curated_corpus]
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: false
+  own_models: null
+  model_partners: []
+  source_ids: [noxtua-series-b-techeu]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2025-04-25
+    round_type: series_b
+    amount_usd: 92000000
+    lead_investors: [C.H.Beck]
+    source_ids: [noxtua-series-b-techeu]
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Series B was EUR 80.7M (about $92M) and took total funding over EUR 100M.
+    The Global Legal Post reported a further round of more than EUR 100M in
+    October 2026; amount, date and investors not yet confirmed, so it is not
+    recorded. Content is licensed from its investor C.H.Beck, so
+    owns_legal_content is false.
+
+sources: []

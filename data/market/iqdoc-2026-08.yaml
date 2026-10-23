@@ -1,0 +1,222 @@
+# Market figures from IQdoc's "The State of Legal AI, August 2026" (source id
+# iqdoc-state-2026 in data/sources.yaml) and two IQdoc posts that publish its method:
+# the evidence score (iqdoc-evidence-score) and the benchmark review (iqdoc-benchmarks).
+# Facts as reported by IQdoc, not our analysis. IQdoc is itself a legal AI vendor.
+# Scope: 95 AI-native legal companies with disclosed venture funding, as of 25 August
+# 2026. Incumbents (Thomson Reuters, LexisNexis, Clio, …) are excluded by design.
+# 65 of the 95 funding figures are flagged medium or low confidence.
+
+source_ids: [iqdoc-state-2026, iqdoc-evidence-score, iqdoc-benchmarks]
+as_of: 2026-08-25
+
+# Exact sentences the Market evidence tab links to. Each quote is verbatim from the
+# source page, so the site can deep-link to it with a text fragment (#:~:text=…).
+citations:
+  segments_capital: { source_id: iqdoc-state-2026, label: "Report, ch. 1", quote: "more than a third of all tracked capital" }
+  segments_count: { source_id: iqdoc-state-2026, label: "Report, ch. 1", quote: "the segment with the most companies by a wide margin, 32 of 95" }
+  tax_one: { source_id: iqdoc-state-2026, label: "Report, ch. 1", quote: "Tax has one company because Blue J is the only tax-first AI-native company" }
+  uk_capital: { source_id: iqdoc-state-2026, label: "Report, ch. 1", quote: "less capital per company than any major region on the list" }
+  products: { source_id: iqdoc-state-2026, label: "Report, ch. 3", quote: "269 products by type, split by who they are sold to" }
+  audiences: { source_id: iqdoc-state-2026, label: "Report, Part II", quote: "26 times more capital stands behind products built for corporate legal departments" }
+  agents_renamed: { source_id: iqdoc-state-2026, label: "Report, ch. 10", quote: "thirteen are renamed chat assistants" }
+  agentic: { source_id: iqdoc-state-2026, label: "Report, ch. 14", quote: "describes an architecture and not a result" }
+  partial_vs_allpass: { source_id: iqdoc-state-2026, label: "Report, ch. 18", quote: "the leading model scores 90.6% under partial credit and 55.3% when every required element must be present" }
+  lab_tasks: { source_id: iqdoc-state-2026, label: "Report, ch. 18", quote: "models satisfy roughly 90% of individual rubric criteria but complete around 20% of whole tasks" }
+  conjunctive: { source_id: iqdoc-state-2026, label: "Report, ch. 18", quote: "legal work is conjunctive" }
+  nine_of_ten: { source_id: iqdoc-state-2026, label: "Report, ch. 18", quote: "A memo that gets nine things right and misses the tenth is not 90% correct" }
+  strict_on_slide: { source_id: iqdoc-state-2026, label: "Report, ch. 18", quote: "The strict one exists and is usually not the one on the slide" }
+  statutory: { source_id: iqdoc-state-2026, label: "Report, ch. 19", quote: "found Lexis+ AI at 64% and Westlaw at 58%, against a generic retrieval baseline at 70%" }
+  reglab: { source_id: iqdoc-benchmarks, label: "Benchmarks post", quote: "Lexis+ AI hallucinated 17% of the time" }
+  retrieval: { source_id: iqdoc-state-2026, label: "Report, ch. 19", quote: "Retrieval reduces hallucination substantially" }
+  acquisitions: { source_id: iqdoc-state-2026, label: "Report, ch. 5", quote: "Twelve companies in or adjacent to this market have been acquired since 2023" }
+  legora_five: { source_id: iqdoc-state-2026, label: "Report, Part VI", quote: "Legora made five acquisitions between March and July 2026" }
+  wexler_layer: { source_id: iqdoc-state-2026, label: "Report, ch. 5", quote: "Being folded in as Legora's fact layer" }
+  forecast: { source_id: iqdoc-state-2026, label: "Report, Part VI", quote: "at least four more legal AI companies from this survey are acquired before August 2027" }
+  price_lowest: { source_id: iqdoc-state-2026, label: "Report, ch. 8", quote: "midpage's $30 is the lowest published price anywhere in the 95" }
+  ev_rubric: { source_id: iqdoc-evidence-score, label: "Evidence post", quote: "Six signals, all observable from a public website" }
+  ev_closed: { source_id: iqdoc-evidence-score, label: "Evidence post", quote: "scores zero rather than negative" }
+  ev_mean: { source_id: iqdoc-evidence-score, label: "Evidence post", quote: "Mean 1.99. Median 2. The highest score in the field is 7" }
+  ev_independent: { source_id: iqdoc-evidence-score, label: "Evidence post", quote: "0 of 95 have independent research published measuring their product" }
+  ev_price: { source_id: iqdoc-evidence-score, label: "Evidence post", quote: "Seventy-three of 95 publish no price at all" }
+  ev_models: { source_id: iqdoc-evidence-score, label: "Evidence post", quote: "Forty-five companies selling AI legal work will not say whose AI it is" }
+  ev_money: { source_id: iqdoc-evidence-score, label: "Evidence post", quote: "The ten best-funded companies average 3.10" }
+  bm_vendors: { source_id: iqdoc-benchmarks, label: "Benchmarks post", quote: "Four vendors built their own and all four won" }
+  bm_harvey: { source_id: iqdoc-benchmarks, label: "Benchmarks post", quote: "Harvey wrote the tasks, wrote the rubrics, ran the evaluation and reported the result" }
+  bm_marketing: { source_id: iqdoc-benchmarks, label: "Benchmarks post", quote: "marketing with arithmetic attached" }
+  bm_strict: { source_id: iqdoc-benchmarks, label: "Benchmarks post", quote: "Ask for the strict one" }
+  bm_optout: { source_id: iqdoc-benchmarks, label: "Benchmarks post", quote: "the ones with the most to lose choose not to be" }
+  bm_stop: { source_id: iqdoc-benchmarks, label: "Benchmarks post", quote: "Knowing when to stop and flag something is not an accuracy metric" }
+
+totals:
+  companies: 95
+  capital_usd: 6200000000
+  products: 269
+
+# Capital by segment (IQdoc's own segments). Members are from the report's Appendix A,
+# under the names IQdoc uses (Callidus Legal AI has since been renamed StrongSuit).
+segments:
+  - name: Firm platform
+    companies: 4
+    capital_usd: 2160000000
+    members: [Harvey, Legora, Noxtua, Newcode]
+  - name: Contracts & in-house
+    companies: 32
+    capital_usd: 1620000000
+    members: [LegalOn Technologies, Luminance, Spellbook, Wordsmith AI, Eudia, SpotDraft, Klarity, Bryter, Ivo, GC AI,
+              Robin AI, Summize, Definely, LawGeex, Sandstone, Juro, Checkbox, Tomorro, Genie AI, Avvoka, Pocketlaw,
+              LegalFly, Zuva, Streamline AI, Centari, Flank, Chamelio, TermScout, Dealstack, Syntracts, Marveri, Della AI]
+  - name: Litigation & PI
+    companies: 22
+    capital_usd: 918000000
+    members: [EvenUp, Eve, Supio, Darrow, Enter, Trellis, Finch, Case Status, Alexi, LegalMation, Hona, Callidus Legal AI,
+              Theo Ai, Clearbrief, Justpoint, Wexler AI, Fileread, Mary Technology, TrialView, Turbo Law, Skribe.ai, Aavalynx]
+  - name: IP & patents
+    companies: 7
+    capital_usd: 280000000
+    members: [MarqVision, Patlytics, Solve Intelligence, DeepIP, Tradespace, IPRally, NLPatent]
+  - name: Compliance
+    companies: 2
+    capital_usd: 272000000
+    members: [Norm Ai, Haast]
+  - name: Practice ops & billing
+    companies: 5
+    capital_usd: 188000000
+    members: [Laurel, Athennian, Nexl, PointOne, Josef]
+  - name: Research & knowledge
+    companies: 9
+    capital_usd: 174000000
+    members: [DeepJudge, Jus Mundi, Paxton AI, Twin1, Lexroom, Bench IQ, midpage, Semeris, Pandektes]
+  - name: AI-native law firm
+    companies: 5
+    capital_usd: 169000000
+    members: [Crosby, Manifest OS, General Legal, Moritz, Soxton]
+  - name: Tax
+    companies: 1
+    capital_usd: 156000000
+    members: [Blue J]
+  - name: Consumer & small law
+    companies: 3
+    capital_usd: 145000000
+    members: [Lawhive, DoNotPay, Hello Divorce]
+  - name: Real estate
+    companies: 3
+    capital_usd: 81000000
+    members: [Orbital, Conveyd, Keith]
+  - name: Immigration
+    companies: 2
+    capital_usd: 38000000
+    members: [Boundless, Casium]
+
+regions:
+  - { name: USA, companies: 45, capital_usd: 3230000000 }
+  - { name: Europe (ex-UK), companies: 14, capital_usd: 1280000000 }
+  - { name: UK, companies: 18, capital_usd: 734000000 }
+  - { name: Asia-Pacific, companies: 8, capital_usd: 451000000 }
+  - { name: Canada, companies: 7, capital_usd: 364000000 }
+  - { name: Israel, companies: 2, capital_usd: 102000000 }
+  - { name: Latin America, companies: 1, capital_usd: 43000000 }
+
+# What got built: 269 products by type (report ch. 3).
+products_by_type:
+  - { name: Agent platforms & infrastructure, products: 33 }
+  - { name: Drafting & document generation, products: 26 }
+  - { name: Legal services delivery, products: 25 }
+  - { name: Contract review & negotiation, products: 24 }
+  - { name: Knowledge search & firm memory, products: 20 }
+  - { name: Research & citation, products: 18 }
+  - { name: Litigation case prep & discovery, products: 17 }
+  - { name: "IP, patents & brand protection", products: 15 }
+  - { name: "Time, billing & practice ops", products: 14 }
+  - { name: Case intake & triage, products: 14 }
+  - { name: Contract lifecycle management, products: 13 }
+  - { name: Regulatory & compliance monitoring, products: 11 }
+  - { name: Client communication & portals, products: 10 }
+  - { name: Due diligence & deal work, products: 8 }
+  - { name: Judicial & litigation analytics, products: 8 }
+  - { name: Medical records & demand packages, products: 6 }
+  - { name: "Entity, governance & deal administration", products: 4 }
+  - { name: Transcription & the record, products: 3 }
+
+# Who the products are sold to (report Part II). Companies selling to two audiences
+# count in both rows, so rows do not sum to 95.
+audiences:
+  - { name: In-house / corporate, companies: 74, products: 189, capital_usd: 5100000000 }
+  - { name: Law firms, companies: 59, products: 161, capital_usd: 4500000000 }
+  - { name: Independent lawyers, companies: 16, products: 38, capital_usd: 1220000000 }
+  - { name: People without lawyers, companies: 8, products: 19, capital_usd: 200000000 }
+
+# How much each company lets an outsider verify (0-10, from public websites only,
+# scored mechanically on 25 August 2026). Rubric and results from iqdoc-evidence-score.
+evidence:
+  mean_score: 1.99
+  median: 2
+  max: 7
+  companies: 95
+  rubric:
+    - { signal: Publishes a price, points: "Published 2 · Partial 1 · None 0" }
+    - { signal: Names specific security certifications, points: "Yes 1 · No 0" }
+    - { signal: States which models it runs on, points: "Named 2 · Vague pledge 1 · Silent 0" }
+    - { signal: Publishes its own benchmark, points: "Open, with tasks and rubrics 2 · Score only 0" }
+    - { signal: Took part in an independent evaluation, points: "Yes 2 · Not found 0" }
+    - { signal: Independent research measures the product, points: "Yes 1 · No 0" }
+  distribution: { 0: 17, 1: 19, 2: 32, 3: 13, 4: 7, 5: 5, 6: 0, 7: 2 }
+  top:
+    - { score: 7, companies: [GC AI, Harvey] }
+    - { score: 5, companies: [Blue J, Clearbrief, Genie AI, Paxton AI, Wordsmith AI] }
+  best_funded_avg: 3.10    # the ten best-funded companies
+  rest_avg: 1.86           # the other 85
+  independent_research_on_product: 0
+  open_benchmark_tasks_and_rubrics: 2      # Harvey, Paxton AI
+  benchmark_score_without_method: 30
+  joined_external_evaluation: 6
+  publish_full_price: 21
+  publish_partial_price: 1
+  name_models: 14
+  vague_model_pledge: 36
+  silent_on_models: 45
+
+# Partial-credit vs whole-task results. Values are percentages as reported by IQdoc.
+benchmarks:
+  - name: Vals Legal Research Bench (leading model)
+    cite: partial_vs_allpass
+    bars:
+      - { label: Partial credit, value: 90.6 }
+      - { label: Every step right (all-pass), value: 55.3 }
+      - { label: Reconciliation tasks, value: 20.7 }
+  - name: Harvey LAB
+    cite: lab_tasks
+    bars:
+      - { label: Rubric criteria met, value: 90 }
+      - { label: Whole tasks completed, value: 20 }
+  - name: Statutory research, Feb 2026 follow-up
+    cite: statutory
+    bars:
+      - { label: Generic retrieval baseline, value: 70 }
+      - { label: Lexis+ AI, value: 64 }
+      - { label: Westlaw AI-Assisted Research, value: 58 }
+  - name: Stanford RegLab hallucination rate (lower is better)
+    cite: reglab
+    bars:
+      - { label: Lexis+ AI, value: 17 }
+      - { label: Westlaw AI-Assisted Research, value: 33 }
+
+# The benchmark catalogue (who builds and marks each benchmark, with paper, dataset and
+# leaderboard links) lives in data/benchmarks.yaml.
+
+# Exits since 2023 (report ch. 5), each checked against the buyer's announcement or
+# trade press. `source_id` is in data/sources.yaml; `quote` is verbatim from that page, so
+# the site links to the sentence. `date` is the announcement in that source; `iqdoc_date`
+# is kept where IQdoc gives a different month (usually completion).
+acquisitions:
+  - { target: vLex, acquirer: Clio, price: "$1.0B", date: 2025-11, source_id: clio-series-g-prn, quote: "today announced it has completed its US$1 billion acquisition of vLex" }
+  - { target: Casetext, acquirer: Thomson Reuters, price: "$650M", date: 2023-06, iqdoc_date: 2023-08, source_id: casetext-orrick, quote: "has signed a definitive agreement to be acquired by Thomson Reuters Corporation" }
+  - { target: Lexion, acquirer: Docusign, price: "$165M", date: 2024-05, source_id: lexion-docusign, quote: "today announced its agreement to acquire Lexion" }
+  - { target: Evisort, acquirer: Workday, price: Undisclosed, date: 2024-09, iqdoc_date: 2024-11, source_id: evisort-lit, quote: "signed a definitive agreement to acquire AI contract management vendor Evisort for an undisclosed sum" }
+  - { target: Rowan Patents, acquirer: Clarivate, price: Undisclosed, date: 2024-07, source_id: rowan-clarivate, quote: "today announced it has acquired Rowan TELS Corp. through a subsidiary" }
+  - { target: Compliance.ai, acquirer: Archer, price: Undisclosed, date: 2024-02, source_id: complianceai-archer, quote: "today announced its acquisition of Compliance.ai" }
+  - { target: Dioptra, acquirer: Icertis, price: Undisclosed, date: 2025-11, source_id: icertis-dioptra-2025, quote: "today announced the acquisition of Dioptra" }
+  - { target: Pincites, acquirer: Filevine, price: Undisclosed, date: 2026-01, iqdoc_date: 2025-12, source_id: pincites-filevine, quote: "Filevine has acquired Pincites" }
+  - { target: Robin AI (services arm), acquirer: Scissero, price: Undisclosed, date: 2025-12, source_id: robin-scissero-al, quote: "has acquired the managed services team of Robin AI" }
+  - { target: Qura, acquirer: Legora, price: Undisclosed, date: 2026-04, source_id: qura-legora-press, quote: "Legora today announced the acquisition of Qura" }
+  - { target: Avantia, acquirer: Carta, price: Undisclosed, date: 2026-05, source_id: avantia-carta-itbrief, quote: "Carta has acquired Avantia and launched Carta Law" }
+  - { target: Wexler AI, acquirer: Legora, price: Undisclosed, date: 2026-07, source_id: wexler-legora-press, quote: "Legora today announced that it is acquiring London-based Wexler" }

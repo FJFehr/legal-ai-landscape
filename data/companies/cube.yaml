@@ -1,0 +1,136 @@
+id: cube
+name: CUBE
+website: https://www.cube.global
+headquarters:
+  city: London
+  country: United Kingdom
+what_they_do: 'Automated regulatory intelligence: its AI engine (RegBrain) and RegPlatform
+  track, analyse and monitor laws, rules and regulations in every country and published language,
+  so regulated firms can see what changed and what it means for them.'
+what_sets_them_apart: Covers regulation in every country and language at scale, combining
+  its own AI engine with about 250 regulatory, legal and compliance experts, and has bought
+  Thomson Reuters' regulatory intelligence businesses and 4CRisk.ai to link regulatory change
+  to firms' own policies.
+what_sets_them_apart_source_ids:
+- cube-hg
+- cube-tr
+- fourc-cube
+classification:
+  primary_category: compliance_ip
+  secondary_categories: []
+  customer_segments:
+  - in_house_legal
+  - professional_services
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: 'Closest of the compliance players to reasoning over regulation: it interprets regulatory
+    text at scale and now maps it to internal policies (via 4CRisk). Hg deal value undisclosed
+    (HgT''s share about GBP 9.7M). London HQ per press, not stated on the cited leadership
+    page. Whether its outputs cite the regulatory source text isn''t documented here.'
+legal_name: CUBE Content Governance Global
+aliases: []
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2011
+founded_source_ids:
+- cube-leadership
+founders:
+- Ben Richmond
+description: 'Private-equity backed: Hg took a stake from Bregal Milestone in March 2024.
+  Around 1,000 customers in banking, insurance, asset management and payments, and about 600
+  staff. Acquisitions include Thomson Reuters'' Regulatory Intelligence and Oden businesses,
+  Reg-Room, Acin, Kodex AI and 4CRisk.ai. Launched RegPlatform Intel for mid-market firms
+  in 2025.'
+market:
+  jurisdictions: []
+  geographic_markets:
+  - United Kingdom
+  - United States
+  - Europe
+  - Asia-Pacific
+  practice_areas:
+  - regulatory_compliance
+  - finance
+  source_ids:
+  - cube-hg
+  - cube-tr
+product:
+  product_names:
+  - name: RegPlatform
+    does: Tracks and analyses regulatory change worldwide
+  - name: RegBrain
+    does: CUBE's AI engine for reading and classifying regulation
+  - name: RegPlatform Intel
+    does: Regulatory intelligence for mid-market firms
+  capabilities:
+  - regulatory_mapping
+  - legal_research
+  - knowledge_management
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - cube-leadership
+  - cube-hg
+approach:
+  grounding:
+  - curated_corpus
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: true
+  model_partners: []
+  source_ids:
+  - cube-hg
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2024-03-20'
+    round_type: growth
+    amount_usd: null
+    lead_investors:
+    - Hg
+    source_ids:
+    - cube-hg
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

@@ -1,0 +1,128 @@
+id: pandektes
+name: Pandektes
+website: https://pandektes.com
+headquarters:
+  city: Copenhagen
+  country: Denmark
+what_they_do: 'AI legal research for European law: lawyers find the relevant legislation,
+  court decisions and answers to legal questions. It is opening its legal document collection
+  to other legal tech and AI products through an API.'
+what_sets_them_apart: 'Positions itself as the legal data layer for AI, not only a research
+  app: its curated collection of European legal sources will be available to other products
+  through an API.'
+what_sets_them_apart_source_ids:
+- pandektes-series-a
+classification:
+  primary_category: legal_research
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+  - in_house_legal
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Series A EUR 13.5M (October 2026, led by Alstin Capital); seed EUR 2.9M (Feb 2025).
+    Total EUR 17.5M, not converted to USD. Founded 2022 or 2023 depending on source. Founders
+    have no legal background. Close to the 'data layer for legal AI' thesis; watch the API.
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2022
+founded_source_ids:
+- pandektes-series-a
+founders:
+- Casper Laursen
+- Søren Brokær
+description: Serves 500+ customers across Denmark, Germany and Switzerland, with about 55
+  employees and revenue reported up sixfold in a year. The Series A funds expansion across
+  Europe and into North America.
+market:
+  jurisdictions:
+  - Denmark
+  - Germany
+  - Switzerland
+  geographic_markets:
+  - Europe
+  practice_areas:
+  - general
+  source_ids:
+  - pandektes-series-a
+product:
+  product_names:
+  - name: Pandektes
+    does: AI legal research across legislation and case law
+  - name: Pandektes API
+    does: Access to its legal document collection for other products
+  capabilities:
+  - legal_research
+  - case_law_search
+  - question_answering
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - pandektes-series-a
+  - pandektes-seed
+approach:
+  grounding:
+  - curated_corpus
+  - retrieval_citations
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids:
+  - pandektes-series-a
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2026-10
+    round_type: series_a
+    amount_usd: null
+    lead_investors:
+    - Alstin Capital
+    source_ids:
+    - pandektes-series-a
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

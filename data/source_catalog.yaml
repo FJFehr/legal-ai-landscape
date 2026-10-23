@@ -1,0 +1,137 @@
+# Where we look for information, in order of preference.
+#
+# This is a catalog of *outlets*. It is different from data/sources.yaml, which lists
+# the individual pages we actually cite. When you cite something from one of these
+# outlets, add it to sources.yaml with the source_type and publisher shown here,
+# and give the figure the basis shown here.
+#
+# Tiers:
+#   1 primary    The company itself or an official register. Cite directly.
+#   2 reporting  Specialist legal-tech press. Cite directly; prefer the press
+#                release it quotes, if there is one.
+#   3 discovery  Directories and market research. Use them to find companies and
+#                cross-check. Cite only for facts no tier 1-2 source covers, and
+#                mark those figures third_party_estimate.
+
+company-website:
+  name: Company websites and official announcements
+  tier: 1
+  url: null                     # Each company's own site, newsroom, blog and press releases
+  source_type: company_website  # Use "announcement" for press releases and funding posts
+  publisher: (the company)
+  basis: company_reported
+  good_for: [what_they_do, product_names, capabilities, customer_segments, latest_round, latest_valuation, employees, revenue]
+  how_to_use: >-
+    The first stop for what a product does and for funding announcements. Expect
+    marketing language: describe capabilities neutrally and leave superlatives out.
+    Thresholds like "1,000+ employees" or "$200M+ ARR" become min values or lower bounds.
+
+sec-edgar:
+  name: SEC EDGAR
+  tier: 1
+  url: https://www.sec.gov/edgar/search/
+  source_type: filing
+  publisher: U.S. Securities and Exchange Commission
+  basis: company_reported       # Filed by the company itself, under legal obligation
+  good_for: [legal_name, headquarters, latest_round, total_funding_usd]
+  how_to_use: >-
+    Search the company's legal name and open its Form D filings (private placements).
+    A Form D gives the total offering amount, the amount sold so far and the date of
+    first sale. It never gives a valuation, it may cover only part of an announced
+    round, and companies don't always file one. Use it to confirm a round's amount
+    and date, not to replace the announcement. Only covers US issuers.
+
+companies-house:
+  name: Companies House
+  tier: 1
+  url: https://find-and-update.company-information.service.gov.uk/
+  source_type: filing
+  publisher: Companies House (UK)
+  basis: company_reported
+  good_for: [legal_name, founded_year, headquarters, founders, status, parent_company]
+  how_to_use: >-
+    The official UK register: incorporation date, registered office, officers,
+    persons with significant control, and filed accounts. SH01 forms (allotment of
+    shares) can confirm when a UK company raised money. Check whether the UK entity
+    is the parent company or only a subsidiary of a US or EU group. Small companies
+    file abbreviated accounts, which usually show no revenue. There's a free API
+    (needs a key).
+
+stanford-codex-techindex:
+  name: Stanford CodeX TechIndex
+  tier: 3
+  url: https://techindex.law.stanford.edu/
+  source_type: database
+  publisher: Stanford CodeX
+  basis: third_party_estimate
+  good_for: [discovery, classification, website, headquarters]
+  how_to_use: >-
+    A curated academic index of legal-tech companies, grouped by category. Best
+    for finding companies to add and checking how others classify them. It has no
+    funding data; confirm facts on the company's own site.
+
+iqdoc:
+  name: IQdoc Research, "The State of Legal AI"
+  tier: 3
+  url: https://www.iqdoc.app/research/state-of-legal-ai
+  source_type: database
+  publisher: IQdoc
+  basis: third_party_estimate
+  good_for: [discovery, latest_round, total_funding_usd, founded_year, product_names, classification]
+  how_to_use: >-
+    A dated market snapshot (August 2026) covering 95 funded AI-native legal
+    companies and 269 products. Gives disclosed funding with a high, medium or low
+    confidence flag, segment, founding year and region. It has no headcounts and
+    few revenue figures. Use it to find companies and cross-check funding totals,
+    and record the snapshot date as as_of. Prefer the announcement it relies on.
+
+legaltech-atlas:
+  name: LegalTech Atlas
+  tier: 3
+  url: https://legaltechatlas.com/map
+  source_type: database
+  publisher: LegalTech Atlas
+  basis: third_party_estimate
+  good_for: [discovery, classification, product_names]
+  how_to_use: >-
+    A directory and map of legal-tech companies, products, investors and categories.
+    Listings are partly submitted by vendors, so treat it as a lead list: confirm
+    every fact on the company's site or in reporting.
+
+artificial-lawyer:
+  name: Artificial Lawyer
+  tier: 2
+  url: https://www.artificiallawyer.com
+  source_type: news
+  publisher: Artificial Lawyer
+  basis: independently_reported
+  good_for: [what_they_do, latest_round, product_names, status, competitive]
+  how_to_use: >-
+    The main specialist source on legal AI: funding, launches, acquisitions and
+    interviews. Our first stop for news. Interviews are useful context for the
+    analyst view, but quotes are the company's own claims.
+
+legal-it-insider:
+  name: Legal IT Insider
+  tier: 2
+  url: https://legaltechnology.com
+  source_type: news
+  publisher: Legal IT Insider
+  basis: independently_reported
+  good_for: [latest_round, customer_segments, status]
+  how_to_use: >-
+    Supplements Artificial Lawyer. It's strongest on UK and European news, law-firm
+    deployments and named customers.
+
+lawsites:
+  name: LawSites (LawNext)
+  tier: 2
+  url: https://www.lawnext.com
+  source_type: news
+  publisher: LawNext
+  basis: independently_reported
+  good_for: [what_they_do, latest_round, product_names, capabilities]
+  how_to_use: >-
+    Bob Ambrogi's blog. It supplements Artificial Lawyer and is strongest on US
+    legal research and practice tools, with detailed product write-ups. Older
+    LawSites links redirect to lawnext.com.

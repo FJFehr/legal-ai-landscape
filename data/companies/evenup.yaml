@@ -1,0 +1,117 @@
+id: evenup
+name: EvenUp
+legal_name: null
+aliases: []
+website: https://www.evenuplaw.com
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2019
+headquarters:
+  city: San Francisco
+  country: United States
+founders:
+  - Rami Karabibar
+  - Raymond Mieszaniec
+  - Saam Mashhad
+
+what_they_do: >-
+  AI products for personal-injury law firms, used to prepare and value injury
+  claims.
+what_sets_them_apart: >-
+  Focused only on personal-injury claims; backed by REV, the venture arm of
+  RELX (owner of LexisNexis), and reports more than 2,000 law-firm customers.
+what_sets_them_apart_source_ids: [evenup-series-e-bl]
+description: null
+
+classification:
+  primary_category: litigation
+  secondary_categories: []
+  customer_segments:
+    - law_firms
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [litigation]
+  source_ids: [evenup-series-e-bl]
+
+product:
+  product_names: []
+  capabilities:
+    - drafting
+    - document_review
+  integrations: []
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [evenup-series-e-bl]
+
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: 385000000
+  total_funding_as_of: 2025-10-07
+  total_funding_basis: independently_reported
+  total_funding_source_ids: [evenup-series-e-bl]
+  latest_round:
+    date: 2025-10-07
+    round_type: series_e
+    amount_usd: 150000000
+    lead_investors: [Bessemer Venture Partners]
+    source_ids: [evenup-series-e-bl]
+  latest_valuation:
+    amount_usd: 2000000000
+    date: 2025-10-07
+    valuation_type: unknown
+    basis: independently_reported
+    source_ids: [evenup-series-e-bl]
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Valuation is a lower bound ("over $2 billion"). Customer count is
+    company-reported. Founders and HQ from secondary profiles and a July 2025
+    HQ-move release.
+
+sources: []

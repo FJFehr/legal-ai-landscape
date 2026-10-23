@@ -1,0 +1,122 @@
+id: relativity
+name: Relativity
+legal_name: null
+aliases: []
+website: https://relativity.com
+status: active
+parent_company: null
+ai_native: false
+founded_year: null
+headquarters:
+  city: Chicago
+  country: United States
+founders: []
+
+what_they_do: >-
+  E-discovery and litigation software. Its cloud platform, renamed Relativity
+  aiR in 2026, uses generative AI for document review, privilege review and
+  case strategy.
+what_sets_them_apart: >-
+  In 2026 it renamed its cloud platform after its AI suite and made AI review
+  and AI privilege review standard features.
+what_sets_them_apart_source_ids: [relativity-air-lawnext]
+description: null
+
+classification:
+  primary_category: litigation
+  secondary_categories: []
+  customer_segments:
+    - law_firms
+    - in_house_legal
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [litigation]
+  source_ids: [relativity-air-lawnext]
+
+product:
+  product_names:
+    - name: Relativity aiR
+      does: "Cloud e-discovery platform, formerly RelativityOne"
+    - name: aiR for Review
+      does: Generative AI document review
+    - name: aiR for Privilege
+      does: AI privilege review
+  capabilities:
+    - document_review
+  integrations: []
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [relativity-air-lawnext]
+
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Privately held; Silver Lake made a strategic investment (a 2021 profile
+    cites a $3.6B valuation), not yet sourced from a primary release, so no
+    funding row. Acquired AI company Gavel in June 2026 (not yet sourced).
+    Founding year not yet sourced.
+
+sources: []

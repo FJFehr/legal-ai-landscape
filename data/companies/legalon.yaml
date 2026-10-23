@@ -1,0 +1,150 @@
+id: legalon
+name: LegalOn Technologies
+legal_name: LegalOn Technologies, Inc.
+aliases: [LegalOn, LegalForce]
+website: https://www.legalontech.com
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2017
+headquarters:
+  city: Tokyo
+  country: Japan
+founders:
+  - Nozomu Tsunoda
+  - Masataka Ogasawara
+
+what_they_do: >-
+  AI contract review and legal workspace software for in-house legal teams.
+  It reviews contracts against attorney-drafted playbooks and makes redlines.
+  It also manages legal intake and matters, and keeps executed contracts in a
+  searchable repository. Most of its customers are in Japan, and it is
+  growing in the US and UK.
+what_sets_them_apart: >-
+  Founded by corporate lawyers, its review guidance and playbooks are written
+  by attorneys on staff. It is the market leader in Japan, used by about a
+  quarter of Japanese public companies.
+what_sets_them_apart_source_ids: [legalon-lawnext-2022, legalon-series-e]
+description: >-
+  Founded in Tokyo as LegalForce and renamed LegalOn Technologies on 1 December
+  2022, when it launched in the US under Global CEO Daniel Lewis, previously a
+  co-founder of Ravel Law. It has hubs in San Francisco and Tokyo, plus offices
+  in London, Munich and Singapore. In October 2025 it acquired Fides, a
+  Munich-based governance and entity-management platform, and it collaborates
+  with OpenAI on building agents.
+
+classification:
+  primary_category: contract_ai
+  secondary_categories:
+    - practice_management
+  customer_segments:
+    - in_house_legal
+    - law_firms
+
+market:
+  jurisdictions: [Japan, United States, United Kingdom]
+  geographic_markets: [Japan, United States, United Kingdom, Germany, Singapore]
+  practice_areas: [commercial]
+  source_ids: [legalon-series-e, legalon-9000-customers, legalon-corporate]
+
+product:
+  product_names:
+    - name: LegalOn Assistant
+      does: Drafts, summarizes and answers questions across contracts and legal resources
+    - name: Contract Review
+      does: Flags risks and redlines against attorney-drafted playbooks
+    - name: Vault
+      does: Searchable repository of executed contracts
+    - name: Matter Management
+      does: Legal intake and matter tracking
+    - name: Fides
+      does: Entity and board management
+    - name: AI agents
+      does: Playbook, Intake, Translate, Triage and Draft agents
+  capabilities:
+    - contract_review
+    - drafting
+    - question_answering
+    - workflow_automation
+    - knowledge_management
+  integrations: []
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [legalon-9000-customers, legalon-series-e, legalon-fides]
+
+approach:
+  grounding: [curated_corpus]
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: true
+  own_models: null
+  model_partners: [OpenAI]
+  source_ids: [legalon-series-e, legalon-lawnext-2022, legalon-9000-customers]
+
+metrics:
+  employees:
+    count: 400
+    min: null
+    max: null
+    as_of: 2022-12-01
+    basis: independently_reported
+    source_ids: [legalon-lawnext-2022]
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: 9000
+    as_of: 2026-08-19
+    definition: organizations
+    source_ids: [legalon-9000-customers]
+
+capital:
+  total_funding_usd: 200000000
+  total_funding_as_of: 2025-07-24
+  total_funding_basis: company_reported
+  total_funding_source_ids: [legalon-series-e]
+  latest_round:
+    date: 2025-07-24
+    round_type: series_e
+    amount_usd: 50000000
+    lead_investors: [Goldman Sachs Growth Equity]
+    source_ids: [legalon-series-e]
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: [spellbook, luminance]
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Customer count is a lower bound ("9,000+", August 2026; 8,000 in February
+    2026). Headcount (400) dates from December 2022; directories list about 140
+    in 2026, which looks like the US entity only, so it is left out. Only the
+    Series D (JPY 13.7B, about $101M, June 2022) and Series E are recorded;
+    seed to Series C are not yet sourced. Cumulative funding was JPY 17.9B
+    after the Series D. No valuation has been disclosed. grounding is
+    curated_corpus and owns_legal_content is true because staff attorneys write
+    the review guidance and playbooks; the product's citation behaviour is not
+    documented, so reasoning_trace is left null. Japanese and US entities are
+    both named "LegalOn Technologies, Inc."; HQ is the Tokyo parent.
+
+sources: []

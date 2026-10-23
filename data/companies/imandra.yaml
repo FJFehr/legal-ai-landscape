@@ -1,0 +1,123 @@
+id: imandra
+name: Imandra
+legal_name: Imandra Inc.
+aliases: []
+website: https://www.imandra.ai
+status: active
+parent_company: null
+ai_native: false
+founded_year: null
+headquarters:
+  city: Austin
+  country: United States
+founders:
+  - Denis Ignatovich
+  - Grant Passmore
+
+what_they_do: >-
+  Automated reasoning engines (ImandraX) that formally verify logic and
+  connect to LLM assistants through MCP as "reasoning as a service". Used to
+  model and verify trading algorithms and compliance engines in financial
+  services.
+what_sets_them_apart: >-
+  Uses formal verification rather than language models alone: conclusions are
+  proved by a logic engine, and the full reasoning can be inspected.
+what_sets_them_apart_source_ids: [imandrax-site, imandra-universe]
+description: null
+
+classification:
+  primary_category: horizontal_ai
+  secondary_categories: []
+  customer_segments:
+    - professional_services
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [finance, regulatory_compliance]
+  source_ids: [imandrax-site]
+
+product:
+  product_names:
+    - name: "ImandraX"
+      does: "Automated reasoning engine that formally verifies logic"
+    - name: "Imandra Universe"
+      does: "Reasoning as a service for LLM assistants, via MCP"
+    - "CodeLogician"
+  capabilities:
+    - rules_as_code
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [imandra-universe, imandrax-site]
+
+approach:
+  grounding: [formal_verification]
+  verification: [formal_proof]
+  reasoning_trace: full_trace
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: [imandra-universe, imandrax-site]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-22
+  next_review_due: null
+  notes: >-
+    Not legal-specific; a reference point for formal verification combined
+    with LLMs. HQ inferred from the Austin dateline of the June 2025 release.
+    Funding and founding year not yet sourced.
+    founded_year left null: Companies House lists Aesthetic Integration Limited (09028072, incorporated May 2014), which may be Imandra's predecessor, but no source confirms the link.
+
+sources: []

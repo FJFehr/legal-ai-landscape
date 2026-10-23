@@ -1,0 +1,120 @@
+id: xapien
+name: Xapien
+website: https://xapien.com
+headquarters:
+  city: London
+  country: United Kingdom
+what_they_do: 'AI due diligence: runs background checks on prospective partners, clients and
+  donors in minutes, researching public sources to build a due-diligence report on a person
+  or company.'
+what_sets_them_apart: Automates the research behind due diligence and know-your-customer checks
+  for law firms, universities and nonprofits, with a Dow Jones Risk & Compliance partnership.
+what_sets_them_apart_source_ids:
+- xapien-uktn
+classification:
+  primary_category: compliance_ip
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+  - professional_services
+  - in_house_legal
+research:
+  priority: 2
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: 'Series A GBP 8M (~$10M) led by YFM Equity Partners; GBP 14M raised in total. Secondary
+    sources also name Daniel Secretan and Shaun O''Mahony as co-founders. How reports evidence
+    their findings (citations, review) isn''t documented in the cited coverage. Not legal
+    reasoning as such: a research and investigations tool used by legal teams.'
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2018
+founded_source_ids:
+- xapien-uktn
+founders:
+- Chris Green
+description: Customers include Magic Circle law firms, nonprofits and Ivy League and Russell
+  Group universities. About 45 staff after the 2024 Series A, which funds entity resolution,
+  continuous monitoring and US expansion.
+market:
+  jurisdictions: []
+  geographic_markets:
+  - United Kingdom
+  - United States
+  practice_areas:
+  - regulatory_compliance
+  source_ids:
+  - xapien-uktn
+product:
+  product_names:
+  - name: Xapien
+    does: Automated due-diligence and background research reports
+  capabilities:
+  - due_diligence
+  integrations:
+  - Dow Jones Risk & Compliance
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - xapien-uktn
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2024-07-17'
+    round_type: series_a
+    amount_usd: 10000000
+    lead_investors:
+    - YFM Equity Partners
+    source_ids:
+    - xapien-series-a
+    - xapien-uktn
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

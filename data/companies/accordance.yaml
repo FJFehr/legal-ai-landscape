@@ -1,0 +1,123 @@
+id: accordance
+name: Accordance
+website: https://accordance.com
+headquarters:
+  city: San Francisco
+  country: United States
+what_they_do: AI platform for accounting and tax firms that uses multiple AI agents for regulatory
+  research, compliance checks and audit preparation, built on federal, state, local and international
+  tax codes, accounting standards, court precedents and treaties.
+what_sets_them_apart: A multi-agent system trained on a broad library of authoritative tax
+  and accounting sources, built by Stanford AI researchers, with research partnerships with
+  OpenAI, Anthropic and Stanford.
+what_sets_them_apart_source_ids:
+- accordance-seed
+classification:
+  primary_category: compliance_ip
+  secondary_categories: []
+  customer_segments:
+  - professional_services
+  - in_house_tax
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: PitchBook lists a $30M Series A (Dec 2025) that no press coverage confirms; it may
+    be a different company with the same name. Whether answers cite sources or are human-reviewed
+    isn't documented, so approach is blank. 'Outperforms foundation models' is a company claim
+    with no benchmark published.
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2024
+founded_source_ids:
+- accordance-seed
+founders:
+- David Yue
+- Finsam Samson
+description: Investors include Khosla Ventures, General Catalyst, Anthropic, NEA, Bain Capital
+  Ventures, Sequoia Capital and Menlo Ventures. Reported 10x usage growth over six months;
+  rolling out in education (USF School of Law).
+market:
+  jurisdictions:
+  - United States
+  geographic_markets:
+  - United States
+  practice_areas:
+  - tax
+  source_ids:
+  - accordance-seed
+product:
+  product_names:
+  - name: Accordance
+    does: Multi-agent tax and accounting research, compliance checks and audit preparation
+  capabilities:
+  - tax_research
+  - tax_compliance
+  - regulatory_mapping
+  - workflow_automation
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - accordance-seed
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 13000000
+  total_funding_as_of: '2025-09-08'
+  total_funding_basis: company_reported
+  total_funding_source_ids:
+  - accordance-seed
+  latest_round:
+    date: '2025-09-08'
+    round_type: seed
+    amount_usd: 10000000
+    lead_investors:
+    - Khosla Ventures
+    source_ids:
+    - accordance-seed
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

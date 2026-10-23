@@ -1,0 +1,121 @@
+id: marqvision
+name: MarqVision
+website: https://www.marqvision.com
+headquarters:
+  city: Los Angeles
+  country: United States
+what_they_do: 'AI brand protection and IP enforcement: detects counterfeit listings, impersonation,
+  pirated content and unauthorised sellers across 1,500+ marketplaces and social platforms,
+  and takes enforcement action, plus trademark management.'
+what_sets_them_apart: Combines automated detection with legal enforcement (MarqLaw) and revenue
+  recovery, rather than detection alone.
+what_sets_them_apart_source_ids:
+- marqvision-series-b
+classification:
+  primary_category: compliance_ip
+  secondary_categories: []
+  customer_segments:
+  - in_house_legal
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Founded 2020 or 2021 depending on source, so left blank. IQdoc lists ~$85M (USA/Korea).
+    The 2024 $16M round took its Series A to $36M. Enforcement is IP law in practice, but
+    there's no documented legal-reasoning component; how AI detections are reviewed isn't
+    stated.
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: true
+founded_year: null
+founded_source_ids: []
+founders:
+- Mark Lee
+description: Offices in San Francisco, New York, Seoul, Paris, London, Shanghai and Tokyo.
+  Serves brands in beauty, fashion, auto, pharmaceuticals and food and beverage; reports 350+
+  customers.
+market:
+  jurisdictions: []
+  geographic_markets:
+  - United States
+  - Asia-Pacific
+  - Europe
+  practice_areas:
+  - ip
+  source_ids:
+  - marqvision-series-b
+product:
+  product_names:
+  - name: Brand Protection
+    does: Detects and removes counterfeits and impersonation
+  - name: MarqLaw
+    does: Legal enforcement against infringers
+  - Trademark Management
+  - Brand Intelligence Agent
+  capabilities:
+  - workflow_automation
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - marqvision-series-b
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 90000000
+  total_funding_as_of: '2025-09-15'
+  total_funding_basis: company_reported
+  total_funding_source_ids:
+  - marqvision-series-b
+  latest_round:
+    date: '2025-09-15'
+    round_type: series_b
+    amount_usd: 48000000
+    lead_investors:
+    - Peak XV Partners
+    source_ids:
+    - marqvision-series-b
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

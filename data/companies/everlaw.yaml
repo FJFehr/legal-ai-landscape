@@ -1,0 +1,112 @@
+id: everlaw
+name: Everlaw
+legal_name: null
+aliases: []
+website: https://www.everlaw.com
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2010
+headquarters:
+  city: Oakland
+  country: United States
+founders: []
+
+what_they_do: >-
+  Cloud e-discovery and litigation platform that legal teams use to collect,
+  review and analyse evidence and prepare cases.
+what_sets_them_apart: null
+what_sets_them_apart_source_ids: []
+description: null
+
+classification:
+  primary_category: litigation
+  secondary_categories: []
+  customer_segments:
+    - law_firms
+    - in_house_legal
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [litigation]
+  source_ids: [everlaw-series-d]
+
+product:
+  product_names: []
+  capabilities:
+    - document_review
+  integrations: []
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [everlaw-series-d]
+
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2021-11
+    round_type: series_d
+    amount_usd: 202000000
+    lead_investors: [TPG Growth]
+    source_ids: [everlaw-series-d]
+  latest_valuation:
+    amount_usd: 2000000000
+    date: 2021-11
+    valuation_type: unknown
+    basis: company_reported
+    source_ids: [everlaw-series-d]
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Valuation is a lower bound ("over $2 billion") from 2021; 2026 figures are
+    database estimates only. AI features not yet sourced. Everlaw is a
+    connector in Google's and Anthropic's legal offerings.
+
+sources: []

@@ -1,0 +1,117 @@
+id: citeproof
+name: CiteProof
+legal_name: null
+aliases: []
+website: https://getciteproof.com
+status: active
+parent_company: null
+ai_native: false
+founded_year: null
+headquarters:
+  city: null
+  country: United States
+founders: []
+
+what_they_do: >-
+  Online tool that checks briefs by resolving each citation against public
+  records (CourtListener for cases, GovInfo for the US Code) and, on paid
+  plans, comparing quotations with the source text. Uses no language models.
+what_sets_them_apart: >-
+  Fully deterministic, with no AI in the check; paid checks produce a
+  downloadable Verification Record. It leaves good-law questions to citators.
+what_sets_them_apart_source_ids: [citeproof-home, citeproof-register]
+description: null
+
+classification:
+  primary_category: litigation
+  secondary_categories: []
+  customer_segments:
+    - law_firms
+    - consumers
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [litigation]
+  source_ids: [citeproof-home]
+
+product:
+  product_names:
+    - name: CiteProof
+      does: Checks citation existence and quote accuracy against public court records
+  capabilities:
+    - citation_verification
+  integrations: []
+  deployment: null
+  pricing_model: usage
+  public_pricing_url: null
+  source_ids: [citeproof-home, citeproof-register]
+
+approach:
+  grounding: []
+  verification: [citation_check, quote_check]
+  reasoning_trace: exportable_audit_log
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: [citeproof-home]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Operator, founders and location not stated; the site is hosted in
+    California. $49 per brief, $199 for five, $499 a month for firms.
+    founded_year left null: operator and founding date not stated.
+
+sources: []

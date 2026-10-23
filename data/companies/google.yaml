@@ -1,0 +1,147 @@
+id: google
+name: Google
+legal_name: Alphabet Inc.
+aliases: []
+website: https://cloud.google.com
+status: active
+parent_company: null
+ai_native: false
+founded_year: 1998
+founded_source_ids: [google-our-story]
+headquarters:
+  city: Mountain View
+  country: United States
+founders: []
+
+what_they_do: >-
+  Builds Gemini AI models. Gemini Enterprise for Legal (preview, August 2026)
+  adds legal agents and skills, including citation verification and regulation
+  monitoring, with connectors to CourtListener, Thomson Reuters, Harvey,
+  Legora and document systems.
+what_sets_them_apart: >-
+  A foundation-model maker with a legal layer: Gemini agents for citation
+  verification and regulation monitoring, connected to CourtListener, Thomson
+  Reuters, Harvey and Legora.
+what_sets_them_apart_source_ids: [google-gemini-legal]
+description: >-
+  Gemini Enterprise for Legal launched in preview on 25 August 2026. Its named
+  skills are brief drafting, citation verification, contract lifecycle
+  management, regulatory horizon scanning and data subject access requests.
+  It connects to legal tools over MCP, and early customers include Cleary,
+  Freshfields, Weil and Williams & Connolly.
+
+classification:
+  primary_category: horizontal_ai
+  secondary_categories:
+    - general_legal_ai
+  customer_segments:
+    - law_firms
+    - in_house_legal
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [general]
+  source_ids: [google-gemini-legal]
+
+product:
+  product_names:
+    - name: "Gemini Enterprise for Legal"
+      does: "Legal agents and skills (preview, August 2026)"
+  capabilities:
+    - citation_verification
+    - drafting
+    - contract_review
+    - regulatory_mapping
+    - workflow_automation
+  integrations:
+    - CourtListener
+    - Thomson Reuters
+    - Harvey
+    - Legora
+    - iManage
+    - NetDocuments
+    - RelativityOne
+    - Everlaw
+    - Docusign
+    - Solve Intelligence
+    - Courtroom5
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [google-gemini-legal]
+
+approach:
+  grounding: [retrieval_citations]
+  verification: [citation_check]
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: true
+  model_partners: []
+  source_ids: [google-gemini-legal]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Horizontal AI provider, tracked for its legal moves only. Google says
+    outputs are grounded in primary legal authority; the release does not
+    explain how citation verification works. UK availability not stated.
+    The platform has audit logging and governance controls, but that is an
+    activity log for IT and risk teams, not a documented reasoning trace, so
+    reasoning_trace stays null. Customer data stays within the organization's
+    cloud perimeter and is not used to train base models. Re-checked against
+    the release on 2026-10-23.
+    Google Inc. was incorporated in 1998; Alphabet Inc. became its holding company in 2015.
+
+sources: []

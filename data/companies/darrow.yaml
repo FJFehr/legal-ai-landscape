@@ -1,0 +1,117 @@
+id: darrow
+name: Darrow
+legal_name: null
+aliases: []
+website: https://www.darrow.ai
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2020
+headquarters:
+  city: Tel Aviv
+  country: Israel
+founders:
+  - Evyatar Ben Artzi
+  - Gila Hayat
+  - Elad Spiegelman
+
+what_they_do: >-
+  AI that scans public information, such as consumer complaints, regulatory
+  documents and SEC filings, to find potential legal violations and support
+  class-action and other plaintiff cases.
+what_sets_them_apart: >-
+  Finds new cases for plaintiff firms rather than working on existing ones.
+what_sets_them_apart_source_ids: [darrow-series-b-calcalist]
+description: null
+
+classification:
+  primary_category: litigation
+  secondary_categories: []
+  customer_segments:
+    - law_firms
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [litigation]
+  source_ids: [darrow-series-b-calcalist]
+
+product:
+  product_names: []
+  capabilities:
+    - legal_research
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [darrow-series-b-calcalist]
+
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: 54000000
+  total_funding_as_of: 2023-09
+  total_funding_basis: independently_reported
+  total_funding_source_ids: [darrow-series-b-calcalist]
+  latest_round:
+    date: 2023-09
+    round_type: series_b
+    amount_usd: 35000000
+    lead_investors: [Georgian]
+    source_ids: [darrow-series-b-calcalist]
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    Also has a New York office; Dealroom lists New York as HQ. Total funding
+    $54M after the Series B per Calcalist; later reports say $59-63M. Elad
+    Spiegelman is no longer active in the company. Reportedly targeting up to
+    $100M revenue in 2026 (Law360, paywalled).
+
+sources: []

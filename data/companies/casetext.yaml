@@ -1,0 +1,107 @@
+id: casetext
+name: Casetext
+legal_name: null
+aliases: []
+website: https://casetext.com
+status: acquired
+parent_company: Thomson Reuters
+ai_native: null
+founded_year: 2013
+founded_source_ids:
+- casetext-orrick
+headquarters:
+  city: null
+  country: United States
+founders: []
+what_they_do: AI legal research and CoCounsel, which Casetext launched in 2023 as an AI legal assistant
+  built on GPT-4; customers included more than 10,000 law firms and corporate legal departments. CoCounsel
+  is now Thomson Reuters' AI assistant.
+what_sets_them_apart: null
+what_sets_them_apart_source_ids: []
+description: null
+classification:
+  primary_category: legal_research
+  secondary_categories: []
+  customer_segments:
+  - law_firms
+  - in_house_legal
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: []
+  source_ids: []
+product:
+  product_names: []
+  capabilities:
+  - legal_research
+  - case_law_search
+  - drafting
+  - document_review
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: &id001
+  - casetext-orrick
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: '2023-06-27'
+    round_type: acquisition
+    amount_usd: 650000000
+    lead_investors:
+    - Thomson Reuters
+    source_ids: *id001
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Price is $650M in cash. Described as California-based; city not stated in the source. Jake Heller
+    was CEO; founders not confirmed from a primary source. Pablo Arredondo later joined Clio to lead its
+    judiciary business.
+sources: []

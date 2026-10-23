@@ -1,0 +1,114 @@
+id: twin1
+name: Twin1 AI
+website: https://twin1.ai
+headquarters:
+  city: London
+  country: United Kingdom
+what_they_do: Builds AI 'digital twins' of individual professionals from their emails, meetings,
+  documents and workplace systems, with access kept under the user's control.
+what_sets_them_apart: Models a person's expertise and context rather than a body of law. Founded
+  by the team behind Eigen (sold to Sirion), with Orrick as a strategic investor.
+what_sets_them_apart_source_ids:
+- twin1-seed-al
+classification:
+  primary_category: horizontal_ai
+  secondary_categories:
+  - practice_management
+  customer_segments:
+  - law_firms
+  - professional_services
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: IQdoc files it under research & knowledge. Low overlap with legal reasoning; kept
+    as a UK reference point for well-funded legal-adjacent AI.
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2025
+founders:
+- Lewis Liu
+- Tom Cahn
+- Huiting Liu
+- Jonathan Budd
+description: Deployed across legal, financial services and energy; customers include Linklaters,
+  Orrick, Dechert, Customers Bank and Aegis Energy. Offices in London and San Mateo.
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas:
+  - general
+  source_ids:
+  - twin1-seed-al
+product:
+  product_names: []
+  capabilities:
+  - knowledge_management
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - twin1-seed-al
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 20000000
+  total_funding_as_of: '2026-08-20'
+  total_funding_basis: independently_reported
+  total_funding_source_ids:
+  - twin1-seed-al
+  latest_round:
+    date: '2026-08-20'
+    round_type: seed
+    amount_usd: 20000000
+    lead_investors:
+    - Bessemer Venture Partners
+    - Tribeca Venture Partners
+    - Aramco Ventures
+    source_ids:
+    - twin1-seed-al
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

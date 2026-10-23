@@ -1,0 +1,140 @@
+id: harvey
+name: Harvey
+legal_name: null
+aliases: []
+website: https://www.harvey.ai
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2022
+headquarters:
+  city: San Francisco
+  country: United States
+founders:
+  - Winston Weinberg
+  - Gabriel Pereyra
+
+what_they_do: >-
+  An enterprise AI platform for law firms and in-house legal teams. Lawyers use
+  it to research, draft, review and analyse large document sets, and to run
+  multi-step legal workflows.
+what_sets_them_apart: >-
+  Built for the largest law firms and legal departments, and investing in its
+  own models, including custom tax models co-built with PwC and OpenAI.
+what_sets_them_apart_source_ids: [harvey-2026-round, harvey-pwc-tax]
+description: >-
+  Sells mainly to large law firms and corporate legal departments, and is
+  reportedly used by most of the Am Law 100. The September 2026 round is partly
+  meant to fund Harvey's own models. Its 2026 acquisitions include Hexus
+  (January), Benchmark (July, AI for asset managers) and Guardrails AI
+  (September, testing and guardrails for AI agents).
+
+classification:
+  primary_category: general_legal_ai
+  secondary_categories:
+    - legal_research
+    - contract_ai
+  customer_segments:
+    - law_firms
+    - in_house_legal
+    - professional_services
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [general, tax]
+  source_ids: [harvey-pwc-tax]
+
+product:
+  product_names:
+    - name: "Assistant"
+      does: "Chat-based research, drafting and Q&A"
+    - name: "Vault"
+      does: "Bulk analysis of large document sets"
+    - "Knowledge"
+    - name: "Workflows"
+      does: "Multi-step legal workflows"
+  capabilities:
+    - legal_research
+    - drafting
+    - document_review
+    - due_diligence
+    - workflow_automation
+    - tax_research
+  integrations: []
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [harvey-home, harvey-pwc-tax, hexus-harvey-yahoo, benchmark-harvey, guardrails-harvey]
+
+approach:
+  grounding: [curated_corpus, retrieval_citations]
+  verification: [human_review]
+  reasoning_trace: cited_answer
+  owns_legal_content: false
+  own_models: true
+  model_partners: [OpenAI]
+  source_ids: [harvey-pwc-tax, harvey-2026-round]
+
+metrics:
+  employees:
+    count: null
+    min: 1001
+    max: 5000
+    as_of: null
+    basis: third_party_estimate
+    source_ids: [harvey-dealroom]
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: 1775000000
+  total_funding_as_of: 2026-09-09
+  total_funding_basis: third_party_estimate
+  total_funding_source_ids: [harvey-sacra]
+  latest_round:
+    date: 2026-09-09
+    round_type: growth
+    amount_usd: 550000000
+    lead_investors: [Diffusion, Lightspeed Venture Partners]
+    source_ids: [harvey-2026-round, harvey-bloomberg-2026-09]
+  latest_valuation:
+    amount_usd: 15500000000
+    date: 2026-09-09
+    valuation_type: post_money
+    basis: company_reported
+    source_ids: [harvey-2026-round]
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: [legora]
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-22
+  next_review_due: null
+  notes: >-
+    Financial claims should be checked against the original announcement
+    before publication; headcount is a third-party range. Bloomberg reports the
+    latest valuation as $15.6B. Total funding is the sum of the rounds in
+    funding_rounds.csv and matches Sacra's figure. Tax: a custom tax model
+    co-built with PwC and OpenAI (2024) covers the UK among 10+ jurisdictions;
+    Harvey reports 91% preference by PwC experts in blind tests (self-reported).
+
+sources: []

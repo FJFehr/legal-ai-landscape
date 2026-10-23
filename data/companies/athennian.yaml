@@ -1,0 +1,119 @@
+id: athennian
+name: Athennian
+website: https://www.athennian.com
+headquarters:
+  city: Calgary
+  country: Canada
+what_they_do: 'Business entity management for legal, tax and finance teams: digitises corporate
+  records and automates workflows for ownership, governance, tax and corporate compliance
+  across jurisdictions.'
+what_sets_them_apart: Specialises in the corporate record of an organisation's entities (nearly
+  400,000 managed at its Series B), rather than in legal research or documents.
+what_sets_them_apart_source_ids:
+- athennian-series-b
+classification:
+  primary_category: practice_management
+  secondary_categories:
+  - compliance_ip
+  customer_segments:
+  - in_house_legal
+  - law_firms
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Series B also reported as CAD 41.5-42M (BetaKit, company site). PitchBook lists a
+    $30M Series B dated April 2025 that doesn't match; unconfirmed. Tracxn names different
+    founders (Andrew Dravucz, Shane Fast, Mark Tinana); the press release names Camara and
+    Malate as co-founders. No AI features in the cited release.
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2017
+founded_source_ids:
+- athennian-series-b
+founders:
+- Adrian Camara
+- Josh Malate
+description: Offices in Calgary and Toronto with staff across the US; over 2,500 users at
+  the 2022 Series B. Clio CEO Jack Newton invested.
+market:
+  jurisdictions: []
+  geographic_markets:
+  - Canada
+  - United States
+  practice_areas:
+  - corporate
+  source_ids:
+  - athennian-series-b
+product:
+  product_names:
+  - name: Athennian
+    does: Entity management and corporate governance workflows
+  capabilities:
+  - workflow_automation
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - athennian-series-b
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 41000000
+  total_funding_as_of: 2026-08
+  total_funding_basis: third_party_estimate
+  total_funding_source_ids:
+  - iqdoc-state-2026
+  latest_round:
+    date: '2022-03-30'
+    round_type: series_b
+    amount_usd: 33000000
+    lead_investors:
+    - Centana Growth Partners
+    source_ids:
+    - athennian-series-b
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

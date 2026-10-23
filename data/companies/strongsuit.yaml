@@ -1,0 +1,124 @@
+id: strongsuit
+name: StrongSuit
+website: https://strongsuit.com
+headquarters:
+  city: null
+  country: United States
+what_they_do: AI litigation platform for legal research and drafting, built on its own database
+  of about 11 million US cases, with automated checks that cited cases are still good law.
+what_sets_them_apart: Owns its case-law database and checks 'good law' automatically, so research
+  answers come with a validity check rather than only a citation.
+what_sets_them_apart_source_ids:
+- strongsuit-2
+- strongsuit-rebrand
+classification:
+  primary_category: legal_research
+  secondary_categories:
+  - litigation
+  customer_segments:
+  - law_firms
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: 'Founders not found; only the CEO is named. HQ unclear (McKinney, TX per one profile;
+    San Francisco dateline). Funding: IQdoc $10M; CB Insights $13M. Founding year 2023 per
+    company profile, unconfirmed. The 2.0 release is a press release; good-law method not
+    detailed.'
+legal_name: null
+aliases:
+- Callidus Legal AI
+- CallidusAI
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2023
+founded_source_ids:
+- strongsuit-rebrand
+founders: []
+description: Rebranded from Callidus Legal AI in November 2025 and released StrongSuit 2.0
+  in December 2025, which won 'Overall Legal Research Solution of the Year' at the 2025 LegalTech
+  Breakthrough Awards. CEO Justin McCallon.
+market:
+  jurisdictions:
+  - United States
+  geographic_markets: []
+  practice_areas:
+  - litigation
+  source_ids:
+  - strongsuit-rebrand
+product:
+  product_names:
+  - name: StrongSuit
+    does: Litigation research and drafting with good-law checks
+  capabilities:
+  - legal_research
+  - case_law_search
+  - citator
+  - drafting
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - strongsuit-2
+  - strongsuit-rebrand
+approach:
+  grounding:
+  - curated_corpus
+  - citator
+  verification:
+  - citation_check
+  reasoning_trace: null
+  owns_legal_content: true
+  own_models: null
+  model_partners: []
+  source_ids:
+  - strongsuit-2
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 10000000
+  total_funding_as_of: 2026-08
+  total_funding_basis: third_party_estimate
+  total_funding_source_ids:
+  - iqdoc-state-2026
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

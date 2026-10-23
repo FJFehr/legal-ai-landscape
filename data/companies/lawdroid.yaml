@@ -1,0 +1,118 @@
+id: lawdroid
+name: LawDroid
+website: https://lawdroid.ai
+headquarters:
+  city: null
+  country: United States
+what_they_do: 'AI legal assistants for lawyers and legal aid: LawDroid Copilot automates legal
+  research, document summaries and letter drafting, alongside client-intake chatbots and a
+  legal-aid plug-in built on Claude.'
+what_sets_them_apart: Long-running legal chatbot company (it automated company incorporation
+  via chat as early as 2017) now focused on AI-empowered access to justice and legal-aid tools.
+what_sets_them_apart_source_ids:
+- lawdroid-al-2017
+- lawdroid-lawnext-2026
+classification:
+  primary_category: general_legal_ai
+  secondary_categories:
+  - legal_services
+  customer_segments:
+  - law_firms
+  - smb
+  - government
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: No funding rounds found. Founder Tom Martin also teaches at Suffolk University Law
+    School and writes the LawDroid Manifesto. The Legal Aid Plugin on Claude is mentioned
+    in a podcast summary (unconfirmed). Site moved to lawdroid.ai; HQ and founding year not
+    yet sourced.
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: true
+founded_year: null
+founded_source_ids: []
+founders:
+- Tom Martin
+description: null
+market:
+  jurisdictions:
+  - United States
+  geographic_markets: []
+  practice_areas:
+  - general
+  source_ids:
+  - lawdroid-lawnext-2026
+product:
+  product_names:
+  - name: LawDroid Copilot
+    does: AI assistant for research, summaries and drafting
+  - Legal Aid Plugin
+  capabilities:
+  - legal_research
+  - drafting
+  - question_answering
+  - workflow_automation
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - lawdroid-lawnext-2026
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

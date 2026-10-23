@@ -1,0 +1,114 @@
+id: indian-kanoon
+name: Indian Kanoon
+website: https://indiankanoon.org
+headquarters:
+  city: null
+  country: India
+what_they_do: 'Free search engine for Indian law: case law and legislation from Indian courts
+  and legislatures, searchable by anyone.'
+what_sets_them_apart: Free, open access to Indian legal materials built from publicly available
+  law data, started by an engineer rather than a lawyer.
+what_sets_them_apart_source_ids:
+- indiankanoon-voxpop
+classification:
+  primary_category: legal_research
+  secondary_categories: []
+  customer_segments:
+  - consumers
+  - law_firms
+research:
+  priority: 3
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: No AI features found. City given as Bengaluru (Tracxn) or Coimbatore (ZoomInfo);
+    left blank. Funding and business model not documented. Free-access counterpart to Manupatra
+    and CaseMine in India.
+legal_name: null
+aliases: []
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2008
+founded_source_ids:
+- indiankanoon-voxpop
+founders:
+- Sushant Sinha
+description: Development began in summer 2007 as a part-time project during the founder's
+  PhD at the University of Michigan; publicly announced on 4 January 2008.
+market:
+  jurisdictions:
+  - India
+  geographic_markets: []
+  practice_areas:
+  - general
+  source_ids:
+  - indiankanoon-voxpop
+product:
+  product_names:
+  - name: Indian Kanoon
+    does: Free search of Indian case law and legislation
+  capabilities:
+  - case_law_search
+  - legal_research
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - indiankanoon-voxpop
+approach:
+  grounding:
+  - curated_corpus
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids:
+  - indiankanoon-voxpop
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: null
+    round_type: null
+    amount_usd: null
+    lead_investors: []
+    source_ids: []
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

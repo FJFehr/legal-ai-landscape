@@ -1,0 +1,123 @@
+id: spotdraft
+name: SpotDraft
+legal_name: Draftspotting Technologies Pvt Ltd
+aliases: []
+website: https://www.spotdraft.com
+status: active
+parent_company: null
+ai_native: false
+founded_year: 2017
+headquarters:
+  city: New York
+  country: United States
+founders:
+  - Shashank Bijapur
+  - Madhav Bhagat
+  - Rohith Salim
+
+what_they_do: >-
+  AI contract lifecycle management for in-house legal teams: drafting, review,
+  approval, signature and a contract repository. Its VerifAI feature reviews
+  contracts with AI.
+what_sets_them_apart: >-
+  Took a strategic investment from Qualcomm Ventures in January 2026 to run AI
+  on-device for enterprise legal work.
+what_sets_them_apart_source_ids: [spotdraft-qualcomm]
+description: null
+
+classification:
+  primary_category: contract_ai
+  secondary_categories: []
+  customer_segments:
+    - in_house_legal
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [commercial]
+  source_ids: [spotdraft-series-b-blog]
+
+product:
+  product_names:
+    - name: VerifAI
+      does: AI contract review
+  capabilities:
+    - contract_review
+    - drafting
+    - workflow_automation
+  integrations: []
+  deployment: saas
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [spotdraft-series-b-blog]
+
+approach:
+  grounding: []
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids: []
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: null
+  total_funding_as_of: null
+  total_funding_basis: null
+  total_funding_source_ids: []
+  latest_round:
+    date: 2026-01-26
+    round_type: series_b
+    amount_usd: 8000000
+    lead_investors: [Qualcomm Ventures]
+    source_ids: [spotdraft-qualcomm]
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-23
+  next_review_due: null
+  notes: >-
+    HQ is reported variously as New York, Bengaluru, Noida and Gurugram (the
+    legal entity's registered office); New York is the most specific
+    description and is unconfirmed. Series B reported as $54M or $56M; the
+    January 2026 round is a Series B extension. Founders include Rohith Salim
+    per Inc42.
+
+sources: []

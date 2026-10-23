@@ -1,0 +1,125 @@
+id: alexi
+name: Alexi
+website: https://www.alexi.com
+headquarters:
+  city: Toronto
+  country: Canada
+what_they_do: 'AI legal research for litigators: it finds the most authoritative primary law
+  for a question, organises the key legal principles into a research memo, identifies issues
+  and arguments, and automates routine litigation tasks.'
+what_sets_them_apart: Produces a structured research memo built from primary law rather than
+  a chat answer, aimed at litigators at firms of every size.
+what_sets_them_apart_source_ids:
+- alexi-series-a
+classification:
+  primary_category: legal_research
+  secondary_categories:
+  - litigation
+  customer_segments:
+  - law_firms
+  - in_house_legal
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: '2026-10-23'
+  next_review_due: null
+  notes: Series A CAD 15M (~US$11M, June 2024) led by Drive Capital; CAD 4.5M venture debt
+    from TD (Feb 2025). Over CAD 20M raised at the Series A. PitchBook lists a Series B (March
+    2025) that isn't confirmed. Jurisdictions inferred from its Canadian base and US expansion;
+    how memos cite authorities isn't documented in detail.
+legal_name: null
+aliases:
+- Alexsei
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2017
+founded_source_ids:
+- alexi-series-a
+founders:
+- Mark Doble
+- Sam Bhasin
+description: Customers named include Gowling WLG, McLeod Law and Stewart McKelvey; the company
+  reports several hundred firms and thousands of active litigators.
+market:
+  jurisdictions:
+  - Canada
+  - United States
+  geographic_markets: []
+  practice_areas:
+  - litigation
+  source_ids:
+  - alexi-series-a
+product:
+  product_names:
+  - name: Alexi
+    does: Research memos, issue spotting and litigation drafting
+  capabilities:
+  - legal_research
+  - case_law_search
+  - drafting
+  - question_answering
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids:
+  - alexi-series-a
+approach:
+  grounding:
+  - retrieval_citations
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: null
+  own_models: null
+  model_partners: []
+  source_ids:
+  - alexi-series-a
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+capital:
+  total_funding_usd: 20000000
+  total_funding_as_of: 2026-08
+  total_funding_basis: third_party_estimate
+  total_funding_source_ids:
+  - iqdoc-state-2026
+  latest_round:
+    date: '2025-02-11'
+    round_type: debt
+    amount_usd: null
+    lead_investors:
+    - TD Innovation Partners
+    source_ids:
+    - alexi-debt
+  latest_valuation:
+    amount_usd: null
+    date: null
+    valuation_type: null
+    basis: null
+    source_ids: []
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+sources: []

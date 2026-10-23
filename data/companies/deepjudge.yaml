@@ -1,0 +1,126 @@
+id: deepjudge
+name: DeepJudge
+legal_name: null
+aliases: []
+website: https://www.deepjudge.ai
+status: active
+parent_company: null
+ai_native: true
+founded_year: 2021
+headquarters:
+  city: Zurich
+  country: Switzerland
+founders:
+  - Paulina Grnarova
+  - Kevin Roth
+  - Yannic Kilcher
+
+what_they_do: >-
+  AI search and knowledge discovery over a law firm's own documents. It indexes
+  the firm's document management systems so lawyers can find precedents and
+  expertise, and get AI answers grounded in the firm's past work.
+what_sets_them_apart: >-
+  Searches a firm's own documents rather than public law, turning its past
+  work into searchable precedents and expertise.
+what_sets_them_apart_source_ids: [deepjudge-forbes-2025]
+description: >-
+  Founded by former Google researchers with ETH Zurich PhDs. Clients include
+  Freshfields, Holland & Knight, Cozen O'Connor, ArentFox Schiff and Schoenherr.
+
+classification:
+  primary_category: general_legal_ai
+  secondary_categories:
+    - legal_research
+  customer_segments:
+    - law_firms
+
+market:
+  jurisdictions: []
+  geographic_markets: []
+  practice_areas: [general]
+  source_ids: []
+
+product:
+  product_names:
+    - name: "Enterprise Search"
+      does: "Search across the firm's document management systems"
+    - name: "Knowledge Assistant"
+      does: "Generative answers grounded in the firm's own documents"
+    - "SuperSearch"
+  capabilities:
+    - enterprise_search
+    - knowledge_management
+    - question_answering
+  integrations: []
+  deployment: null
+  pricing_model: null
+  public_pricing_url: null
+  source_ids: [deepjudge-forbes-2025, deepjudge-seed]
+
+approach:
+  grounding: [retrieval_citations]
+  verification: []
+  reasoning_trace: null
+  owns_legal_content: false
+  own_models: null
+  model_partners: []
+  source_ids: [deepjudge-forbes-2025]
+
+metrics:
+  employees:
+    count: null
+    min: null
+    max: null
+    as_of: null
+    basis: null
+    source_ids: []
+  revenue:
+    amount_usd: null
+    metric: null
+    period_end: null
+    basis: null
+    source_ids: []
+  customers:
+    count: null
+    as_of: null
+    definition: null
+    source_ids: []
+
+capital:
+  total_funding_usd: 51900000
+  total_funding_as_of: 2025-11-04
+  total_funding_basis: independently_reported
+  total_funding_source_ids: [deepjudge-seed, deepjudge-series-a]
+  latest_round:
+    date: 2025-11-04
+    round_type: series_a
+    amount_usd: 41200000
+    lead_investors: [Felicis]
+    source_ids: [deepjudge-series-a, deepjudge-forbes-2025]
+  latest_valuation:
+    amount_usd: 300000000
+    date: 2025-11-04
+    valuation_type: pre_money
+    basis: independently_reported
+    source_ids: [deepjudge-series-a, deepjudge-forbes-2025]
+  # Detailed historical rounds belong in data/funding_rounds.csv
+
+competitive:
+  direct_competitor_ids: []
+  differentiation_notes: null
+  strengths: []
+  limitations: []
+  analyst_notes: null
+  analyst_source_ids: []
+
+research:
+  priority: 1
+  status: partially_verified
+  owner: null
+  last_reviewed: 2026-10-22
+  next_review_due: null
+  notes: >-
+    Third-party headcount estimates range from about 34 to 94, so they are left
+    out. Valuation is approximate. SuperSearch launched March 2026.
+
+sources: []
