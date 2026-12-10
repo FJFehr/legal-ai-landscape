@@ -17,9 +17,10 @@
     "https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js",
     "https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js",
   ];
-  // The Analysis tab is hidden for now: add "analysis" back here and drop `hidden` from its
-  // link in index.html to restore it. Until then ?view=analysis opens Companies.
-  const VIEWS = ["companies", "iqdoc", "benchmarks"];
+  // The Analysis and IQdoc tabs are hidden for now: add "analysis" or "iqdoc" back here and
+  // drop `hidden` from its link in index.html to restore it. Until then ?view=analysis and
+  // ?view=iqdoc open Companies.
+  const VIEWS = ["companies", "benchmarks"];
   const ALIASES = { market: "iqdoc" };   // earlier name of the IQdoc tab, kept so old links work
   // Markdown documents rendered on this site: where a relative link to them should go.
   const IN_SITE = {
@@ -236,6 +237,7 @@
         <section class="an-section bm-first">
           <h2>Legal benchmarks</h2>
           <p class="an-sub">${rows.length} benchmarks for legal reasoning and legal tasks, from academic groups, independent evaluators and vendors.
+            Each row gives the jurisdiction and language it covers, and the licence of its data and code where one is stated.
             Sorted by citations (Semantic Scholar), then Hugging Face downloads (last 30 days), then GitHub stars${asOf ? `, as of ${esc(asOf)}` : ""}; or by year.
             Facts come from each benchmark's paper or page; findings marked "IQdoc review" come from IQdoc's benchmark review.</p>
           <div class="bm-filters">
@@ -420,26 +422,33 @@
       return c ? `<a class="company-link" data-company="${esc(c.id)}" href="?view=companies#open=${esc(c.id)}">${esc(r.run_by)}</a>` : esc(r.run_by);
     };
     const num = (n) => (n == null ? null : n.toLocaleString());
+    const list = (xs) => (xs?.length ? xs.map((x) => `<div>${esc(x)}</div>`).join("") : `<span class="sub">Not stated</span>`);
+    // Data licence (Hugging Face card) and code licence (GitHub), each linking to where it is stated.
+    const licence = (l = {}) => {
+      const one = (label, name, url) => name && `<div><span class="sub">${label}</span> <a href="${esc(url)}" target="_blank" rel="noopener">${esc(/^(unknown|other)$/i.test(name) ? "Unknown" : name.toUpperCase())}</a></div>`;
+      return [one("Data", l.data, l.data_url), one("Code", l.code, l.code_url)].filter(Boolean).join("") || `<span class="sub">None stated</span>`;
+    };
     const popularity = (p = {}) => {
       const parts = [p.citations != null && `${num(p.citations)} citations`, p.hf_downloads != null && `${num(p.hf_downloads)} downloads`,
         p.github_stars != null && `${num(p.github_stars)} stars`].filter(Boolean);
       return parts.length ? parts.map((x) => `<div>${x}</div>`).join("") : `<span class="sub">—</span>`;
     };
     return `<div class="mk-scroll"><table class="an-rank mk-table bm-table">
-      <thead><tr><th>Benchmark</th><th>Built and marked by</th><th>Tests</th><th>Key finding</th><th>Use</th><th>Links</th></tr></thead>
+      <thead><tr><th>Benchmark</th><th>Jurisdiction</th><th>Language</th><th>Built and marked by</th><th>Tests</th><th>Key finding</th><th>Use</th><th>Licence</th><th>Links</th></tr></thead>
       <tbody>${rows.map((r, i) => {
         const links = Object.entries(r.links || {});
-        const coverage = [...(r.jurisdictions || []), ...(r.languages || [])].filter((x, i, a) => a.indexOf(x) === i);
         return `<tr id="bm-${esc(r.id)}" data-cat="${esc(r.category)}" data-kind="${esc(r.run_by_type)}" data-rank="${i}" data-year="${esc(r.year)}">
           <td><strong>${esc(r.name)}</strong>
             <div class="sub">${esc(BM_CATEGORY[r.category] || r.category)} · ${esc(r.year)} · ${esc(r.measures)}</div>
-            ${r.size ? `<div class="sub">${esc(r.size)}</div>` : ""}
-            ${coverage.length ? `<div class="sub bm-cover">${esc(coverage.join(", "))}</div>` : ""}</td>
+            ${r.size ? `<div class="sub">${esc(r.size)}</div>` : ""}</td>
+          <td class="bm-where">${list(r.jurisdictions)}</td>
+          <td class="bm-where">${list(r.languages)}</td>
           <td><span class="kind kind-${esc(r.run_by_type)}">${esc(BM_KIND[r.run_by_type] || r.run_by_type)}</span><div class="sub">${builder(r)}</div></td>
           <td class="sub">${esc(r.scope)}</td>
           <td>${esc(r.finding)} <span class="sub">(${esc(from[r.finding_from] || r.finding_from)})</span>
             ${r.note ? `<div class="bm-note">${esc(r.note)}</div>` : ""}</td>
           <td class="sub bm-pop">${popularity(r.popularity)}</td>
+          <td class="bm-lic">${licence(r.license || undefined)}</td>
           <td class="bm-links">${links.length ? links.map(([k, u]) => `<a class="pill" href="${esc(u)}" target="_blank" rel="noopener">${esc(linkLabel(k, u))}</a>`).join("")
             : `<span class="sub">No public link</span>`}</td>
         </tr>`;

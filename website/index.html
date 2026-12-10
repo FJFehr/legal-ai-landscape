@@ -269,15 +269,18 @@
     /* Benchmarks tab: catalogue table with link pills and caveat notes. */
     .bm-table td { padding-top: 10px; padding-bottom: 10px; }
     .bm-table td:nth-child(1) { min-width: 150px; }
-    .bm-table td:nth-child(3) { min-width: 220px; max-width: 300px; }
-    .bm-table td:nth-child(4) { min-width: 240px; max-width: 360px; }
+    /* Nine columns: wider than the other views so Licence and Links show without scrolling. */
+    #view-benchmarks { max-width: 1560px; }
+    .bm-table td:nth-child(5) { min-width: 200px; max-width: 300px; }
+    .bm-table td:nth-child(6) { min-width: 220px; max-width: 360px; }
+    .bm-where { min-width: 110px; font-size: 13.5px; font-weight: 600; }
+    .bm-lic { min-width: 130px; font-size: 13px; white-space: nowrap; }
     .bm-links { min-width: 140px; }
     .bm-links .pill { display: inline-block; margin: 0 6px 6px 0; padding: 2px 9px; font-size: 12px; }
     .bm-note { margin-top: 6px; font-size: 12.5px; color: var(--warn); }
     .bm-first { border-top: 0; margin-top: 0; }
     .bm-filters { display: grid; gap: 8px; margin: 4px 0 6px; }
     .bm-sort-label { align-self: center; margin-right: 2px; }
-    .bm-cover { font-style: italic; }
     .bm-pop { min-width: 110px; white-space: nowrap; font-variant-numeric: tabular-nums; }
     .bm-table tr[hidden] { display: none; }
     .bm-jump { padding: 0; font-size: inherit; text-align: left; }
@@ -314,7 +317,7 @@
       <nav class="tabs" aria-label="Views">
         <a href="?view=companies" data-view="companies" aria-current="page">Companies</a>
         <a href="?view=analysis" data-view="analysis" hidden>Analysis</a>
-        <a href="?view=iqdoc" data-view="iqdoc">IQdoc</a>
+        <a href="?view=iqdoc" data-view="iqdoc" hidden>IQdoc</a>
         <a href="?view=benchmarks" data-view="benchmarks">Benchmarks</a>
       </nav>
       <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>

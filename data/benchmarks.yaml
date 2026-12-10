@@ -1,7 +1,8 @@
 # Legal AI benchmarks: what each tests, who builds and marks it, how it is scored, and
 # where to find its paper, dataset, code and leaderboard. Facts only, from each
 # benchmark's own paper or page (October 2026); every link was checked to resolve to
-# the named benchmark. Popularity counts are written by scripts/benchmark_popularity.py.
+# the named benchmark. Popularity counts and licences are written by
+# scripts/benchmark_popularity.py (last run December 2026).
 #
 # category:    reasoning_qa | statutes_tax | contracts | classification | retrieval_citation | practice_agents
 # run_by_type: vendor (a company selling legal AI) | independent (third-party evaluator) | academic
@@ -11,6 +12,8 @@
 # evaluation.scores_reasoning: true if the reasoning, evidence or intermediate steps are graded,
 #              not only the final answer
 # company_id:  the builder's record in data/companies/, if it has one
+# license:     data (from the Hugging Face dataset card) and code (from the GitHub repository), each
+#              with the URL where it is stated; absent when neither states one
 
 benchmarks:
   # ---------------- Reasoning and question answering ----------------
@@ -34,7 +37,8 @@ benchmarks:
       unit: item
       scores_reasoning: true
       notes: "Classification is scored by exact match with balanced accuracy, multi-answer tasks by F1. Rule-application answers are graded by hand for both correctness and analysis, against a published grading guide."
-    popularity: {citations: 554, hf_downloads: 25940, hf_likes: 197, github_stars: 649, as_of: 2026-10-23}
+    license: {data: "cc-by-4.0", data_url: "https://huggingface.co/datasets/nguha/legalbench"}
+    popularity: {citations: 610, hf_downloads: 51919, hf_likes: 187, github_stars: 664, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2308.11462
       dataset: https://huggingface.co/datasets/nguha/legalbench
@@ -62,7 +66,8 @@ benchmarks:
       unit: item
       scores_reasoning: true
       notes: "Open answers are graded on adherence to the doctrinal structure of the professor's model answer and penalised for fabricated or incorrect citations. Multiple-choice questions are scored by accuracy."
-    popularity: {citations: 58, hf_downloads: 1575, hf_likes: 72, github_stars: 38, as_of: 2026-10-23}
+    license: {data: "cc-by-4.0", data_url: "https://huggingface.co/datasets/LEXam-Benchmark/LEXam", code: "Apache-2.0", code_url: "https://github.com/LEXam-Benchmark/LEXam/blob/main/LICENSE"}
+    popularity: {citations: 69, hf_downloads: 2036, hf_likes: 81, github_stars: 40, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2505.12864
       dataset: https://huggingface.co/datasets/LEXam-Benchmark/LEXam
@@ -87,10 +92,11 @@ benchmarks:
       grader: Automatic
       unit: item
       scores_reasoning: false
-    popularity: {citations: 242, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    popularity: {citations: 257, hf_downloads: null, hf_likes: null, github_stars: 64, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/1911.12011
       site: http://jecqa.thunlp.org/
+      code: https://github.com/thunlp/jec-qa
 
   - id: casehold
     name: CaseHOLD
@@ -112,7 +118,8 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "Macro-F1, averaged over 10 folds."
-    popularity: {citations: 404, hf_downloads: 2974, hf_likes: 26, github_stars: 98, as_of: 2026-10-23}
+    license: {code: "Apache-2.0", code_url: "https://github.com/reglab/casehold/blob/main/LICENSE"}
+    popularity: {citations: 429, hf_downloads: 6272, hf_likes: 27, github_stars: 99, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2104.08671
       dataset: https://huggingface.co/datasets/casehold/casehold
@@ -138,7 +145,7 @@ benchmarks:
       unit: query
       scores_reasoning: false
       notes: "Retrieval is scored with F2 (weighting recall); entailment by the share of correct answers."
-    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-12-10}
     links:
       site: https://coliee.org
       paper: https://link.springer.com/article/10.1007/s12626-023-00152-0
@@ -163,7 +170,8 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "A metric per task: accuracy, F1, soft-F1, ROUGE-L or normalised log-distance for sentence length. Also reports an abstention rate: how often no answer can be extracted."
-    popularity: {citations: 173, hf_downloads: null, hf_likes: null, github_stars: 456, as_of: 2026-10-23}
+    license: {code: "Apache-2.0", code_url: "https://github.com/open-compass/LawBench/blob/main/LICENSE"}
+    popularity: {citations: 183, hf_downloads: null, hf_likes: null, github_stars: 463, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2309.16289
       code: https://github.com/open-compass/LawBench
@@ -188,10 +196,12 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "Accuracy for multiple choice (most tasks are converted to it); ROUGE-L for generation. The authors note ROUGE-L may not fully capture legal performance."
-    popularity: {citations: 51, hf_downloads: null, hf_likes: null, github_stars: 108, as_of: 2026-10-23}
+    license: {data: "mit", data_url: "https://huggingface.co/datasets/CSHaitao/LexEval", code: "MIT", code_url: "https://github.com/CSHaitao/LexEval/blob/main/LICENSE"}
+    popularity: {citations: 53, hf_downloads: 820, hf_likes: 0, github_stars: 111, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2409.20288
       code: https://github.com/CSHaitao/LexEval
+      dataset: https://huggingface.co/datasets/CSHaitao/LexEval
 
   - id: laiw
     name: LAiW
@@ -213,7 +223,8 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "Accuracy, F1 and MCC for classification; ROUGE for generation. Experts compare model outputs with reference answers (win rate) for judicial reasoning generation and consultation."
-    popularity: {citations: 24, hf_downloads: null, hf_likes: null, github_stars: 91, as_of: 2026-10-23}
+    license: {code: "MIT", code_url: "https://github.com/Dai-shen/LAiW/blob/main/LICENSE"}
+    popularity: {citations: 25, hf_downloads: null, hf_likes: null, github_stars: 91, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2310.05620
       code: https://github.com/Dai-shen/LAiW
@@ -238,9 +249,10 @@ benchmarks:
       unit: rubric criterion
       scores_reasoning: true
       notes: "Case analysis is scored on conclusion, facts, reasoning and statutes; credit for reasoning is given only when the response follows a correct logical sequence. Score = points earned / points available."
-    popularity: {citations: 18, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    popularity: {citations: 21, hf_downloads: null, hf_likes: null, github_stars: 46, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2601.16669
+      code: https://github.com/SKYLENAGE-AI/PLawBench
 
   - id: il-tur
     name: IL-TUR
@@ -262,11 +274,13 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "Macro-F1 for most tasks; ROUGE-L and BERTScore for summaries; BLEU, GLEU and chrF++ for translation."
-    popularity: {citations: 51, hf_downloads: 522, hf_likes: 31, github_stars: null, as_of: 2026-10-23}
+    license: {data: "cc-by-nc-sa-4.0", data_url: "https://huggingface.co/datasets/Exploration-Lab/IL-TUR"}
+    popularity: {citations: 58, hf_downloads: 914, hf_likes: 41, github_stars: 8, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2407.05399
       dataset: https://huggingface.co/datasets/Exploration-Lab/IL-TUR
       leaderboard: https://exploration-lab.github.io/IL-TUR/
+      code: https://github.com/Exploration-Lab/IL-TUR
 
   # ---------------- Statutes and tax ----------------
   - id: sara
@@ -289,7 +303,7 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "Ships a Prolog encoding of the statutes. LegalBench includes SARA as sara_entailment and sara_numeric."
-    popularity: {citations: 102, hf_downloads: null, hf_likes: null, github_stars: 17, as_of: 2026-10-23}
+    popularity: {citations: 117, hf_downloads: null, hf_likes: null, github_stars: 17, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2005.05257
       code: https://github.com/SgfdDttt/sara
@@ -315,7 +329,8 @@ benchmarks:
       unit: whole task
       scores_reasoning: false
       notes: "Strict: a return counts only if every evaluated line matches to the dollar. Also reports a lenient ±$5 score and per-line accuracy."
-    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: 138, as_of: 2026-10-23}
+    license: {code: "MIT", code_url: "https://github.com/column-tax/tax-calc-bench/blob/main/LICENSE"}
+    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: 161, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2507.16126
       code: https://github.com/column-tax/tax-calc-bench
@@ -342,7 +357,7 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "Binary True/False labels scored by accuracy, precision, recall and F1. Manual review found most of STARA's flagged errors were gaps in the expert survey itself."
-    popularity: {citations: 3, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    popularity: {citations: 4, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2603.03300
 
@@ -367,7 +382,8 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "Micro-F1 and macro-F1 per task."
-    popularity: {citations: 644, hf_downloads: 36102, hf_likes: 85, github_stars: 273, as_of: 2026-10-23}
+    license: {data: "cc-by-4.0", data_url: "https://huggingface.co/datasets/coastalcph/lex_glue"}
+    popularity: {citations: 723, hf_downloads: 87763, hf_likes: 86, github_stars: 275, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2110.00976
       dataset: https://huggingface.co/datasets/coastalcph/lex_glue
@@ -393,7 +409,8 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "Macro-F1 on every dataset; the LEXTREME score is the harmonic mean of a dataset aggregate and a language aggregate."
-    popularity: {citations: 130, hf_downloads: 540, hf_likes: 23, github_stars: 24, as_of: 2026-10-23}
+    license: {data: "cc-by-4.0", data_url: "https://huggingface.co/datasets/joelniklaus/lextreme"}
+    popularity: {citations: 144, hf_downloads: 702, hf_likes: 23, github_stars: 25, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2301.13126
       dataset: https://huggingface.co/datasets/joelniklaus/lextreme
@@ -419,10 +436,12 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "Mean R-Precision (mRP)."
-    popularity: {citations: 171, hf_downloads: 2044, hf_likes: 46, github_stars: null, as_of: 2026-10-23}
+    license: {data: "cc-by-4.0", data_url: "https://huggingface.co/datasets/coastalcph/multi_eurlex"}
+    popularity: {citations: 186, hf_downloads: 8226, hf_likes: 46, github_stars: 40, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2109.00904
       dataset: https://huggingface.co/datasets/coastalcph/multi_eurlex
+      code: https://github.com/nlpaueb/multi-eurlex
 
   - id: swiss-judgment-prediction
     name: Swiss-Judgment-Prediction
@@ -444,10 +463,12 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "Macro-F1."
-    popularity: {citations: 114, hf_downloads: 471, hf_likes: 18, github_stars: null, as_of: 2026-10-23}
+    license: {data: "cc-by-sa-4.0", data_url: "https://huggingface.co/datasets/rcds/swiss_judgment_prediction"}
+    popularity: {citations: 123, hf_downloads: 554, hf_likes: 19, github_stars: 27, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2110.00806
       dataset: https://huggingface.co/datasets/rcds/swiss_judgment_prediction
+      code: https://github.com/JoelNiklaus/SwissJudgementPrediction
 
   - id: fairlex
     name: FairLex
@@ -469,7 +490,8 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "Average macro-F1 across groups, group disparity, and worst-group macro-F1."
-    popularity: {citations: 78, hf_downloads: 313, hf_likes: 9, github_stars: 16, as_of: 2026-10-23}
+    license: {data: "cc-by-nc-sa-4.0", data_url: "https://huggingface.co/datasets/coastalcph/fairlex"}
+    popularity: {citations: 83, hf_downloads: 301, hf_likes: 9, github_stars: 17, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2203.07228
       dataset: https://huggingface.co/datasets/coastalcph/fairlex
@@ -495,7 +517,8 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "Cohen's κ (chance-corrected) as the primary measure, with accuracy beside it; nine models in the main evaluation."
-    popularity: {citations: 0, hf_downloads: 518, hf_likes: 0, github_stars: null, as_of: 2026-10-23}
+    license: {data: "cc-by-sa-4.0", data_url: "https://huggingface.co/datasets/overthelex/multi-legal-bench"}
+    popularity: {citations: 0, hf_downloads: 571, hf_likes: 0, github_stars: null, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2605.29738
       dataset: https://huggingface.co/datasets/overthelex/multi-legal-bench
@@ -519,10 +542,12 @@ benchmarks:
       grader: Automatic
       unit: item
       scores_reasoning: false
-    popularity: {citations: 399, hf_downloads: null, hf_likes: null, github_stars: 90, as_of: 2026-10-23}
+    license: {data: "unknown", data_url: "https://huggingface.co/datasets/china-ai-law-challenge/cail2018", code: "MIT", code_url: "https://github.com/china-ai-law-challenge/CAIL2018/blob/master/LICENSE"}
+    popularity: {citations: 420, hf_downloads: 3100, hf_likes: 32, github_stars: 88, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/1807.02478
       code: https://github.com/china-ai-law-challenge/CAIL2018
+      dataset: https://huggingface.co/datasets/china-ai-law-challenge/cail2018
 
   # ---------------- Contracts ----------------
   - id: cuad
@@ -545,7 +570,8 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "Area under the precision-recall curve (AUPR), and precision at 80% and 90% recall."
-    popularity: {citations: 416, hf_downloads: 14369, hf_likes: 50, github_stars: 574, as_of: 2026-10-23}
+    license: {data: "cc-by-4.0", data_url: "https://huggingface.co/datasets/theatticusproject/cuad"}
+    popularity: {citations: 469, hf_downloads: 23763, hf_likes: 57, github_stars: 581, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2103.06268
       dataset: https://huggingface.co/datasets/theatticusproject/cuad
@@ -572,7 +598,8 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "Mean minority-class AUPR per deal-point category, over three runs."
-    popularity: {citations: 64, hf_downloads: 3682, hf_likes: 4, github_stars: 105, as_of: 2026-10-23}
+    license: {data: "cc-by-4.0", data_url: "https://huggingface.co/datasets/theatticusproject/maud"}
+    popularity: {citations: 67, hf_downloads: 14266, hf_likes: 5, github_stars: 108, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2301.00876
       dataset: https://huggingface.co/datasets/theatticusproject/maud
@@ -598,10 +625,12 @@ benchmarks:
       unit: item
       scores_reasoning: true
       notes: "Accuracy and F1 for entailment and contradiction; the supporting evidence spans are scored separately (mean average precision, precision at 80% recall)."
-    popularity: {citations: 247, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    license: {code: "Apache-2.0", code_url: "https://github.com/stanfordnlp/contract-nli-bert/blob/main/LICENSE"}
+    popularity: {citations: 296, hf_downloads: null, hf_likes: null, github_stars: 38, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2110.01799
       site: https://stanfordnlp.github.io/contract-nli/
+      code: https://github.com/stanfordnlp/contract-nli-bert
 
   - id: contractscrub
     name: ContractScrub
@@ -624,7 +653,7 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "Predicted errors are matched to gold errors after normalisation; recall is the primary metric, macro-averaged over the nine categories."
-    popularity: {citations: 0, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    popularity: {citations: 0, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2608.20204
       conference: https://icml.cc/virtual/2026/80622
@@ -650,7 +679,7 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "Each pair is judged twice with the order reversed; a win counts only if the same review is preferred both times. Ratings are Elo."
-    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-12-10}
     links:
       announcement: https://www.legalontech.com/post/the-contract-review-benchmark-2026
 
@@ -675,7 +704,7 @@ benchmarks:
       grader: "Attorneys, scoring blind"
       unit: whole task
       scores_reasoning: false
-    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-12-10}
     links:
       report: https://ivo.ai/contract-review-comparison
 
@@ -700,7 +729,7 @@ benchmarks:
       grader: null
       unit: null
       scores_reasoning: false
-    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-12-10}
     links: {}
 
   # ---------------- Retrieval, citation and hallucination ----------------
@@ -724,7 +753,8 @@ benchmarks:
       unit: query
       scores_reasoning: false
       notes: "Precision@k and recall@k for k from 1 to 64."
-    popularity: {citations: 194, hf_downloads: null, hf_likes: null, github_stars: 214, as_of: 2026-10-23}
+    license: {code: "MIT", code_url: "https://github.com/zeroentropy-ai/legalbenchrag/blob/master/LICENSE"}
+    popularity: {citations: 224, hf_downloads: null, hf_likes: null, github_stars: 221, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2408.10343
       code: https://github.com/zeroentropy-ai/legalbenchrag
@@ -748,10 +778,11 @@ benchmarks:
       grader: Automatic
       unit: query
       scores_reasoning: false
-    popularity: {citations: 31, hf_downloads: 785, hf_likes: 11, github_stars: null, as_of: 2026-10-23}
+    popularity: {citations: 31, hf_downloads: 720, hf_likes: 10, github_stars: 30, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2406.17186
       dataset: https://huggingface.co/datasets/jhu-clsp/CLERC
+      code: https://github.com/abehou/CLERC
 
   - id: lepard
     name: LePaRD
@@ -773,7 +804,8 @@ benchmarks:
       unit: query
       scores_reasoning: false
       notes: "Recall@1 and @10, NDCG@10 and MAP."
-    popularity: {citations: 3, hf_downloads: 782, hf_likes: 6, github_stars: 11, as_of: 2026-10-23}
+    license: {data: "cc-by-nc-sa-4.0", data_url: "https://huggingface.co/datasets/rmahari/LePaRD", code: "Other", code_url: "https://github.com/rmahari/LePaRD/blob/main/license.txt"}
+    popularity: {citations: 3, hf_downloads: 478, hf_likes: 6, github_stars: 11, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2311.09356
       dataset: https://huggingface.co/datasets/rmahari/LePaRD
@@ -799,10 +831,12 @@ benchmarks:
       unit: item
       scores_reasoning: true
       notes: "A hallucination is a response with incorrect information or a false assertion that a source supports a proposition, so citations are checked, not just answers."
-    popularity: {citations: 441, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    license: {data: "cc-by-4.0", data_url: "https://huggingface.co/datasets/reglab/legal_rag_hallucinations"}
+    popularity: {citations: 543, hf_downloads: 293, hf_likes: 2, github_stars: null, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2405.20362
       journal: https://doi.org/10.1111/jels.12413
+      dataset: https://huggingface.co/datasets/reglab/legal_rag_hallucinations
 
   - id: large-legal-fictions
     name: Large Legal Fictions
@@ -824,10 +858,11 @@ benchmarks:
       unit: item
       scores_reasoning: false
       notes: "Nine tasks are compared with court databases and Shepard's; five reference-free tasks detect contradictions between two sampled answers, which gives only a lower bound."
-    popularity: {citations: 391, hf_downloads: null, hf_likes: null, github_stars: 14, as_of: 2026-10-23}
+    popularity: {citations: 493, hf_downloads: 183, hf_likes: 10, github_stars: 14, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2401.01301
       code: https://github.com/reglab/legal_hallucinations
+      dataset: https://huggingface.co/datasets/reglab/legal_hallucinations
 
   # ---------------- Practice tasks and agents ----------------
   - id: vals-legal-research-bench
@@ -850,9 +885,10 @@ benchmarks:
       unit: whole task
       scores_reasoning: false
       notes: "All-pass (primary): correct only if every rubric item passes. Weighted partial credit is reported as secondary."
-    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    popularity: {citations: 4, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-12-10}
     links:
       leaderboard: https://www.vals.ai/benchmarks/legal_research
+      paper: https://arxiv.org/abs/2610.00609
 
   - id: harvey-lab
     name: Harvey LAB (Legal Agent Benchmark)
@@ -875,7 +911,8 @@ benchmarks:
       unit: whole task
       scores_reasoning: false
       notes: "Equally weighted pass/fail criteria, judged semantically; a task scores 1 only if every criterion passes."
-    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: 1510, as_of: 2026-10-23}
+    license: {code: "MIT", code_url: "https://github.com/harveyai/harvey-labs/blob/main/LICENSE"}
+    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: 1748, as_of: 2026-12-10}
     links:
       code: https://github.com/harveyai/harvey-labs
       leaderboard: https://www.vals.ai/benchmarks/hlab
@@ -901,7 +938,7 @@ benchmarks:
       unit: rubric criterion
       scores_reasoning: true
       notes: "Answer score = positive minus penalty points over total positive points (hallucinations are penalised). Source score = share of correct statements backed by an accurate source."
-    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: 190, as_of: 2026-10-23}
+    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: 193, as_of: 2026-12-10}
     links:
       code: https://github.com/harveyai/biglaw-bench
       announcement: https://www.harvey.ai/blog/introducing-biglaw-bench
@@ -926,7 +963,7 @@ benchmarks:
       unit: rubric criterion
       scores_reasoning: false
       notes: "Accuracy = share of checks passed. Lawyers sourced by Cognia Law answered unaided as the baseline. The report says automated grading is 'not sufficient to replace an expert human grader'."
-    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-10-23}
+    popularity: {citations: null, hf_downloads: null, hf_likes: null, github_stars: null, as_of: 2026-12-10}
     links:
       report: https://www.vals.ai/vlair
 
@@ -950,7 +987,7 @@ benchmarks:
       unit: whole task
       scores_reasoning: true
       notes: "Final success rate plus a progress rate computed from keywords found in the intermediate steps."
-    popularity: {citations: 90, hf_downloads: null, hf_likes: null, github_stars: 52, as_of: 2026-10-23}
+    popularity: {citations: 96, hf_downloads: null, hf_likes: null, github_stars: 55, as_of: 2026-12-10}
     links:
       paper: https://arxiv.org/abs/2412.17259
       code: https://github.com/CSHaitao/LegalAgentBench

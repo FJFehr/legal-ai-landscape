@@ -59,7 +59,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). In short: copy `data/company-template.ya
 
 - `website/index.html` loads the YAML and CSV directly in the browser, with [js-yaml](https://github.com/nodeca/js-yaml) and [Papa Parse](https://www.papaparse.com/) from a CDN. There's no build step.
 - `website/filters.js` defines the table's filters: founding era, AI-native, category, product type, practice area, customers and approach. Chips within a filter are combined with OR, and different filters with AND. Each chip shows how many companies it would match. Companies with no data for a filter appear under its **Unknown** chip, so research gaps stay visible.
-- `website/analysis.js` builds the two opinion tabs. **Analysis** shows the overlap ranking and `analysis/market-analysis.md`. **IQdoc** presents IQdoc's survey "The State of Legal AI, August 2026". It charts the survey's figures (`data/market/iqdoc-2026-08.yaml`) and renders `analysis/iqdoc-takeaways.md`. **Benchmarks** lists legal AI benchmarks from `data/benchmarks.yaml`: who builds and marks each, what it tests, how it is scored, how widely it is used, and links to papers, Hugging Face datasets, code and leaderboards. Every IQdoc figure links to the exact sentence it rests on with a text fragment (`#:~:text=…`), built from the `citations` in the YAML.
+- `website/analysis.js` builds the opinion tabs and the Benchmarks tab. The **Analysis** and **IQdoc** tabs are hidden for now (see `VIEWS` in that file to restore them). **Analysis** shows the overlap ranking and `analysis/market-analysis.md`. **IQdoc** presents IQdoc's survey "The State of Legal AI, August 2026". It charts the survey's figures (`data/market/iqdoc-2026-08.yaml`) and renders `analysis/iqdoc-takeaways.md`. **Benchmarks** lists legal AI benchmarks from `data/benchmarks.yaml`: who builds and marks each, what it tests, how it is scored, the jurisdiction and language it covers, how widely it is used, the licence of its data and code (linked to where it is stated), and links to papers, Hugging Face datasets, code and leaderboards. Every IQdoc figure links to the exact sentence it rests on with a text fragment (`#:~:text=…`), built from the `citations` in the YAML.
 - `website/checks.js` holds the data rules. CI runs it on every pull request, and the site runs it too, showing anything it finds under **Data checks** at the bottom of the page. It covers:
   - required fields and agreed labels
   - source ids that actually exist
@@ -75,7 +75,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). In short: copy `data/company-template.ya
 python3 -m http.server            # from the repo root, then open http://localhost:8000/website/
 npm install --no-save js-yaml@4.1.0 papaparse@5.4.1 && node website/checks.js   # run the data checks
 node analysis/overlap.js --write  # rescore companies against analysis/verifiable-reasoning-profile.yaml
-python3 scripts/benchmark_popularity.py  # refresh benchmark citations, downloads and stars (dated)
+python3 scripts/benchmark_popularity.py  # refresh benchmark citations, downloads, stars (dated) and licences
 ```
 
 **One-time setup:** in the repo, go to Settings → Pages → Build and deployment and set Source to **GitHub Actions**.

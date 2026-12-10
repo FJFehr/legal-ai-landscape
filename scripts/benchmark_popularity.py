@@ -1,4 +1,4 @@
-"""Refresh the popularity counts in data/benchmarks.yaml.
+"""Refresh the popularity counts and licences in data/benchmarks.yaml.
 
 For each benchmark it looks up, where a link exists:
   citations     Semantic Scholar citation count for links.paper on arXiv
@@ -6,7 +6,12 @@ For each benchmark it looks up, where a link exists:
   hf_likes      Hugging Face likes for links.dataset
   github_stars  GitHub stars for links.code
 and writes a one-line `popularity:` entry, dated with as_of, just above that benchmark's
-`links:`. Nothing else in the file changes. Missing values stay null, never 0.
+`links:`. Missing values stay null, never 0.
+
+It also writes a one-line `license:` entry: the data licence from the Hugging Face dataset
+card and the code licence from the GitHub repository, each with a link to where it is
+stated. A benchmark with neither keeps any `license:` line written by hand. Nothing else
+in the file changes.
 
 Run from the repo root: python3 scripts/benchmark_popularity.py
 Needs PyYAML. Uses public APIs without keys; set GITHUB_TOKEN to raise GitHub's limit.
@@ -51,19 +56,31 @@ def citations(benchmarks):
 def hugging_face(url):
     m = re.search(r"huggingface\.co/datasets/([^/?#]+/[^/?#]+)", url or "")
     if not m:
-        return None, None
+        return None, None, None
     d = get_json(f"https://huggingface.co/api/datasets/{m.group(1)}") or {}
-    return d.get("downloads"), d.get("likes")
+    card = d.get("cardData") or {}
+    lic = card.get("license")
+    lic = ", ".join(lic) if isinstance(lic, list) else lic
+    if lic == "other":   # a custom licence: use its name if the card gives one
+        lic = card.get("license_name") or "other"
+    return d.get("downloads"), d.get("likes"), lic
 
 
 def github_stars(url):
     m = re.search(r"github\.com/([^/?#]+/[^/?#]+)", url or "")
     if not m:
-        return None
+        return None, None, None
     token = os.environ.get("GITHUB_TOKEN")
-    d = get_json(f"https://api.github.com/repos/{m.group(1).removesuffix('.git')}",
-                 headers={"Authorization": f"Bearer {token}"} if token else None) or {}
-    return d.get("stargazers_count")
+    headers = {"Authorization": f"Bearer {token}"} if token else None
+    repo = f"https://api.github.com/repos/{m.group(1).removesuffix('.git')}"
+    d = get_json(repo, headers=headers) or {}
+    lic, lic_url = None, None
+    if d.get("license"):   # GitHub found a licence file: link to the file itself
+        f = get_json(repo + "/license", headers=headers) or {}
+        spdx = d["license"].get("spdx_id")
+        lic = d["license"].get("name") if spdx in (None, "NOASSERTION") else spdx
+        lic_url = f.get("html_url")
+    return d.get("stargazers_count"), lic, lic_url
 
 
 def fmt(v):
@@ -75,23 +92,30 @@ def main():
     benchmarks = yaml.safe_load(text)["benchmarks"]
     today = datetime.date.today().isoformat()
     cites = citations(benchmarks)
-    lines = {}
+    lines, licenses = {}, {}
     for b in benchmarks:
-        downloads, likes = hugging_face(b["links"].get("dataset"))
-        stars = github_stars(b["links"].get("code"))
+        downloads, likes, data_lic = hugging_face(b["links"].get("dataset"))
+        stars, code_lic, code_lic_url = github_stars(b["links"].get("code"))
+        lic = {"data": data_lic, "data_url": b["links"].get("dataset") if data_lic else None,
+               "code": code_lic, "code_url": code_lic_url}
+        if any(lic.values()):
+            licenses[b["id"]] = "    license: {" + ", ".join(f"{k}: {json.dumps(v)}" for k, v in lic.items() if v) + "}"
         lines[b["id"]] = (f"    popularity: {{citations: {fmt(cites.get(b['id']))}, hf_downloads: {fmt(downloads)}, "
                           f"hf_likes: {fmt(likes)}, github_stars: {fmt(stars)}, as_of: {today}}}")
         print(f"{b['id']:32} {lines[b['id']].split('{', 1)[1].rstrip('}')}")
 
     # Rewrite each benchmark block: drop any old popularity line, insert the new one above `links:`.
+    # A licence line is replaced only when a licence was found; otherwise the old one stays.
     out, current = [], None
     for line in text.splitlines(keepends=True):
         m = re.match(r"  - id: (\S+)", line)
         if m:
             current = m.group(1)
-        if line.startswith("    popularity:"):
+        if line.startswith("    popularity:") or (line.startswith("    license:") and current in licenses):
             continue
         if current in lines and re.match(r"    links:", line):
+            if current in licenses:
+                out.append(licenses[current] + "\n")
             out.append(lines.pop(current) + "\n")
         out.append(line)
     if lines:
